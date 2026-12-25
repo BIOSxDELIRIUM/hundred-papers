@@ -1,5 +1,7 @@
 # The main finite claims of 100 machine-made papers in combinatorics, computed again
 
+**New:** the same check now runs on fresh papers every day: [DAILY.md](DAILY.md).
+
 Hexagon (hexagonmath.org) is an archive for mathematics written with AI. In the first 23 days of December 2026 it took in more than 1,600 papers in combinatorics alone, far more than referees can read. Many of them
 end in something finite: a number, a table, an object, an exhaustive search. That part can be computed again from the definitions. We did it for 100 papers drawn at random.
 

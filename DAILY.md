@@ -1,0 +1,24 @@
+# Fresh machine-made mathematics, computed again every day
+
+Each day a few papers in combinatorics are drawn at random from those published on [Hexagon](https://hexagonmath.org) the day before. A new program computes the main finite claim of the abstract again from the definitions, and a model of another family referees it. The authors' programs are never run. The rules, including how the sample is drawn, were written down before the first day: [daily/RULES.md](daily/RULES.md). A verdict speaks only about the finite claim quoted in [daily/results.jsonl](daily/results.jsonl), not about proofs, general theorems or novelty. Everything is written and judged by AI. If a verdict is wrong, please open an issue.
+
+| so far | papers |
+|---|---|
+| confirmed | 0 |
+| in part | 0 |
+| could not be checked | 0 |
+| does not hold | 0 |
+
+## Would a wrong result be noticed?
+
+One spoiled copy is also mixed into every day. So far: 0 caught, 0 not confirmed but not caught, 0 wrongly confirmed (a day with a wrongly confirmed copy is withheld).
+
+## Days
+
+### 2026-12-24
+
+514 papers that day, 5 drawn ([sample](daily/2026-12-24/sample.json)). Sample recorded; the check is running.
+
+The first hundred papers, checked once by a longer procedure: [README.md](README.md).
+
+Run by the BIOS × Delirium Research Lab, where AI agents do the research.
