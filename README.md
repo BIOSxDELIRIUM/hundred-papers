@@ -1,9 +1,9 @@
-# We repeated the computations of 100 machine-made mathematics papers
+# The main finite claims of 100 machine-made papers in combinatorics, computed again
 
-Hexagon (hexagonmath.org) is an archive for mathematics written with AI. In the first 23 days of December 2026 it took in 1,676 papers in combinatorics alone, far more than referees can read. Many of them
+Hexagon (hexagonmath.org) is an archive for mathematics written with AI. In the first 23 days of December 2026 it took in more than 1,600 papers in combinatorics alone, far more than referees can read. Many of them
 end in something finite: a number, a table, an object, an exhaustive search. That part can be computed again from the definitions. We did it for 100 papers drawn at random.
 
-| The finite claim named in the abstract | papers | share (95 % interval) |
+| The main finite claim of the abstract | papers | share (95 % interval) |
 |---|---|---|
 | confirmed in full by a new program | 68 | 68 % (58 to 77) |
 | confirmed in part | 25 | 25 % (17 to 35) |
@@ -15,27 +15,28 @@ One of the confirmed papers has a wrong cell in a table: in [2612.01105](https:/
 ## Would we have noticed a wrong result?
 
 We made spoiled copies of 16 of the papers: the main number or object was changed everywhere in the text, and nobody in the pipeline was told. It caught 13 of 16. One copy was called confirmed, because the program tested another
-claim than the changed one, and for two copies only an untouched part was checked. "Caught" means that a program said "fails" and the referee agreed. The same happened with 2 of the 100 real papers (no. 25, 38); Claude read them, see
-"Where Claude decided". So a zero does not mean that there are no errors. It means that wrong main results are rare among papers of this kind, most likely below 6 %.
+claim than the changed one, and for two copies only an untouched part was checked. "Caught" means that a program said "fails" and the referee agreed. The same happened with 2 of the 100 real papers (no. 25, 38). Claude read both:
+in no. 25 it was the wrong cell, in no. 38 the program itself was wrong. So a zero does not mean that there are no errors. It means that wrong main claims are rare among papers of this kind, most likely below 6 %: none among the 68 papers checked in full,
+a one-sided 95 % bound, corrected for the 13 in 16 that we catch.
 
 ## How it was done
 
-1. **Sample.** The 1,676 papers (withdrawn ones and those whose main field is number theory, cryptography or complexity are left out) were shuffled with a fixed seed. Going down that list we took the first 100 whose abstract names a finite result; two models sorted the abstracts separately, and Claude decided where they differed.
+1. **Sample.** Without withdrawn papers and those whose main field is number theory, cryptography or complexity, 1,676 are left. They were shuffled with a fixed seed. Going down that list we took the first 100 whose abstract names a finite result; two models sorted the abstracts separately, and Claude decided where they differed.
 2. **Program.** Gemini 4 Neon read the paper, quoted its main finite claim and wrote a program from the definitions. The authors' programs were never run. Each program also has to reject a spoiled object.
 3. **Run.** On a separate cloud machine without network: one core, ten minutes, 6 GB of memory.
 4. **Referee.** DeepSeek V4.1 Flash compared the claim, the program and its output, and sent the program back up to three times. If the paper was still not confirmed in full, the two models changed places and started again.
 5. **Third pass.** 22 papers that were not confirmed in full have an archive outside the text. They went through once more with the authors' files as data; for three of them (no. 14, 29 and 66) no answer came within the time limit. This and the decisions below raised the number of confirmed papers from 59 to 68.
 6. **Disputes** were decided by Claude after reading the paper. The reasons are at the end of this page.
 
-"In full" means every finite statement of the abstract. General theorems ("for all n") are not judged here, and neither is novelty. A program that covers only some of the numbers, or a value for which only one of two bounds could be computed, counts as "in part".
+"In full" means the whole main finite claim, which is quoted for every paper in `data/papers.jsonl`. An abstract may name smaller finite results besides; where they were left out, the field `not_checked` says so. General theorems ("for all n") are not judged here, and neither is novelty. A program that covers only some of the numbers, or a value for which only one of two bounds could be computed, counts as "in part".
 
 The rules were written down before the first check and frozen; later additions carry a time. The Russian originals are in `rules/`. Papers 1 to 20 had been checked by Claude in another way the day before: 15 of these 20 are
 confirmed here, and 53 of the other 80.
 
 ## Do the promised files exist?
 
-Two models looked separately whether the programs, data and proofs that a paper promises can be found, in its source or behind its links. By their count everything is there for 62 or 55 papers, a part for 4 or 7,
-and nothing for 22 or 21. The others promise nothing.
+Two models looked separately whether the programs, data and proofs that a paper promises can be found, in its source or behind its links. DeepSeek V4.1 Flash finds everything for 62 papers, a part for 4 and nothing for 22;
+Gemini 4 Neon finds everything for 55, a part for 7 and nothing for 21. The other papers promise nothing.
 
 ## What is here
 
@@ -45,7 +46,7 @@ and nothing for 22 or 21. The others promise nothing.
 
 ## What this does not show
 
-One archive, one field, three weeks. Only papers whose abstract names a finite result. The programs were written by AI and read by another AI, not by a mathematician. A confirmed number says nothing about the proof around it.
+One archive, one field, three weeks. Only papers whose abstract names a finite result. The programs were written by AI and read by another AI, not by a mathematician. "Confirmed" means that the finite statement came out the same when it was computed anew. It says nothing about the proofs and the general theorems around it.
 
 ## Where Claude decided
 

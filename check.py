@@ -30,7 +30,7 @@ on_the_page(f'most likely below {math.ceil(100 * (1 - .05 ** (1 / full)) / (caug
 flag = [z for z in Z if any('fails' in a[2] for a in z['answers'])]; on_the_page(f"The same happened with {len(flag)} of the 100 real papers (no. {', '.join(str(z['no']) for z in flag)})")
 if any(not z['decided_by_claude'] for z in flag): bad.append('a paper with "fails" and no decision')
 A, B = [sum(z['verdict'] == 'confirmed' for z in Z if lo <= z['no'] <= hi) for lo, hi in ((1, 20), (21, 100))]; on_the_page(f'{A} of these 20 are\nconfirmed here, and {B} of the other 80')
-D, G = [collections.Counter(z['promised_files_found'][w] for z in Z) for w in ('DeepSeek V4.1 Flash', 'Gemini 4 Neon')]; on_the_page(f"everything is there for {D['all']} or {G['all']} papers, a part for {D['part']} or {G['part']},\nand nothing for {D['none']} or {G['none']}")
+D, G = [collections.Counter(z['promised_files_found'][w] for z in Z) for w in ('DeepSeek V4.1 Flash', 'Gemini 4 Neon')]; on_the_page(f"DeepSeek V4.1 Flash finds everything for {D['all']} papers, a part for {D['part']} and nothing for {D['none']};\nGemini 4 Neon finds everything for {G['all']}, a part for {G['part']} and nothing for {G['none']}.")
 for z in Z:
     if f"| {z['no']} | [{z['paper']}](https://hexagonmath.org/abs/{z['paper']}) |" not in page or f"| {z['verdict']} | " not in page: bad.append(f"paper {z['no']} is not in the table")
     if (z['verdict'] in ('confirmed', 'in part')) != bool(z['program']) or z['program'] and not os.path.exists(os.path.join(HERE, z['program'])): bad.append(f"paper {z['no']}: verdict without a program")
