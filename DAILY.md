@@ -11,13 +11,14 @@ Each day a few papers in combinatorics are drawn at random from those published 
 
 ## Would a wrong result be noticed?
 
+Verdicts are published only after the pipeline has caught at least 13 of 16 spoiled copies of papers. That exam has not finished.
 One spoiled copy is also mixed into every day. So far: 0 caught, 0 not confirmed but not caught, 0 wrongly confirmed (a day with a wrongly confirmed copy is withheld).
 
 ## Days
 
 ### 2026-12-24
 
-514 papers that day, 5 drawn ([sample](daily/2026-12-24/sample.json)). Sample recorded; the check is running.
+514 papers that day, 5 drawn ([sample](daily/2026-12-24/sample.json)). Sample recorded. Verdicts wait until the pipeline has passed its exam on 16 spoiled copies; it needs a second model family, which was not available on the night of 26 December.
 
 The first hundred papers, checked once by a longer procedure: [README.md](README.md).
 

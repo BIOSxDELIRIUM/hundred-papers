@@ -31,3 +31,10 @@ Changes are added at the end with a date; earlier text is not rewritten.
 ## Control
 
 Each day one spoiled copy of a paper (main number or object changed) goes through the same path, without the models being told. If it comes out "confirmed", or cannot be run, no verdicts of that day are published.
+
+## Added on 26 December 2026, before any verdict
+
+- When DeepSeek cannot answer (its prepaid balance ran out this night), Codex takes its place: as the second reader of abstracts, as the executor of the second round and as referee of the first. The sample of 2026-12-24 was drawn and published with Gemini and DeepSeek.
+- If only one model family answers, nothing is checked and no verdict is published.
+- No verdicts are published until this pipeline has caught at least 13 of 16 spoiled copies of papers (the earlier, longer procedure caught 13).
+- A third family for "does not hold" is one that neither wrote a program nor refereed for that paper.
