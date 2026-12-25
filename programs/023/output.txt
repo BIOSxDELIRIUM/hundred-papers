@@ -1,0 +1,9 @@
+exit code 0 8.4 s
+Graph enum n=1..8 ok: YES (|G_8|=12346, |T_10|=106)
+Hong A^2 bound empirical check (n=6,8): YES
+Small cases m=1..8 check: YES
+m=9  claim K_2 join 4K_1: HOLDS | rho=3.372281323 (exact (1+sqrt(33))/2=3.372281323) | runner-up rho=3.074855671 (n=8) | |F_9| counts (n=6,8,10)=(1,110,91)
+m=18 claim K_3 join 5K_1: HOLDS | rho=5.000000000 | |F_18(n=8)|=1 | n=10 spectral search (K_pass=263, H_pass=59, G_tested=291, hits>=5=0)
+m=18 n=10 sanity search (tau=4.85): max_rho=4.871523772 | rho(D_18)=4.871523772 | found_D18=YES | unique_D18=YES (K_pass=1507, H_pass=510, G_tested=1992)
+Controls: D_9=REJECTED (non-isomorphic graph in F_9 of order 6 has rho=3.372281323 >= claim_rho=3.074855671); D_18=REJECTED (non-isomorphic graph in F_18 of order 8 has rho=5.000000000 >= claim_rho=4.871523772); G9_corrupt=REJECTED (claimed graph has a perfect matching (not in F_m)); G18_corrupt=REJECTED (claimed graph has a perfect matching (not in F_m))
+{"result": "HOLDS", "checked": "Unique spectral-radius extremality of K_2 join 4K_1 in F_9 (all 156 n=6, 12346 n=8 graphs, and 106 n=10 trees) and K_3 join 5K_1 in F_18 (all 12346 n=8 graphs, exact 2-step min-degree spectral reduction for n=10, and elementary A^2 row-sum bound for n=12,14,16,18), plus small cases m=1..8 and D_18 discovery at n=10", "not_checked": "Infinite family of general admissible m not in {3,5,6,7,8,9,18}", "control": "REJECTED", "numbers": "rho(K_2v4K_1)=3.372281, runner_up_m9=rho(D_9)=3.074856, |F_9(n=6,8,10)|=(1,110,91), rho(K_3v5K_1)=5.000000, |F_18(n=8)|=1, max_rho(n=10,m=18)=rho(D_18)=4.871524, n10_m18_hits_ge_5=0, hong_bound(n=12..18)<=5_strict"}

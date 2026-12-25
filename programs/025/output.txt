@@ -1,0 +1,23 @@
+exit code 0 7.7 s
+Computed T_3(5,C) for C=2..18:
+C=2 T=1416
+C=3 T=1182
+C=4 T=1272
+C=5 T=2244
+C=6 T=3408
+C=7 T=4836
+C=8 T=9144
+C=9 T=13950
+C=10 T=19752
+C=11 T=36912
+C=12 T=55944
+C=13 T=79032
+C=14 T=147648
+C=15 T=223776
+C=16 T=316128
+C=17 T=590592
+C=18 T=895104
+diff_3(5,13) = T(13) - 4*T(10) = 24
+Negative control (recurrence at C=13): REJECTED
+Overall: HOLDS
+{"result": "HOLDS", "checked": "T_3(5,C) for C=2..18 via independent row DP, recurrence T_3(5,C)=4*T_3(5,C-3) for C=14..18, and diff_3(5,13)=24", "not_checked": "all C>=14, R=6,7,8, other q", "control": "REJECTED", "numbers": "T(13)=79032, T(14)=147648, T(15)=223776, T(16)=316128, T(17)=590592, T(18)=895104, diff13=24"}

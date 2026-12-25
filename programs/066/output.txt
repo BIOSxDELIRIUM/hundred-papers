@@ -1,0 +1,35 @@
+exit code 0 369.5 s
+[SELF-TEST] exact h_2[h_3], h_3[h_2] and Weyl dimension sums on (3,4),(4,5): PASS
+[NEGATIVE CONTROL A] swapped (a,b)=(8,7): shapes=55974 violations=53286 -> REJECTED
+[NEGATIVE CONTROL B] corrupted (7,8) F[(56)]+=1: shapes=31275 violations=1 -> REJECTED
+[OK] (2,83): shapes=84 equal=84 bound(F^2)<2^7 maxF=1 t=0.291263s
+[OK] (3,55): shapes=2352 equal=175 bound(F^2)<2^21 maxF=10 t=0.489964s
+[OK] (4,41): shapes=33516 equal=259 bound(F^2)<2^39 maxF=557 t=2.06175s
+[OK] (5,33): shapes=307156 equal=369 bound(F^2)<2^60 maxF=99869 t=16.1745s
+[OK] (6,27): shapes=1763332 equal=521 bound(F^2)<2^82 maxF=25034064 t=97.1993s
+[OK] (7,8): shapes=31275 equal=681 bound(F^2)<2^60 maxF=20181 t=97.3492s
+[OK] (7,9): shapes=55748 equal=507 bound(F^2)<2^65 maxF=70514 t=97.5396s
+[OK] (7,10): shapes=94425 equal=497 bound(F^2)<2^69 maxF=238564 t=97.8889s
+[OK] (7,11): shapes=153192 equal=518 bound(F^2)<2^73 maxF=736199 t=98.5177s
+[OK] (7,12): shapes=239691 equal=538 bound(F^2)<2^76 maxF=2105802 t=99.567s
+[OK] (7,13): shapes=363446 equal=559 bound(F^2)<2^79 maxF=5478845 t=101.29s
+[OK] (7,14): shapes=536375 equal=580 bound(F^2)<2^82 maxF=13483165 t=104.006s
+[OK] (7,15): shapes=772909 equal=601 bound(F^2)<2^85 maxF=32116868 t=107.921s
+[OK] (7,16): shapes=1090592 equal=622 bound(F^2)<2^88 maxF=71357893 t=112.925s
+[OK] (7,17): shapes=1510201 equal=643 bound(F^2)<2^91 maxF=152058782 t=120.234s
+[OK] (7,18): shapes=2056462 equal=664 bound(F^2)<2^93 maxF=313643165 t=130.882s
+[OK] (7,19): shapes=2758123 equal=685 bound(F^2)<2^96 maxF=638835759 t=146.063s
+[OK] (7,20): shapes=3648814 equal=706 bound(F^2)<2^98 maxF=1255167968 t=173.031s
+[OK] (8,9): shapes=225132 equal=1424 bound(F^2)<2^83 maxF=4291106 t=174.206s
+[OK] (8,10): shapes=411498 equal=1002 bound(F^2)<2^88 maxF=21879486 t=175.991s
+[OK] (8,11): shapes=716644 equal=951 bound(F^2)<2^93 maxF=95235146 t=179.221s
+[OK] (8,12): shapes=1197809 equal=973 bound(F^2)<2^98 maxF=378356645 t=184.838s
+[OK] (8,13): shapes=1932418 equal=1001 bound(F^2)<2^102 maxF=1363592997 t=195.404s
+[OK] (8,14): shapes=3023010 equal=1029 bound(F^2)<2^106 maxF=4722188657 t=213.137s
+[OK] (8,15): shapes=4602893 equal=1057 bound(F^2)<2^110 maxF=15332883483 t=235.212s
+[SPOT-CHECK a=9,b=9] Q_9(11,10^7,0)=0 (paper: 0), Q_9(25^3,1^6)=43 (paper: 43)
+[OK] (9,10): shapes=1662894 equal=2931 bound(F^2)<2^109 maxF=3116247583 t=243.7s
+[OK] (9,11): shapes=3101490 equal=1905 bound(F^2)<2^115 maxF=20883672610 t=256.966s
+[OK] (9,12): shapes=5527168 equal=1766 bound(F^2)<2^121 maxF=125931162902 t=283.146s
+[OK] (10,11): shapes=12541802 equal=5797 bound(F^2)<2^138 maxF=7138645508802 t=365.582s
+{"result": "PART", "checked": "Exact Foulkes inequality F_b(lambda)<=Q_b(lambda) for all partitions with <=a parts on a=1:b=1..167, a=2:b=2..83, a=3:b=3..55, a=4:b=4..41, a=5:b=5..33, a=6:b=6..27, a=7:b=7..20, a=8:b=8..15, a=9:b=9..12, a=10:b=10..11", "not_checked": "a=7:b=21..23, a=8:b=16..20, a=9:b=13..18, a=10:b=12..16, a=11:b=11..15, a=12:b=12..13, a=10:b=17..18, and infinite ranges b>=23,31,40,50", "control": "REJECTED", "numbers": "pairs=419, nontrivial_pairs=409, shapes=67561912, p7(56)=31275, Q9(11,10^7,0)=0, Q9(25^3,1^6)=43, p10(110)=12541802, ctrl_swapped_8_7_violations=53286/55974, ctrl_corrupt_7_8_violations=1, elapsed_s=365"}

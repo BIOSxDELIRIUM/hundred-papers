@@ -1,0 +1,10 @@
+exit code 0 2.4 s
+Exact Remez discovered active nodes in 4 iters: ['1/2', '1/3', '1/4', '1/7', '1/25', '0'] (max=709309/165, min=-709144/165)
+Exact P(1) = 709309/165 = 4298.842424; 2*P(1) = 1418618/165 = 8597.684848
+Degree-5 exact opt & uniqueness: True | matches paper P(t): True | factorizations A,B: True
+Cauchy bounds verified for all integers d>=2: N0 up to 330, N1 up to 19416
+Case 2 Q2(t) on [0,1/3]: True | Q2(1)=23763 | Q2(1/2)=363/2 | excess 2-orbit states >= ceil(30332/363)=84 (ok=True)
+B(b,r) table (k=2..10): True (all 9 rows (k=2..10) match exactly)
+Fano 7-state pair: True ({'|G|': 168, 'C_X': 1, 'C_Y': 0}) | 6-state parity & moments: True | partial domain & ring: True
+Negative controls rejected: ctrl1(shift)=True (|P(1)|=709309/165 does not exceed target_n_poly=4299), ctrl2(node 1/26)=True (P(1/d) > 1 at d=24), ctrl3(coeff)=True (P(1/d) > 1 at d=2), ctrl4(Q2+t/1000)=True (Q(t) > 1 somewhere on [0, 1/3]), ctrl5(bad Fano)=True (B does not preserve incidence)
+{"result": "HOLDS", "checked": "Independent exact rational Remez/dual-simplex solution of the degree-5 optimization problem over all integers d>=2 (feasibility via Cauchy root bounds, global optimality & uniqueness over R_{<=5}[t] via Lagrange dual); exact Case 1 parity threshold (2*P(1) > 8597); exact Sturm proof of Case 2 polynomial Q2 in [0,1] on [0,1/3] with Q2(1)=23763 and 84-state 2-orbit bound; B(b,r) table k=2..10; 7-state Fano & 6-state (Z/2)^2 Gassmann pairs; Lemma 3, Lemma 5, and Corollary 12 degree-<=3 ring construction", "not_checked": "General abstract algebraic reductions (Lemmas 2-8, subgroup descent, and Burnside index-2 parity across all arbitrary pairs of partial-bijection systems up to 8,597 states)", "control": "REJECTED", "numbers": "P(1)=709309/165 (floor=4298), 2*P(1)=1418618/165 (floor=8597), nodes=['1/2', '1/3', '1/4', '1/7', '1/25', '0'], remez_iters=4, Q2(1)=23763, Q2(1/2)=363/2, min_2orbit_excess=ceil(30332/363)=84, fano_group_order=168"}

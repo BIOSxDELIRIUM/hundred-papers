@@ -1,0 +1,13 @@
+exit code 0 3.5 s
+[Small n<12] holds=1 leaves=519 classes=27 (3,3)=6 (4,4)=21 gaps=0
+[W_0 n=12] holds=1 eff3=364 mf4=495
+[W_1 n=16] holds=1 eff3=816 mf4=1820
+[W_2 n=20] holds=1 eff3=1540 mf4=4845
+[X_0 n=14] holds=1 eff3=560 mf4=1001
+[X_1 n=18] holds=1 eff3=1140 mf4=3060
+[X_2 n=22] holds=1 eff3=2024 mf4=7315
+[X_3 n=26] holds=1 eff3=3276 mf4=14950
+[SpecW] holds=1 s4b=7/1 s5_nb1=2 s5_nb0=0
+[SpecX] holds=1 s4b=14/6 s5_nb1=2 s5_nb0=4
+[Controls] shifted_small_rej=1 m12_gap45_rej=1 w0_nogap_rej=1 bad_specW_rej=1
+{"result": "HOLDS", "checked": "All connected simple cubic graphs on n<12 (n=4,6,8,10 via BFS enumeration, exact isomorphism deduplication, and self-verifying Dhar burning for gon and mfgon); exhaustive gon=4 and mfgon=5 verification on W_0,W_1,W_2 and X_0,X_1,X_2,X_3; exact ChainCharSpec, G1 parity-lift, Step 4(b), and Step 5 residue certificates for H_W and H_X", "not_checked": "Symbolic induction for all infinitely many k>=4 in W_t and X_t beyond the finite core certificates, non-simple loopless multigraph census, and Lean 4 kernel replay", "control": "REJECTED", "numbers": "n<12 leaves=519 [1,2,33,483], classes=27 [1,2,5,19], (3,3)=6, (4,4)=21, gaps=0; short_chains(W0..W2,X0..X3) eff3_tested=9720, mf4_tested=33486; SpecW s4b=7/1 s5=2/0; SpecX s4b=14/6 s5=2/4; ctrl_n<12_over3=21"}

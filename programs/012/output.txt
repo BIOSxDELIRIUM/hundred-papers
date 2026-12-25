@@ -1,0 +1,38 @@
+exit code 0 76.9 s
+[1] H_12 uniqueness: candidates=82 cliques=72 orbit=72 unique=YES
+[2] Order-12 exclusion q=25 (p=5^2): found=NO states=1872
+[2] Order-12 exclusion q=27 (p=3^3): found=NO states=5928
+[2] Order-12 exclusion q=29 (p=29^1): found=NO states=7587
+[2] Order-12 exclusion q=31 (p=31^1): found=NO states=15244
+[2] Order-12 exclusion q=37 (p=37^1): found=NO states=61407
+[2] Order-12 exclusion q=41 (p=41^1): found=NO states=168312
+[2] Order-12 exclusion q=43 (p=43^1): found=NO states=277312
+[2] Order-12 exclusion q=49 (p=7^2): found=NO states=1032814
+[3] Table 1 printed order-12 certs: 31/31; BH(564,47) exact check: OK
+[4] Order-12 positive range [47,22539]\{49}: primes=2504/2504 proper_prime_powers=50/50
+[5] Order-16 exclusion q=37 (37^1): 8rows=0 cols=0 8more=0 found=NO
+[5] Order-16 exclusion q=41 (41^1): 8rows=0 cols=0 8more=0 found=NO
+[5] Order-16 exclusion q=43 (43^1): 8rows=0 cols=0 8more=0 found=NO
+[5] Order-16 exclusion q=47 (47^1): 8rows=0 cols=0 8more=0 found=NO
+[5] Order-16 exclusion q=49 (7^2): 8rows=0 cols=0 8more=0 found=NO
+[5] Order-16 exclusion q=53 (53^1): 8rows=0 cols=0 8more=0 found=NO
+[5] Order-16 exclusion q=59 (59^1): 8rows=0 cols=0 8more=0 found=NO
+[5] Order-16 exclusion q=61 (61^1): 8rows=0 cols=0 8more=0 found=NO
+[5] Order-16 exclusion q=67 (67^1): 8rows=21 cols=21 8more=0 found=NO
+[5] Order-16 exclusion q=71 (71^1): 8rows=91 cols=91 8more=0 found=NO
+[5] Order-16 exclusion q=73 (73^1): 8rows=8 cols=8 8more=0 found=NO
+[5] Order-16 exclusion q=79 (79^1): 8rows=240 cols=464 8more=0 found=NO
+[5] Order-16 exclusion q=81 (3^4): 8rows=294 cols=364 8more=0 found=NO
+[5] Order-16 exclusion q=83 (83^1): 8rows=249 cols=249 8more=0 found=NO
+[5] Order-16 exclusion q=89 (89^1): 8rows=1150 cols=2846 8more=0 found=NO
+[5] Order-16 exclusion q=97 (97^1): 8rows=7573 cols=42517 8more=0 found=NO
+[5] Order-16 exclusion q=101 (101^1): 8rows=8758 cols=58389 8more=0 found=NO
+[5] Order-16 exclusion q=103 (103^1): 8rows=16393 cols=132073 8more=0 found=NO
+[5] Order-16 exclusion q=107 (107^1): 8rows=24934 cols=160850 8more=7 found=NO
+[5] Order-16 exclusion q=109 (109^1): 8rows=36742 cols=262697 8more=0 found=NO
+[5] Order-16 exclusion q=113 (113^1): 8rows=78349 cols=829294 8more=0 found=NO
+[5] Order-16 exclusion q=121 (11^2): 8rows=296107 cols=5743792 8more=224 found=NO
+[5] Order-16 exclusion q=125 (5^3): 8rows=535342 cols=14944812 8more=84 found=NO
+[5] Printed order-16 cert at p=127: OK
+[6] Negative controls: corrupt_cert47=REJECTED corrupt_cert127=REJECTED shift_o12_q47=REJECTED shift_o16_q127=REJECTED
+{"result": "HOLDS", "checked": "H12 uniqueness; order-12 absence for all odd prime powers q<47 and q=49; order-12 existence for all 31 printed primes 47..197, BH(564,47), and all remaining odd prime powers q<=22539 (2473 primes + 50 proper prime powers); order-16 absence for all 23 odd prime powers 37<=q<=125 (19 primes + 4 proper prime powers) and printed p=127 certificate", "not_checked": "Analytic proof of Theorem 3.1 for q>22539 and Hall's 1961 classification theorem (used to reduce order-16 exclusion to an 8-row double-Walsh half); separate Proposition 6.1 random-rectangle median bounds", "control": "REJECTED", "numbers": "H12_cliques=72, H12_orbit=72, o12_excl=8/8, o12_table1=31/31, BH564_47=ok, o12_primes_le_22539=2504/2504, o12_pp_le_22539=50/50, o16_excl=23/23, o16_prime_8rows=174508, o16_prime_cols=1489499, o16_prime_8more=7, o16_pp_8rows=831743, o16_pp_cols=20688968, o16_cert127=ok"}

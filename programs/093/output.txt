@@ -1,0 +1,7 @@
+exit code 0 1.4 s
+MAIN CHECK: ok=True, failures=[]
+MAIN INFO: {'exact_gamma1': 6, 'd1_size': 6, 'g1_packing_total': '28/5', 'G2_verts': 400, 'G2_D_size': 84, 'G2_W_sum': 1008, 'G2_max_load': 12, 'G3_verts': 8000, 'G3_D_size': 1604, 'G3_W_sum': 19248, 'G3_max_load': 12, 'G3_rep_hist': {4: 18, 5: 4, 6: 30, 7: 2, 8: 42, 10: 24, 12: 180}, 'masses_0_1_3': (42, 60, 48), 'triples_count': 7, 'local_max_load': 12, 'unmod_64_max_load': 12}
+CONTROL 1 (corrupted weight table): ok=False, n_failures=14
+CONTROL 2 (shifted gamma(G_1)=5): ok=False, n_failures=3
+CONTROL 3 (missing odd global corners): ok=False, n_failures=4
+{"result": "HOLDS", "checked": "Exhaustive gamma(G1)=i(G1)=6 and fractional packing; full G2 (400 verts) and G3 (8000 verts) parity independent dominating sets and W=12w closed-neighborhood loads; 300-vertex G3 representative histogram; all-level finite local verification (block masses 42/60/48, coordinate symmetries, 7 word triples, 64 unmodified coarse stars, and inductive parity/global-corner invariants)", "not_checked": "Theorem 1 (perforated square-grid masks; separate general structural theorem not part of the Menger claim)", "control": "REJECTED", "numbers": "gamma(G1)=i(G1)=6 (packing=28/5); G2: |V|=400, |D2|=84, sum(W)=1008, max_load=12; G3: |V|=8000, |D3|=1604, sum(W)=19248, max_load=12; block masses (k=0,1,3)=(42, 60, 48), 7-triple max_load=12, 64-star unmod max_load=12, rep_hist={4: 18, 5: 4, 6: 30, 7: 2, 8: 42, 10: 24, 12: 180}"}

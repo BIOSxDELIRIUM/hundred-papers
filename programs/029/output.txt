@@ -1,0 +1,23 @@
+exit code 0 506.6 s
+[0.0s] Running self-tests & NC3 (polytabloid HW, Barrett rank, forward=upward=dfs, DirectEvaluator)...
+[0.0s] Self-tests PASSED; NC3 (D(b)+1 HW) -> REJECTED
+[0.0s] Phase 1: Pieri tower for all 84 ell(lambda) <= 5 partitions (deg 5 -> 15)...
+[0.0s]   deg 6 done (10 shapes, 2-row dim=44)
+[0.1s]   deg 7 done (13 shapes, 2-row dim=70)
+[0.2s]   deg 8 done (18 shapes, 2-row dim=104)
+[0.4s]   deg 9 done (23 shapes, 2-row dim=140)
+[1.9s]   deg 10 done (30 shapes, 2-row dim=168)
+[13.5s]   deg 11 done (37 shapes, 2-row dim=172)
+[21.9s]   deg 12 kernels verified (47 shapes, 2-row dim=137)
+[123.4s]   deg 13 kernels verified (57 shapes, 2-row dim=76, B12 mats=51)
+[123.8s]   Streaming B13 (57 shapes, 1 at a time) to evaluate deg 14 & deg 15 rows...
+[128.8s]     streamed 15 non-zero B13 shapes
+[152.5s]     streamed 30 non-zero B13 shapes
+[284.2s]     streamed 45 non-zero B13 shapes
+[385.4s]   deg 14 kernels verified (70 shapes, 2-row dim=21)
+[385.4s]   NC1 (shifted deg 14): d(10,4)=1, d(5,4,3,2)=19 -> REJECTED
+[385.4s]   NC2 (corrupted kernel (10,4)): dropped_ok=0, perturbed_ok=0 -> REJECTED
+[385.4s] Phase 1 complete: 84/84 certified (staircase (5,4,3,2,1): D=120, ok=1; Table 3 D matches=84/84)
+[385.4s] Phase 2: Direct polytabloid rank for ell(lambda) >= 6, f_lambda <= 3500...
+[494.5s] Phase 2 complete: 20/20 certified; NC4a=1, NC4b=1
+{"result": "PART", "checked": "m_lambda = 0 over Q (certified mod p=1009 > 15) for 104/176 partitions of 15: 84/84 with ell(lambda)<=5 via complete Pieri tower deg 5->15 verifying Lemma 8.2 (C0)-(C5) on 312 lower-degree shapes and Corollary 8.4 (C6) at deg 15 (including staircase (5,4,3,2,1), f=292864, k=5, D=120), plus 20/20 with ell(lambda)>=6 and f_lambda<=3500 via direct polytabloid rank (Lemma 3.4), covering all 27 k<=2 partitions", "not_checked": "72/176 partitions of 15 with ell(lambda)>=6 and f_lambda>3500; Kuzmin lower bound N(5)>=15 (literature input)", "control": "REJECTED", "numbers": "p=1009, certified=104/176, failed=0, tower_witnesses_ok=312, tower_witnesses_fail=0, staircase_D=120(ok), table3_D_matches=84/84, table3_D_mismatches=0, eick_2row_deg5_to_14_match=true, controls_rejected=11111/11111, elapsed_s=494.5"}

@@ -1,0 +1,21 @@
+exit code 0 8.6 s
+Checking the 5 exceptional pairs (Theorem 2), CD(7,4), and 9 non-exceptional pairs:
+  (3,4) [exc_gl]: |V|=128, |Stab(e0)|=36, |Gamma|=9216, |Aut|=18432, VT=yes, struct=OK, nodes=15 => PASS
+  (4,4) [exc_gl]: |V|=128, |Stab(e0)|=36, |Gamma|=9216, |Aut|=18432, VT=yes, struct=OK, nodes=15 => PASS
+  (4,8) [exc_gl]: |V|=8192, |Stab(e0)|=28224, |Gamma|=924844032, |Aut|=1849688064, VT=yes, struct=OK, nodes=33 => PASS
+  (3,3) [exc_f3]: |V|=54, |Stab(e0)|=16, |Gamma|=1296, |Aut|=1296, VT=no, struct=OK, nodes=10 => PASS
+  (7,3) [exc_f3]: |V|=1458, |Stab(e0)|=16, |Gamma|=34992, |Aut|=34992, VT=no, struct=OK, nodes=10 => PASS
+  (7,4) [semisym_even]: |V|=2048, |Stab(e0)|=18, |Gamma|=73728, |Aut|=73728, VT=no, struct=OK, nodes=6 => PASS
+  (2,3) [generic]: |V|=18, |Stab(e0)|=4, |Gamma|=108, |Aut|=216, VT=yes, struct=OK, nodes=6 => PASS
+  (2,4) [generic]: |V|=32, |Stab(e0)|=18, |Gamma|=1152, |Aut|=2304, VT=yes, struct=OK, nodes=10 => PASS
+  (4,3) [generic]: |V|=162, |Stab(e0)|=4, |Gamma|=972, |Aut|=1944, VT=yes, struct=OK, nodes=6 => PASS
+  (5,3) [generic]: |V|=486, |Stab(e0)|=4, |Gamma|=2916, |Aut|=5832, VT=yes, struct=OK, nodes=6 => PASS
+  (6,3) [generic]: |V|=486, |Stab(e0)|=4, |Gamma|=2916, |Aut|=5832, VT=yes, struct=OK, nodes=6 => PASS
+  (5,4) [generic]: |V|=512, |Stab(e0)|=18, |Gamma|=18432, |Aut|=36864, VT=yes, struct=OK, nodes=10 => PASS
+  (6,4) [generic]: |V|=512, |Stab(e0)|=18, |Gamma|=18432, |Aut|=36864, VT=yes, struct=OK, nodes=10 => PASS
+  (3,5) [generic]: |V|=250, |Stab(e0)|=16, |Gamma|=10000, |Aut|=10000, VT=no, struct=OK, nodes=6 => PASS
+  (3,8) [generic]: |V|=1024, |Stab(e0)|=147, |Gamma|=602112, |Aut|=1204224, VT=yes, struct=OK, nodes=10 => PASS
+Running negative controls:
+  [NEG CONTROL A - corrupted CD(3,4) 2-edge switch]: G_reg=false, |Stab(e0)|=4 (expected 36 for true CD(3,4)) => REJECTED
+  [NEG CONTROL B - false VT claim on CD(7,4)]: has_flip=false, |Aut|=73728 (false claim 147456) => REJECTED
+{"result": "HOLDS", "checked": "Constructed CD(k,q) directly from Eq. (1) for all 5 exceptional pairs (3,4),(4,4),(4,8),(3,3),(7,3), the semisymmetric pair (7,4), and 9 non-exceptional pairs (2,3),(2,4),(4,3),(5,3),(6,3),(5,4),(6,4),(3,5),(3,8); independently verified G edge-regularity, exact |Gamma| and |Aut CD(k,q)| via 1-WL IR + orbit-stabilizer, exact semidirect-product structures G|x(GL_e(2)xGL_e(2)) and H|x(C_2^3|xS_3), and vertex-transitivity/semisymmetry", "not_checked": "Infinitely many remaining non-exceptional parameter pairs (k,q) in Theorems 1 and 2", "control": "REJECTED", "numbers": "(3,4): |V|=128, |Gamma|=9216, |Aut|=18432; (4,4): |V|=128, |Gamma|=9216, |Aut|=18432; (4,8): |V|=8192, |Gamma|=924844032, |Aut|=1849688064; (3,3): |V|=54, |Gamma|=1296, |Aut|=1296; (7,3): |V|=1458, |Gamma|=34992, |Aut|=34992; (7,4): |V|=2048, |Gamma|=73728, |Aut|=73728; neg_ctrl_A |Stab|=4!=36; neg_ctrl_B CD(7,4) |Aut|=73728!=147456"}

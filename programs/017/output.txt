@@ -1,0 +1,27 @@
+exit code 0 18.6 s
+C5Detector: |Aut(tau)| = 10, distinct C5 masks on 5 verts = 12
+H6 check: free=1, edges=10, c5=6, codeg2=1, quads2=1, |Aut(H6)|=60, lean_relabel=1
+C5 patterns: valid=72 (paper: 72), unique_color=51 (paper: 51)
+n=1 (exhaustive): ex=0, U(n)=0/21, iso_total=1, iso_ext=1, labeled_ext=1, uniq_Bn=1, ok=1
+n=2 (exhaustive): ex=0, U(n)=6/21, iso_total=1, iso_ext=1, labeled_ext=1, uniq_Bn=1, ok=1
+n=3 (exhaustive): ex=1, U(n)=24/21, iso_total=2, iso_ext=1, labeled_ext=1, uniq_Bn=1, ok=1
+n=4 (exhaustive): ex=2, U(n)=60/21, iso_total=3, iso_ext=1, labeled_ext=6, uniq_Bn=1, ok=1
+n=5 (exhaustive): ex=5, U(n)=120/21, iso_total=11, iso_ext=1, labeled_ext=12, uniq_Bn=1, ok=1
+n=6 (exhaustive): ex=10, U(n)=210/21, iso_total=106, iso_ext=1, labeled_ext=12, uniq_Bn=1, ok=1
+Type counts k=0,2,4,6: 1,1,3,106 (paper: 1,1,3,106)
+Claim 6.2 W(F)<=5/168 over ALL F_8: F6(c5>=3)=2, F7(c5>=8)=2, F8_extensions=6577, max_c5=20 (W_max=20/672), ok=1
+Ladder seed S(6, 8): 9 graphs
+n=7 (S(7,14)=9, nodes=434): ex=15, |Bn|=15, U(n)=336/21, iso_ext=1, uniq_Bn=1, ok=1
+n=8 (S(8,21)=80, nodes=3360): ex=22, |Bn|=22, U(n)=504/21, iso_ext=5, uniq_Bn=0, ok=1
+n=9 (S(9,31)=177, nodes=15443): ex=32, |Bn|=32, U(n)=720/21, iso_ext=6, uniq_Bn=0, ok=1
+n=10 (S(10,44)=43, nodes=23805): ex=44, |Bn|=44, U(n)=990/21, iso_ext=43, uniq_Bn=0, ok=1
+n=11 (S(11,60)=1, nodes=6721): ex=60, |Bn|=60, U(n)=1320/21, iso_ext=1, uniq_Bn=1, ok=1
+n=12 (S(12,80)=1, nodes=467): ex=80, |Bn|=80, U(n)=1716/21, iso_ext=1, uniq_Bn=1, ok=1
+n=13 (S(13,103)=0, nodes=994): ex(13)<=102 < U(13)=104, ok=1
+n=14 (averaging from n=13): ex(14)<=129 < U(14)=130, ok=1
+Section 9.1 table match (n=3..12): 1
+B_36 direct check: free=1, edges=2220, U(36)=2220, tight=1
+B_n exact bounds for n=1..216: ok=1, |B_216|=479880, U(216)=479880
+Negative controls: ctrl1(U(6)-1=9)=REJECTED, ctrl2(W<=19/672)=REJECTED, ctrl3(H6+{0,1,3})=REJECTED
+Elapsed: 0.228377 s
+{"result": "PART", "checked": "Exact ex(n,K4-) <= (n^3-n)/21, strict inequality for non-powers of 6, and equality with unique extremal graph isomorphic to B_n at powers of 6 for n=1..12; strict upper bounds ex(13)<=102<104 and ex(14)<=129<130; K4--freeness and tightness of B_1, B_6, B_36 and edge-count bounds of B_n for n=1..216; full Claim 6.2 subclaim W(F)<=5/168 over all F_8; H6 properties, type counts (1,1,3,106), and C5 pattern counts (72,51).", "not_checked": "Upper bound and uniqueness for n>=15; asymptotic Turan density pi(K4-)=2/7 and stability; full rational flag-algebra SDP certificates of Computational Claims 5.1, 6.2 (SDP inequality), 7.2, and 8.4.", "control": "REJECTED", "numbers": "ex(1..12)=[0,0,1,2,5,10,15,22,32,44,60,80]; ext_iso(1..12)=[1,1,1,1,1,1,1,5,6,43,1,1]; ex(13)<=102<U(13)=104; ex(14)<=129<U(14)=130; |B_36|=U(36)=2220; |B_216|=U(216)=479880; max_F8_c5=20(W_max=5/168); types(0,2,4,6)=(1,1,3,106); patterns=72/51; elapsed_s=0.228377"}

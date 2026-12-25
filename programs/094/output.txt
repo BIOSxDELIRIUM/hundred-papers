@@ -1,0 +1,11 @@
+exit code 0 6.5 s
+[Main Finite Claim] Proper-interval Conjecture 4.4 fails at n=3: PASS (witness L=(1,1), S(L)={1,2}, proper_intervals=0; n=0 fails=1, n=1 fails=0, n=2 fails=1)
+[Negative Control 1a] Shifted n=1 check: REJECTED
+[Negative Control 1b] Corrupted n=3 S((1,1))={0,1} check: REJECTED
+[Additional: Theorem 1] Hz(n)==Adm(n) for 0<=n<=17710: PASS (total vectors=6568519)
+[Negative Control 2] Corrupted admissibility rule: REJECTED (first mismatch at n=4)
+[Additional: Conjecture 4.3] part1(y=0..19)=PASS init_table(m=2..6)=PASS part2(4180 eqs)=PASS padovan_A000931=PASS window(4180 eqs)=PASS sharpness(k=2..17)=PASS
+[Negative Control 3] Shifted Conjecture 4.3(2) (y+2 instead of y+3): REJECTED (first mismatch at y=0, ell=1)
+[Additional: Theorem 9 & Cor 10] 0<=n<=1596: PASS (L_checked=114706, max_intervals=301722, n=9_remark=PASS)
+[Negative Control 4] Corrupted endpoint formula (b_sigma+1): REJECTED (first mismatch at n=0)
+{"result": "HOLDS", "checked": "Exact finite claim at n=3 (witness L=(1,1), S(L)={1,2}, 0 proper dominance intervals); plus n=0..2 proper-interval check; Theorem 1 Hz(n)==Adm(n) for 0<=n<=17710; Conjecture 4.3(1) for rows y=0..19, Conjecture 4.3(2) for 4180 pairs (y=0..16, 1<=ell<=f_y), Padovan A000931 match for y=0..19, initial table m=2..6, Theorem 6 window identity for 1<=k<=17 and sharpness remark at r=f_{k-1} for 2<=k<=17; Theorem 9 & Corollary 10 maximal dominance intervals for 0<=n<=1596 and n=9 remark", "not_checked": "Universal quantification over all n in N for Theorems 1, 2, 6, 9 beyond tested finite bounds, and the external Lean 4 formalization files (not attached, no network)", "control": "REJECTED", "numbers": "n=3 witness S((1,1))={1,2} proper_intervals=0; Thm1 vectors(n<=17710)=6568519; Conj4.3 col1(y=0..7)=1,2,2,3,4,5,7,9; Conj4.3(2) checked=4180; Thm9(n<=1596) L_count=114706 max_intervals=301722"}

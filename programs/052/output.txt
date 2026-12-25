@@ -1,0 +1,22 @@
+exit code 0 3.0 s
+[MAIN k=5, n=9] orbits=144 perms=362880 rank_p1=108 rank_p2=108 basis_rank=12 basis_exact_homomesic=true dim_H(5,9)=[12,12] inv_mid_orbit_sum=1270080 inv_mid_ok=true pointwise_c_star_ok=true theta9_dd=true theta9_rank=120 main_ok=true
+[TABLE k=3, n=3] orbits=1 rank=0 dim=6 expected=6 ok=true
+[TABLE k=3, n=4] orbits=2 rank=1 dim=5 expected=5 ok=true
+[TABLE k=3, n=5] orbits=2 rank=1 dim=5 expected=5 ok=true
+[TABLE k=3, n=6] orbits=12 rank=2 dim=4 expected=4 ok=true
+[TABLE k=3, n=7] orbits=12 rank=2 dim=4 expected=4 ok=true
+[TABLE k=3, n=8] orbits=48 rank=2 dim=4 expected=4 ok=true
+[TABLE k=4, n=4] orbits=2 rank=1 dim=23 expected=23 ok=true
+[TABLE k=4, n=5] orbits=2 rank=1 dim=23 expected=23 ok=true
+[TABLE k=4, n=6] orbits=12 rank=11 dim=13 expected=13 ok=true
+[TABLE k=4, n=7] orbits=12 rank=11 dim=13 expected=13 ok=true
+[TABLE k=4, n=8] orbits=48 rank=17 dim=7 expected=7 ok=true
+[CERT k=4, n=8, 18 orbits] rank_p1=17 rank_p2=17 ok=true digit_subsets=24 subsets_ok=true
+[TABLE k=5, n=5] orbits=2 rank=1 dim=119 expected=119 ok=true
+[TABLE k=5, n=6] orbits=12 rank=11 dim=109 expected=109 ok=true
+[TABLE k=5, n=7] orbits=12 rank=11 dim=109 expected=109 ok=true
+[TABLE k=5, n=8] orbits=48 rank=47 dim=73 expected=73 ok=true
+[CONTROL 1 corrupted c*] accepted=false basis_fail_count=1
+[CONTROL 2 shifted dim=11] accepted=false dim_upper=12
+[CONTROL 3 corrupted orbit_sums] accepted=false rank_p1=109 basis_fail_count=1
+{"result": "HOLDS", "checked": "Exact orbit sums on all 144 orbits of S_9 for k=5 (362880 perms), exact homomesy and linear independence of D_5 + Q*c*_{5,9}, rank mod 2^31-1 and 10^9+7, exact orbit average of inv*mid on S_9, Theta_9 invertibility/diagonal dominance, plus all Section 6 dimensions for k=3 (n=3..8), k=4 (n=4..8, 18-orbit certificate, 24 digit subsets), and k=5 (n=5..8)", "not_checked": "Analytic induction over infinitely many n >= 10 (Theorem 6) and the optional redundant n=10 column of Section 6", "control": "REJECTED", "numbers": "S9_orbits=144, S9_perms=362880, rank_k5_n9_p1=108, rank_k5_n9_p2=108, basis_rank_k5_n9=12, dim_H(5,9)=12, inv_mid_S9_orbit_sum=1270080, Theta9_rank=120, dim_H(4,7)=13, dim_H(4,8)=7, S8_18orb_rank=17, dim_H(5,8)=73, ctrl_accepted=(0,0,0)"}

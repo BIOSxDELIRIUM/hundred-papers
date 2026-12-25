@@ -1,0 +1,17 @@
+exit code 0 175.6 s
+Exhaustive search n<=11 finished in 159.668 s
+n=1 count=1 g(n)=1 best_fence=1 num_max=1
+n=2 count=2 g(n)=1 best_fence=1 num_max=2
+n=3 count=5 g(n)=3 best_fence=3 num_max=1
+n=4 count=16 g(n)=6 best_fence=6 num_max=1
+n=5 count=63 g(n)=25 best_fence=25 num_max=1
+n=6 count=318 g(n)=75 best_fence=75 num_max=2
+n=7 count=2045 g(n)=525 best_fence=525 num_max=1
+n=8 count=16999 g(n)=2384 best_fence=2100 num_max=2
+n=9 count=183231 g(n)=15372 best_fence=15372 num_max=1
+n=10 count=2567284 g(n)=107280 best_fence=76860 num_max=2
+n=11 count=46749427 g(n)=798435 best_fence=704550 num_max=1
+Q: e=298 aut=1; R: e=1613 aut=1; F(12)=4227300; F(13)=54954900; thm1_ok=1; thm2_finite_ok=1; controls_rejected=1; total_sec=159.839
+ctrl_a_rejection: g(8)=2384!=expected(2100); fence_attains(8)=0!=expected(1); 
+ctrl_b_rejection: maximisers(8)_mismatch(found=2); 
+{"result": "HOLDS", "checked": "Exhaustive unlabeled poset enumeration 1<=n<=11 (49,519,491 posets), integrality of e(P)/#Aut(P), g(n), best fence unions, and all maximisers up to isomorphism for n<=11; plus exact e(Z_m)=E_m (m<=11), exact F(n) (n<=180), Q/R bounds (n=12, 14<=n<=57), Graham bound (58<=n<=180), and eq. (3) (180<=n<=199)", "not_checked": "Analytic asymptotic proof of eq. (3) for n>=200 and Remark 1 partial search at n=13", "control": "REJECTED", "numbers": "g(1..11)=[1,1,3,6,25,75,525,2384,15372,107280,798435], best_fence(8,10,11)=[2100,76860,704550], count(11)=46749427, e(Q)=298, e(R)=1613, F(12)=4227300, F(13)=54954900, non_integral=0"}

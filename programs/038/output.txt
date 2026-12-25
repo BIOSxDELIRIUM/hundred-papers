@@ -1,0 +1,36 @@
+exit code 0 1.3 s
+Using Zenodo v2.0 catalogue: ./paper/external/zenodo_24170503/circulant-weighing-matrices-v2.0/dmgordo-circulant-weighing-matrices-a0b0e52/cwm.json
+Catalogue census (n<=1000, K<=361): total=15538, statuses={'All': 521, 'No': 12124, 'Yes': 271, 'Open': 2622}, outside=0
+Open pairs: 2622 (even=1617, odd=1005)
+Secondary (GitHub HEAD) census for comparison: total=15538, statuses={'All': 521, 'No': 12365, 'Yes': 298, 'Open': 2354}
+General-CW spectra cross-check (1<=n<=1000): W4_open=0, W4_mismatches=0; W9_open=0, W9_mismatches=0; W16_open=0
+Independent C1-C5 exclusions: 228 (even=71, odd=157)
+Direct energy-parity (C4|C5) exclusions: 11 (even=5, odd=6, C4=5, C5=6)
+  C1: app=113 [113], exc=113 [113], only=105 [105]
+  C2: app=2358 [2358], exc=0 [0], only=0 [0]
+  C3: app=637 [637], exc=114 [114], only=106 [106]
+  C4: app=803 [803], exc=5 [5], only=3 [3]
+  C5: app=1235 [1235], exc=6 [6], only=4 [4]
+Table 2 exact match: True
+Table 3 weight breakdown exact match: True (other 8 weights: open=774, exc=0)
+Table 5 density bins:
+  <=0.50      : open=2222[2222], app=1519[1519], exc=0[0]
+  (0.50,0.75] : open=275[275], app=189[189], exc=0[0]
+  (0.75,0.90] : open=88[88], app=57[57], exc=2[2]
+  (0.90,0.95] : open=21[21], app=12[12], exc=3[3]
+  (0.95,1.00] : open=16[16], app=14[14], exc=6[6]
+Table 5 exact match: True
+Table 4 verification: 11/11 valid, exact set match=True
+Appendix A verification: 228/228 valid, unique=228, exact set match with independent screen=True
+Known existing pairs (All+Yes=792): false exclusions=0
+Stored [P,N] sequences checked: 792 matrices, 1687 contractions, violations=0
+Algorithmic single-prime baseline on 11 energy-parity pairs: excluded=4 (expected 4), not_excluded=7 (expected 7), exact_match=True
+Negative controls (REJECTED):
+  corrupted_witness_exponent_table4: rejected=True (congruence 3^14 != -1 (mod 31))
+  shifted_n_even_multiplicity_appendix: rejected=True (C4 parity preconditions fail: m=8, D=2)
+  shifted_weight_154_100_not_excluded: rejected=True (app_C5=True, exc={'C1': False, 'C2': False, 'C3': False, 'C4': False, 'C5': False})
+  shifted_order_160_144_not_excluded: rejected=True ({'C1': False, 'C2': False, 'C3': False, 'C4': False, 'C5': False})
+  known_existing_CW_31_16_not_excluded: rejected=True ({'C1': False, 'C2': False, 'C3': False, 'C4': False, 'C5': False})
+  false_W4_exclusion_CW_22_4: rejected=True (C3 W4 fails for (22, 4))
+  false_W16_exclusion_improper_CW_62_16: rejected=True (C3 W16 fails for (62, 16) (general CW(62, 16) exists))
+{"result": "PART", "checked": "La Jolla v2.0 census (n<=1000, K<=361); general-CW spectra W4/W9/W16 from complete proper spectra in cwm.json; independent C1-C5 screen on all 2,622 Open pairs; exact match with Tables 2, 3, 4, and 5; independent verification and exact set equality of all 228 Appendix A certificates; zero false exclusions on all 792 All/Yes pairs and direct contraction/Theorem 1 checks on stored [P,N] sequences; algorithmic single-prime baseline split (4 vs 7) on the 11 energy-parity pairs; 7 negative controls", "not_checked": "External literature lookup tables cited in the restricted classical baseline (Millar Table 3.1, explicit cases in Arasu 1998, and explicit results in Arasu-Gordon-Zhang 2021) are not attached in ./paper", "control": "REJECTED", "numbers": "total=15538, open=2622 (even=1617, odd=1005), excluded_C1_C5=228 (even=71, odd=157), excluded_C4_C5=11 (C4=5, C5=6), table2_ok=True, table3_ok=True, table5_ok=True, table4_valid=11/11, appendix_valid=228/228, appendix_set_match=True, known_false_exc=0/792, alg_baseline_beyond_on_11=7/11"}

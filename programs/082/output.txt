@@ -1,0 +1,18 @@
+exit code 0 4.9 s
+Points in P^3(F_3): 40
+Unordered bases: 63180 (det vs mask exact on all 91390 4-tuples: yes)
+Stab(I) order: 192, B_2 orbits: 449, sum of orbit sizes: 63180
+Spot-checked mask_tau vs direct_poly_tau on 4860 deletions: exact match
+Exhaustive normalized triples: 28367820
+  min 1 basis met: 27070596
+  min 2 bases met: 1297213
+  min 3 bases met: 11
+  failures (no successful deletion): 0
+Equivalence classes among min-3-bases triples: 2
+  class B2=(0001,0110,1120,1210) B3=(0110,0120,1001,1002) count=10
+  class B2=(0001,0110,1120,1210) B3=(0110,0121,0122,1000) count=1
+Paper Prop 9.1 class multiplicities: class1=10, class2=1, exact match=yes
+Concrete witnesses: w1=(indep=1,tau=1), w2=(indep=1,tau=1)
+Negative controls: ctrlA=0 (direct=0), ctrlB=0 (direct=0), ctrlC_valid=1, ctrlC_res=1
+Elapsed seconds: 0.301942
+{"result": "HOLDS", "checked": "Exhaustive verification of the strong Alon-Tarsi basis conjecture in F_3^4 across all 28367820 normalized triples (449 Stab(I)-orbits x 63180 bases), exact 1/2/3-basis-met counts, full PGL_4(F_3) x S_3 classification of all min-3-bases triples, direct Gaussian elimination and polynomial multiplication modulo cubes on all 495 deletions of every exceptional triple, and both Prop 9.1 representatives and concrete witnesses", "not_checked": "Non-finite theorems (n<=3 over all fields of characteristic p>0, Theorems B and C for sufficiently large p, and Theorem 7.1)", "control": "REJECTED", "numbers": "bases=63180, B2_orbits=449, total_triples=28367820, min1=27070596, min2=1297213, min3=11, failures=0, equiv_classes=2, class_mults=(10,1), exc_deletions=(60,60), ctrlA=0, ctrlB=0, ctrlC=1"}

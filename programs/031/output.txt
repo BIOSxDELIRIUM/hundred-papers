@@ -1,0 +1,25 @@
+exit code 0 6.2 s
+[LEVELS] P8(37)=211 P10(37)=220 (need 222) P10(45)=299 P12(45)=316 (need 330)
+[EVEN14] n=14 N=53 P(N)=459 need=460 margin=1 PASS
+[EVEN14] n=16 N=61 P(N)=592 need=610 margin=18 PASS
+[EVEN14] n=18 N=69 P(N)=779 need=782 margin=3 PASS
+[EVEN14] n=20 N=77 P(N)=949 need=976 margin=27 PASS
+[EVEN14] n=22 N=85 P(N)=1137 need=1190 margin=53 PASS
+[EVEN14] n=24 N=93 P(N)=1339 need=1426 margin=87 PASS
+[EVEN14] n=26 N=101 P(N)=1557 need=1684 margin=127 PASS
+[EVEN14] n=28 N=109 P(N)=1792 need=1962 margin=170 PASS
+[EVEN14] n=30 N=117 P(N)=2042 need=2262 margin=220 PASS
+[EVEN14] n=32 N=125 P(N)=2309 need=2584 margin=275 PASS
+[EVEN14] n=34 N=133 P(N)=2592 need=2926 margin=334 PASS
+[EVEN14] n=36 N=141 P(N)=2890 need=3290 margin=400 PASS
+[EVEN14] n=38 N=149 P(N)=3205 need=3676 margin=471 PASS
+[EVEN14] n=40 N=157 P(N)=3536 need=4082 margin=546 PASS
+[EVEN14] n=42 N=165 P(N)=3882 need=4510 margin=628 PASS
+[EVEN14] n=44 N=173 P(N)=4245 need=4960 margin=715 PASS
+[EVEN14] n=46 N=181 P(N)=4624 need=5430 margin=806 PASS
+[EVEN14] n=48 N=189 P(N)=5019 need=5922 margin=903 PASS
+[SIGNED-PRICE] 4-vertex cases=16384 ok=true
+[CONTROL A] EVEN14 at n=12, N=45: P=347 vs need=330 -> REJECTED
+[CONTROL B] LEVELS at n=10, N=27: P=137 vs need=117 -> REJECTED
+[CONTROL C] Signed-price factor=3: -> REJECTED
+{"result": "HOLDS", "checked": "Exact integer contact recurrences LEVELS (n=8,10,12, M<=45) and EVEN14 (all even 14<=n<=48, M<=4n-3) against ceil(binom(4n-3,2)/3), all 7 printed benchmark values, and signed-price weighted-path + pivot-deletion invariant on all 16384 4-vertex weighted graphs", "not_checked": "Analytic graph lemmas justifying the recurrences (shifted contacts, local Hamiltonian closure, C6/C8-free bounds, general-order signed-price induction), even n>=50, odd n>=9, and classical small orders n in {4,5,6,7,8}", "control": "REJECTED", "numbers": "P8(37)=211, P10(37)=220<222, P10(45)=299, P12(45)=316<330, P14(53)=459<460, P16(61)=592<610, P18(69)=779<782, P48(189)=5019<5922, min_margin=1 at n=14, signed_price_4v=16384/16384, ctrl_even14_n12=347>=330, ctrl_levels_n10_N27=137>=117"}

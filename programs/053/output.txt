@@ -1,0 +1,19 @@
+exit code 0 5.3 s
+=== Step 1: Cross-checking optimized solver against naive Eq. (1) solver ===
+Cross-check 11-secret position: naive=30, fast=30 (paper=30)
+Cross-check small 0123 branches (sizes <= 24): all match naive solver.
+
+=== Step 2: Computing exact 4-digit optimal consistent totals (M=10) ===
+  [M=10, forbid_zero=0] opening 0123 (orbit=5040): total=26688 / 5040 (0.096s)
+  [M=10, forbid_zero=1] opening 1023 (orbit=1512): total=23712 / 4536 (0.338s)
+  [M=10, forbid_zero=1] opening 1234 (orbit=3024): total=23620 / 4536 (0.508s)
+Intermediate checkpoints: 0123->(1,2)=902 (paper 902), 1023->(1,2)=739 (paper 739), 1023->(2,0)=685 (paper 685)
+
+=== Step 3: Negative controls ===
+  [M=8, forbid_zero=0] opening 0123 (orbit=1680): total=7931 / 1680 (0.026s)
+  [M=8, forbid_zero=1] opening 1023 (orbit=630): total=6790 / 1470 (0.041s)
+  [M=8, forbid_zero=1] opening 1234 (orbit=840): total=6784 / 1470 (0.045s)
+Negative Control A (corrupted M=8 game): allow=7931/1680, forbid=6784/1470 -> REJECTED (OK)
+Negative Control B (shifted claims 26689 and 23619): REJECTED (OK)
+Total elapsed time: 1.473s
+{"result": "HOLDS", "checked": "exact 4-digit consistent-guessing optima over all symmetry-reduced opening classes for leading zero allowed (5,040 secrets) and forbidden (4,536 secrets), plus naive Eq. (1) cross-check", "not_checked": "bounds for lengths 5-10, unrestricted-probe 23,499 strategy, and Table 1 implementation-specific evaluation counts", "control": "REJECTED", "numbers": "allow_zero=26688/5040 (0123->(1,2)=902); forbid_zero=23620/4536 (1023=23712, 1234=23620; 1023->(1,2)=739, 1023->(2,0)=685); ctrl_M8_allow=7931/1680, ctrl_M8_forbid=6784/1470; time=1.47s"}

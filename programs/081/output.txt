@@ -1,0 +1,40 @@
+exit code 0 29.2 s
+Initialized 11698 short-normal halfspace masks.
+
+=== Table 1: Prime-power & conditional order-12 sieve (K=25, A1<=5/59) ===
+q=3: tuples=5 int_pass=3 classes=3 profiles=54 final=54
+q=5: tuples=22 int_pass=7 classes=4 profiles=302 final=0
+q=7: tuples=64 int_pass=17 classes=7 profiles=1 final=0
+q=9: tuples=175 int_pass=40 classes=19 profiles=9 final=0
+q=11: tuples=406 int_pass=34 classes=8 profiles=0 final=0
+q=13: tuples=840 int_pass=38 classes=8 profiles=0 final=0
+q=16: tuples=2508 int_pass=713 classes=401 profiles=0 final=0
+  q=16 superset reconciliation (max_s f(s)>=25): extra_tuples=21 extra_classes=12 extra_profiles=0 extra_final=0
+q=17: tuples=2508 int_pass=6 classes=1 profiles=0 final=0
+Primes 19-73: tuples=15786200 int_pass=0 classes=0 profiles=0 final=0
+q=12 (cond): tuples=233 int_pass=91 classes=65 profiles=0 final=0
+TOTAL: tuples=15792961 int_pass=949 classes=516 profiles=366 final=54
+
+=== Lemma 6.1 finite algebraic checks (1024+4096 Paulis, r=14..25) ===
+lem61_finite_ok=1
+
+=== Section 6.2: Order-6 sieve (17 canonical signatures) ===
+sig=1122222: refined=4 post_parity=1
+sig=1222223: refined=692 post_parity=266
+
+=== Section 7.1 / Table 2: Order-8 sieve (136 canonical signatures) ===
+sig=1122444: refined=134 post_parity=26
+sig=1222344: refined=134 post_parity=26
+sig=1223444: refined=148 post_parity=32
+Order-8 totals: refined=416 post_parity=84 all_3333=1 prop71_finite_ok=1
+
+=== Lemma 7.2: Diagonal involutions for order 8 ===
+classes=11 surviving_joint=0
+
+=== Algebraic & Clifford-hierarchy checks ===
+algebraic_ok=1 clifford_embeddings_ok=1
+
+=== Negative controls ===
+K=24 control: q3_final=126 q5_final=2 ord6_surv_sigs=3 ord6_1122222_ref=24 lem61_K24=0 lem61_corrupt=0 prop63_corrupt=0 clifford_corrupt=0 => control=REJECTED
+Elapsed: 21.9466 s
+{"result": "PART", "checked": "All finite computational and algebraic components of Theorem 2: 15,792,961-tuple prime-power & conditional order-12 sieve (Table 1/Cert 5.4, plus unconditional q=16 superset check), finite algebraic steps of Lemma 6.1 (1024 five-qubit & 4096 six-qubit Paulis, r=14..25 bounds), 17-signature order-6 sieve (post-parity conditional on Lemma 6.1) + Props 6.2-6.3, 136-signature order-8 sieve (Table 2, post-parity conditional on Lemma 6.1) + finite steps of Prop 7.1 + 11-class Lemma 7.2 exclusion, Lemmas 5.3-5.4 & F_3^7 Sylow-3 bound, and exact Q(sqrt(2)) Clifford-hierarchy embeddings of SO(3) subgroups into O=pi(C_2^(1)) and D_8<=pi(C_3^(1))", "not_checked": "Continuous operator-algebraic steps of Lemma 6.1 (Cauchy-Schwarz derivation of Eq. 6.1), Proposition 7.1 (operator-norm purity forcing), classical classification of finite subgroups of SO(3), and Theorems 1 & 3 (unattached SDP certificate archives)", "control": "REJECTED", "numbers": "table1_tuples=15792961, pointwise_int_pass=949 (paper 953; q16 713 vs 717), pointwise_classes=516 (paper 519; q16 401 vs 404), q16_superset_extra(cls=12, prof=0, fin=0), table1_profiles=366, table1_final=54 (ord3 supp 4/6/7=10/28/16); lem61_finite=1; ord6_sigs=17->2 (1122222:4/1, 1222223:692/266); ord8_sigs=136->3 (ref=416, pp=84, all_3333=1, prop71_finite=1); lem72_classes=11->0; clifford_O=24_D8=16_ok=1; ctrl_K24(q3=126, q5=2, lem61_K24=0)"}

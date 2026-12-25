@@ -1,0 +1,19 @@
+exit code 0 37.0 s
+Positive N=2 (K=1): code=True, KL=True, recovery=True, sym2N_cross=True
+Positive N=4 (K=2): code=True, KL=True, recovery=True, sym2N_cross=True
+Positive N=6 (K=3): code=True, KL=True, recovery=True, sym2N_cross=True
+Obstruction check N=4 (j=2): balance=True, ker=True, marg=True, trace=True, spd=True, rank=6 vs dim=8 -> obstructed=False
+Obstruction check N=6 (j=3): balance=True, ker=True, marg=True, trace=True, spd=True, rank=12 vs dim=12 -> obstructed=False
+Obstruction check N=8 (j=4): balance=True, ker=True, marg=True, trace=True, spd=True, rank=20 vs dim=16 -> obstructed=True
+Obstruction check N=10 (j=5): balance=True, ker=True, marg=True, trace=True, spd=True, rank=30 vs dim=20 -> obstructed=True
+Obstruction check N=12 (j=6): balance=True, ker=True, marg=True, trace=True, spd=True, rank=42 vs dim=24 -> obstructed=True
+Obstruction check N=14 (j=7): balance=True, ker=True, marg=True, trace=True, spd=True, rank=56 vs dim=28 -> obstructed=True
+Obstruction check N=16 (j=8): balance=True, ker=True, marg=True, trace=True, spd=True, rank=72 vs dim=32 -> obstructed=True
+Obstruction check N=18 (j=9): balance=True, ker=True, marg=True, trace=True, spd=True, rank=90 vs dim=36 -> obstructed=True
+Obstruction check N=20 (j=10): balance=True, ker=True, marg=True, trace=True, spd=True, rank=110 vs dim=40 -> obstructed=True
+Obstruction check N=22 (j=11): balance=True, ker=True, marg=True, trace=True, spd=True, rank=132 vs dim=44 -> obstructed=True
+Obstruction check N=24 (j=12): balance=True, ker=True, marg=True, trace=True, spd=True, rank=156 vs dim=48 -> obstructed=True
+Control A (corrupted N=6 code): passed=False (orthonormal=True, KL=False, recovery=False)
+Control B (corrupted N=4 code): passed=False (orthonormal=True, KL=False, recovery=False)
+Control C (shifted degree ops at N=6): obstructed=False (marginal_ok=False, rank=20 vs dim=12)
+{"result": "PART", "checked": "Exact symbolic verification of existence at N=2,4,6 (K=1,2,3: orthonormality, Knill-Laflamme via Phi_{N-1}, explicit CPTP recovery channels, and projector-to-H_{2N} Gram identity); exact rational verification of non-existence obstruction for all even N in [8,24] (balance lemma, ker(Phi_1) iso H_{2N}, (N-1)-body marginal membership of all E_{pu}^dag E_{p'u'}, and exact rational LDL^T positive definiteness of the Gram matrix); odd N trivially excluded since N/2 is not an integer.", "not_checked": "Infinitely many even N > 24 (proved algebraically for all even N >= 8 in Theorem 2, not checked individually beyond N=24).", "control": "REJECTED", "numbers": "positive codes verified at N=2(K=1),4(K=2),6(K=3); allowed Gram ranks (N=4:6<=8, N=6:12<=12); excluded Gram ranks (N=8:20>16, N=10:30>20, N=12:42>24, N=14:56>28, N=16:72>32, N=18:90>36, N=20:110>40, N=22:132>44, N=24:156>48); controls rejected: bad_N6_KL=False, bad_N4_KL=False, shifted_N6_marg=False"}

@@ -1,0 +1,17 @@
+exit code 0 173.8 s
+[*] Building PG(4,9) (q=9, n=5, K=2)...
+    1-colour control: valid=0 mono_rref=605242 mono_pairs=605242
+    Found in 0.15s; verified=1 (lines=605242, mono_rref=0, mono_pairs=0)
+    Corrupted control: valid=0 mono_rref=12 mono_pairs=12
+[*] Building PG(4,8) (q=8, n=5, K=2)...
+    1-colour control: valid=0 mono_rref=304265 mono_pairs=304265
+    Found in 0.06s; verified=1 (lines=304265, mono_rref=0, mono_pairs=0)
+    Corrupted control: valid=0 mono_rref=14 mono_pairs=14
+[*] Building PG(4,7) (q=7, n=5, K=2)...
+    1-colour control: valid=0 mono_rref=140050 mono_pairs=140050
+    Found in 72.81s; verified=1 (lines=140050, mono_rref=0, mono_pairs=0)
+    Corrupted control: valid=0 mono_rref=10 mono_pairs=10
+[*] Building PG(5,4) (q=4, n=6, K=3)...
+    Found in 44.88s; verified=1 (lines=93093, mono_rref=0, mono_pairs=0)
+    Corrupted control: valid=0 mono_rref=5 mono_pairs=5
+{"result": "PART", "checked": "chi_9(5)=2, chi_8(5)=2, chi_7(5)=2, chi_4(6)<=3", "not_checked": "chi_4(6)>=3 (lower bound cited from Cassetta 1998)", "control": "REJECTED", "numbers": "PG(4,9)(N=7381,L=605242,K=2,found=1,verified=1,ctrl_mono=12,t=0.15s); PG(4,8)(N=4681,L=304265,K=2,found=1,verified=1,ctrl_mono=14,t=0.06s); PG(4,7)(N=2801,L=140050,K=2,found=1,verified=1,ctrl_mono=10,t=72.81s); PG(5,4)(N=1365,L=93093,K=3,found=1,verified=1,ctrl_mono=5,t=44.88s); total_t=135.30s"}

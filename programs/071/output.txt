@@ -1,0 +1,6 @@
+exit code 0 7.5 s
+T* 8-term decomposition: HOLDS
+T_star rational certificate: HOLDS
+Negative control T* corrupted: REJECTED
+Negative control T_star corrupted: REJECTED
+{"result": "PART", "checked": "explicit 8-term decomposition for T*=(I,N,P,D) and rational 8-term certificate for T_star=(I,X1,X2,X3); upper bounds only", "not_checked": "lower bound rank>=8 for T*; full MaxR_K(4,4,4)=8 upper bound for all tensors", "control": "REJECTED", "numbers": "T* sum matches 4 slices; T_star identities match; corrupted objects mismatch"}

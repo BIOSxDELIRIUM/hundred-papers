@@ -1,0 +1,16 @@
+exit code 0 9.1 s
+=== 1. Hexacode K_12 witness, frames X_k, and 207,900 relations ===
+ok=True, det=729, min=4, shortest=756, frames={6: 1701}, relations=207900
+=== 2. Section 2 exact rational certificate & Bernstein table ===
+ok=True, min_slack_at0=879/17875, vertex=47/450000, m378_lhs=819/5, bernstein_mins={'B': 0.0699, '-Z_*': 0.01287, 'D': 0.0006743846818805321, 'C(t,t,1-2t)': 5.625e-05, 'C(t,h-t,h)': 5.625e-05, 'E': 3.875e-05}
+=== 3. Section 4.4 trace/rank bound over all 7-vertex 8-edge graphs ===
+ok=True, iso_graphs=97, labeled_total=203490, min_Q2=39
+=== 4. Lemma 5.3 signed averages over all 64 classes of D_6/2D_6 ===
+ok=True, max_mean_k3=11/4, max_mean_k4=3, k4_eq_classes=4
+=== 5. Section 5.7 64-coset uniqueness & unimodular isometry to K_12 ===
+ok=True, survivors=1, det_recon=729, isometry_det=1, isometry_exact=True
+=== 6. Negative controls (must ALL be rejected) ===
+Control A (corrupt hexacode): ok=False, min=3, shortest=48
+Control B (shifted m=377): ok=False, m377_lhs=-2899/5
+Control C (corrupted p=16.85): ok=False, min_slack_at0=-59/71500
+{"result": "PART", "checked": "Hexacode K_12 witness via exact Fincke-Pohst enumeration (min^2=4, 756 shortest vectors, X_6=1701, 207900 four-line relations); complete Section 2 exact rational certificate, Gegenbauer identities, C affinity in tuv, and all 6 Bernstein table rows on both halves; Section 4.4 exact rational Q_2/Q_1 positivity on all 7-vertex 8-edge graphs; Lemma 5.3 signed averages (k=3,4) over all 64 classes of D_6/2D_6; Section 5.7 64-coset uniqueness over q and explicit GL(12,Z) isometry L_recon ~= K_12", "not_checked": "Continuous/analytic upper-bound and uniqueness proof steps over all 12-dimensional real Euclidean lattices (Sections 2.1-2.4 parity-class reductions, Section 3 E_8/E_7 bounds, Sections 4.1-4.3 & 4.5 incidence counting, Sections 5.1-5.6 layer/code bounds)", "control": "REJECTED", "numbers": "det(K12)=729, min^2=4, |Min(K12)|=756, X_6=1701, relations=207900, slack_at0=879/17875, m378_lhs=819/5, graphs_7_8=97 (labeled=203490), min_Q2=39, lem53_max_k3=11/4, lem53_max_k4=3, q_survivors=1, isom_det=1, ctrlA_min^2=3, ctrlB_m377_lhs=-2899/5, ctrlC_slack=-59/71500"}

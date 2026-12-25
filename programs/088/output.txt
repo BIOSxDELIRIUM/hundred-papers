@@ -1,0 +1,2 @@
+exit code 0 1.9 s
+{"result": "PART", "checked": "Enumerated all nonzero vectors of squared norm <=2 in the explicit Lambda_11 construction from eq. (laminated); verified minimum squared norm is 2 and exactly 438 shortest vectors.", "not_checked": "Upper bound over all 11-dimensional lattices (main theorem) and the computational assumptions from earlier work.", "control": "REJECTED", "numbers": "Lambda_11: min squared norm = 2.0, count at min = 438; corrupted: min squared norm = 1.75, count at min = 32"}

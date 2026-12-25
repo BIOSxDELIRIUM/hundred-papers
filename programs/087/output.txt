@@ -1,0 +1,14 @@
+exit code 0 12.5 s
+=== Independent Verification of Theorem 1.2 (and Lemma 1.5, Lemma 2.1, Theorem 1.4) ===
+t=1 |Sigma|=1 |S_t|=1 |barS|=0 shells_ok=yes status=PASS
+t=2 |Sigma|=2 |S_t|=2 |barS|=0 shells_ok=yes status=PASS
+t=3 |Sigma|=6 |S_t|=6 |barS|=0 shells_ok=yes status=PASS
+t=4 |Sigma|=30 |S_t|=24 |barS|=6 shells_ok=yes max|T|=3/4 (tight_cnt=6) max_CCZ=11/32 (tight=6) CS=[7/16,7/16] (tight=6) status=PASS
+t=5 |Sigma|=270 |S_t|=120 |barS|=150 shells_ok=yes max|T|=3/4 (tight_cnt=150) max_CCZ=11/32 (tight=150) CS=[7/16,7/16] (tight=150) status=PASS
+t=6 |Sigma|=4590 |S_t|=720 |barS|=3870 shells_ok=yes max|T|=3/4 (tight_cnt=2700) max_CCZ=11/32 (tight=2700) CS=[13/64,7/16] (tight=2700) status=PASS
+t=7 |Sigma|=151470 |S_t|=5040 |barS|=146430 shells_ok=yes max|T|=3/4 (tight_cnt=44100) max_CCZ=11/32 (tight=44100) CS=[25/256,7/16] (tight=44100) status=PASS
+t=8 |Sigma|=9845550 |S_t|=40320 |barS|=9805230 shells_ok=yes max|T|=3/4 (tight_cnt=705600) status=PASS
+t=4 ||Pi_{U(2)} r(T_4)||_2^2 = 0.7 (dim Comm_4(U(2))=14) status=PASS
+Negative Control 1 (shifted bound 23/32 at t=4): violations=6 -> REJECTED
+Negative Control 2 (shifted gate R_4 vs 3/4 at t=4): violations=6, max|R_4|^2=49/64 -> REJECTED
+{"result": "PART", "checked": "Exhaustive enumeration from Definition 1.1 of all Sigma_{t,t} for 1 <= t <= 8: T_gate 3/4 contraction bound, 7/8 projector bound, exact 3/4 tightness (4 <= t <= 8), and Lemma 1.5 Gram shell counts N_d; Lemma 2.1, CCZ (11/32), and CS (7/16) bounds for 1 <= t <= 7 (with brute-force triple-sum cross-check at t=4,5); and direct Hilbert-Schmidt ||Pi_{U(2)} r(T_4)||_2^2 = 7/10", "not_checked": "t >= 9 for Theorem 1.2/Lemma 1.5, t >= 8 for Lemma 2.1/CCZ/CS, general V in U(2)\\Cl_1, C^{m-1}Z for m >= 4, constant-depth phase transitions, and odd-prime qudits", "control": "REJECTED", "numbers": "t=4: |Sigma|=30, max|T|=3/4 (tight=6), max_CCZ=11/32, max_CS=7/16; t=7: |Sigma|=151470, max|T|=3/4 (tight=44100), max_CCZ=11/32, max_CS=7/16; t=8: |Sigma|=9845550, max|T|=3/4 (tight=705600); ||Pi_{U(2)} r(T_4)||_2^2=0.700000; total_Sigma_1..8=10001919, total_nonperm_1..8=9955686, ctrl1_viol=6, ctrl2_viol=6"}

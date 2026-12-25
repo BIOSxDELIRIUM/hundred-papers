@@ -1,0 +1,8 @@
+exit code 0 3.2 s
+MAIN CHECK: PASS
+  DETAILS: {'bareiss_det': 36990043200, 'det_dp': 36990043200, 'det_sympy': 36990043200, 'diff': 129435075, 'pct_6dp': '0.351147', 'tr_E2_on_A': 174, 'isqrt_upper': 37160295039, 'computed_upper': 37160294985}
+NEGATIVE CONTROL [corrupted_entry_A00_5_to_6]: REJECTED (5 reasons)
+NEGATIVE CONTROL [swapped_rows_0_1]: REJECTED (3 reasons)
+NEGATIVE CONTROL [shifted_upper_bound_minus_55]: REJECTED (1 reasons)
+NEGATIVE CONTROL [shifted_det_plus_55]: REJECTED (5 reasons)
+{"result": "HOLDS", "checked": "10x10 Latin square property of A; exact Bareiss elimination and all 10 pivots; independent exact determinants via bitmask subset-DP and SymPy; divisibility by 55; difference and percentage increase over 36,860,608,125; symbolic and exact rational verification of every step of the Gram-matrix upper-bound proof yielding 37,160,294,985", "not_checked": "External OEIS A309985 historical entry (6 August 2026 value 36,860,608,125) and external Zenodo deposit (offline environment)", "control": "REJECTED", "numbers": "det_bareiss=36990043200, det_dp=36990043200, det_sympy=36990043200, diff=129435075, pct=0.351147%, tr(E^2)_on_A=174, isqrt_upper=37160295039, upper_bound=37160294985"}

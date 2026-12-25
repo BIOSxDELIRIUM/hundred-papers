@@ -1,0 +1,18 @@
+exit code 0 201.1 s
+[1] Petersen checks: {'ext_bisections': 0, 'fig1_real_5flow_ok': True, 'fig1_msg': 'Exact real circular 5/1-flow verified: 10v, 15e, range=[1, 4]', 'triad_is_petersen': True, 'negator_is_petersen': True} (0.00s)
+[2] Built L: n=61, m_int=89, girth=5 (0.00s)
+[3] L transfer check (p=14, q=3, assumption-free): {'no_violation': True, 'negator_valid_signs': 16, 'triad_valid_signs': 26, 'iterations': 3259, 'cuts_added': 3259, 'witness_info': ''} (180.65s)
+[4a] Lemma 4.2 on G_184=H_3 (14,3): {'no_solution': True, 'branches_checked': 216, 'witness_l': None}
+[4b] Lemma 4.2 on H_5 (14,3):       {'no_solution': True, 'branches_checked': 7776, 'witness_l': None} (0.12s)
+[5a] Appendix A modular (14,3)-flow on G_184: ok=True (All 184 vertices and 276 edges verified mod 14 in [3,11])
+[5b] Explicit real circular 14/3-flow lift:   ok=True (Exact real circular 14/3-flow verified: 184v, 276e, range=[1, 11/3])
+[6] Strong snark G_184: {'m25_colourable': False, 'g184_colourable': False, 'g184_edges_checked': 276, 'g184_star_colourable_count': 0} (1.07s)
+[7a] L cut check (Lemma B.1): ok=True, base_calls=1891 (0.11s)
+[7b] G_184 cut check: {'girth': 5, 'no_cyclic_cut_le_4': True, 'pent_is_cyclic_5cut': True, 'base_calls': 16836} (3.99s)
+[7c] H_5 cut check: {'girth': 5, 'no_cyclic_cut_le_4_avoiding_z': True, 'base_calls': 46665} (13.43s)
+[NC1] Shifted parameter (p=140, q=29): rejected=True, detail={'no_violation': False, 'negator_valid_signs': 16, 'triad_valid_signs': 26, 'iterations': 1, 'cuts_added': 0, 'witness_info': 'h=-3403/100, l=10597/200'} (0.66s)
+[NC2] Even cycle H_4 in Lemma 4.2: rejected=True, detail={'no_solution': False, 'branches_checked': 271, 'witness_l': ['-4', '-57/8', '-4', '4']}
+[NC3] Perturbed Appendix A flow: rejected=True (Conservation failed at 2 vertices, first=(18, 8))
+[NC4] Corrupted cubic 5-pole L (4-cycle ladder): rejected=True, witness_size=4, witness_bdry=4, base_calls=1989
+[NC5] Colourable negator: rejected_uncolourable=True
+{"result": "HOLDS", "checked": "Petersen Lemmas 3.1-3.2 with real 5-flow lift; assumption-free exact proof of Lemma 4.1 on L (no strict modular (14,3)-flow with |h|<4, |l|>=3); exact Bellman-Ford proof of Lemma 4.2 showing H_5 (m=5) and G_184=H_3 (m=3) admit no strict modular (14,3)-flow (giving Phi_c(G_184)>=14/3); Appendix A modular (14,3)-flow and explicit real circular 14/3-flow lift on G_184 (giving Phi_c(G_184)<=14/3, hence Phi_c(G_184)=14/3); strong snark check on G_184 (25-vertex 7-pole, G_184, and all 276 edge deletions); exact cycle-cut bounds (>=5) on L, G_184, and H_5-z", "not_checked": "General infinite constructions for all rationals rho in (4,14/3] and all primes l>=5 (Sections 5-7)", "control": "REJECTED", "numbers": "negator_valid_signs=16, triad_valid_signs=26, L_14_3_iters=3259, L_14_3_cuts=3259, H3_branches=216, H5_branches=7776, L_cut_calls=1891, G184_cut_calls=16836, H5_cut_calls=46665, nc1_140_29_witness=h=-3403/100, l=10597/200, nc2_H4_witness=['-4', '-57/8', '-4', '4'], nc4_bdry=4, elapsed_s=200.17"}

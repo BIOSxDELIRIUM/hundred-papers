@@ -1,0 +1,9 @@
+exit code 0 8.1 s
+Symbolic descent & induction (SymPy): PASS | checks=8/8 | []
+Seed check (G, T): PASS | []
+Address check (S, B_0..B_10): PASS | []
+22-coloring automaton & prefix: PASS | []
+Binary signature check (mu): PASS | kept_by_t=[18, 0, 0, 0, 0, 0, 0, 0, 0] | []
+Binary 9-automaton & prefix: PASS | []
+Negative controls rejected: sym_seed=True, sym_bin=True, G_bad=True, T_bad=True, S_bad=True, mu0_bad=True, add_sq=True, dap3=True, dap4=True
+{"result": "HOLDS", "checked": "All finite proof obligations AND all symbolic infinite-descent/induction algebra of Theorem 1: 8 SymPy symbolic identities covering eq.(4)/(5) block wraps, mod-15/mod-3 reductions, Lemma 2 rank formulas & cancellation, Lemma 3 descent, 68-automaton divmod induction, and binary rank equivalence & d->d/9 descent; seed sigma over 31x68 pairs, G mod 15 over 68x67 pairs, and exhaustive Lemma 3 branch implication over all 68x31^3=2,025,788 triples; address transversal S, 11-group partition of 0..351, eq.(1) over all 11x32^3=360,448 triples, 22-color block support for all a in 0..30, and all 352x68=23,936 automaton transitions; binary mu counts and all 9x9x16=1,296 Lemma 4 signature tuples; plus direct literal-definition prefix checks on seed N=4,624, 22-coloring N=23,936 (68 blocks), and binary N=59,049 (9^5).", "not_checked": "Unattached Lean 4.34.1 files (Challenge.lean, DoubleAP.lean, Solution.lean) and replay/verify.py (not attached and Lean unavailable); non-computational compactness equivalence Theorem 2 (not part of Theorem 1 or the abstract's constructions).", "control": "REJECTED", "numbers": "sympy_identities=8/8, seed_pairs=2108, seed_child_range=[0,30], G_mod15_pairs=4556, lemma3_branch_triples=2025788, addr_triples=360448, auto68_transitions=23936, bin_cases=1296, bin_kept_by_t=[18, 0, 0, 0, 0, 0, 0, 0, 0], seed_prefix=4624, prefix22=23936, prefix_bin=59049"}

@@ -1,0 +1,15 @@
+exit code 0 23.6 s
+[1] Brute-force small boards checked: 8
+  h=1 a=0 b=1 g=1 support=2 ok=YES
+  h=2 a=1 b=3 g=3 support=8 ok=YES
+  h=3 a=4 b=5 g=2 support=54 ok=YES
+  h=4 a=9 b=20 g=30 support=522 ok=YES
+  h=5 a=11 b=14 g=10 support=6388 ok=YES
+  h=6 a=8 b=10 g=8 support=90620 ok=YES
+[3] 6x6 periodic bulk ok=YES
+[4] Appendix A 2D families ok: 21/21 (18x12 protected tiles=46)
+[5] Appendix B strip families ok: 66/66
+[6] Appendix C finite boards ok: 15/15 (total perimeters checked=5862256, survivors=0)
+[7] Height-4 gluing blocks ok: 5/5, recipes=YES, potential ok=YES (min=0, max=30, init=16, trans=379665)
+[8] Negative controls rejected: nc1a=1 nc1b=1 nc2=1 nc3=1 nc4=1
+{"result": "HOLDS", "checked": "brute-force small grids (8 cases); exact full-vector column transfer h=1..6 with ledger and formula recurrence; 6x6 periodic bulk; all 21 2D periodic matrices and 2x2 prototypes with Lemma 5, exhaustive rectangles, and Lemma 8 core preservation; all 66 strip matrices and 2x prototypes with Lemma 6 and exhaustive rectangles; all 15 finite boards; 5 height-4 gluing blocks, 11 recipes, and 1024-state height-4 integer potential", "not_checked": "Section 10 restricted-tiling transfer for h=1..6 (Theorem 3); external companion files not attached", "control": "REJECTED", "numbers": "transfers=6/6 (h1:2,h2:8,h3:54,h4:522,h5:6388,h6:90620), 2d_families=21/21 (18x12_protected=46), strip_families=66/66, finite_boards=15/15, perimeters=5862256 (survivors=0), h4_blocks=5/5, h4_potential_trans=379665 (P_range=[0,30])"}

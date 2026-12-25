@@ -1,0 +1,16 @@
+exit code 0 34.2 s
+Lower bounds verified: T<256 max 16*B=522256 < 523776, D*(256)=238, D*(542)=64, D*(543)=63, run_starts=124
+T=543 cyclic endpoint: ok=1 max_full=543 max_surv=63 surv_total=33996800
+Negative controls rejected: 4/4 (degree exceeds D+1; first-hit allowance exceeded; degree exceeds D+1; first-hit allowance exceeded)
+Verified T=256 D=238 (max_full=256, max_surv=238, bb=1, elapsed=1.14309s)
+Verified T=266 D=191 (max_full=266, max_surv=191, bb=1, elapsed=3.57006s)
+Verified T=274 D=175 (max_full=274, max_surv=175, bb=1, elapsed=5.54324s)
+Verified T=279 D=167 (max_full=279, max_surv=167, bb=1, elapsed=7.04257s)
+Verified T=294 D=148 (max_full=294, max_surv=148, bb=0, elapsed=10.0598s)
+Verified T=318 D=128 (max_full=318, max_surv=128, bb=0, elapsed=14.094s)
+Verified T=355 D=108 (max_full=355, max_surv=108, bb=0, elapsed=18.4078s)
+Verified T=398 D=92 (max_full=398, max_surv=92, bb=1, elapsed=22.3807s)
+Verified T=412 D=88 (max_full=412, max_surv=88, bb=0, elapsed=23.2884s)
+Verified T=509 D=68 (max_full=509, max_surv=68, bb=0, elapsed=27.5369s)
+Verified T=536 D=64 (max_full=536, max_surv=64, bb=1, elapsed=28.8951s)
+{"result": "HOLDS", "checked": "Lower bounds for T<256, 256<=T<=543 (Eq.6 & Table 2), and T>=543; 124/124 run-start certificates independently constructed and exhaustively verified over 64948224 full inputs and 129896448 oriented deletions (7 Table-2 boundary budgets also checked by literal black-box oracle)", "not_checked": "none", "control": "REJECTED", "numbers": "n=1024, q=16, M=523776, max_16B_at_T255=522256, D*(256)=238, D*(542)=64, D*(543)=63, run_starts=124, verified=124/124, T543_surv_total=33996800, grand_full_queries=13206497978, grand_surv_queries=5443097376, controls_rejected=4/4, elapsed_s=29"}

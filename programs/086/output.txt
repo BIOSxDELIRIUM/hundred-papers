@@ -1,0 +1,8 @@
+exit code 0 5.9 s
+[Lower bound h(3)>=14] checked=715 quartets, common=0
+[Negative control: swapped T] checked=715 quartets, common=33
+[Shape count proof n=14] jordan_unrooted=135 (edge=66, vertex=69), enumerated=135, distinct_centroid_sigs=135, dual_aut_match=true, orbit_stabilizer_sum=316234143225 (23!!=316234143225), rooted_a12=451
+[Upper bound h(3)<=14] shapes=135, labelled=316234143225, sep34_pairs=16216200, centroid_types=7, matrices=2660, survivors=0
+[Negative control: shifted n=13] shapes=66, matrices=1251, survivors=1
+[Negative control: (3,3) separation on n=14] holds=false, pairs_before_fail=59152
+{"result": "HOLDS", "checked": "h(3)>=14 via all 715 quartets of T,3T,9T on Z_13 from Prop 5.1; h(3)<=14 via complete enumeration of all 135 unlabelled 14-leaf unrooted binary trees (certified by Jordan centroid recurrence 66+69=135, distinct centroid signatures, leaf-orbit vs centroid-stabilizer |Aut| equality on all 135 shapes, brute-force n! check on n=4..7, and Orbit-Stabilizer sum == 23!! = 316234143225), direct edge-separation check of all (3,4)-leaf pairs on all 135 shapes, and exhaustive 3x3 contingency-table check over all centroid-vertex partition pairs", "not_checked": "secondary claims outside h(3)=14 (general k bounds, Prop 5.2 orbit count 6, and h(4)>=22)", "control": "REJECTED", "numbers": "n13_quartets=715, n13_common=0, n13_corrupt_common=33, n14_shapes=135, n14_jordan=135 (edge=66+vertex=69), rooted_a12=451, n14_dual_aut_match=true, n14_labelled=316234143225, n14_sep34_pairs=16216200, n14_centroid_types=7, n14_matrices=2660, n14_survivors=0, n13_shapes=66, n13_matrices=1251, n13_survivors=1, n14_sep33_holds=false"}

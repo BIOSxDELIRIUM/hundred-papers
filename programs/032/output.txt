@@ -1,0 +1,11 @@
+exit code 0 5.5 s
+[Paper patterns {000,010,100,001,111}]
+  N=5: trees=4336 placements=4336 hull_candidates=0 bfs_crosschecked=100 ok=yes
+  N=6: trees=91984 placements=459920 hull_candidates=0 bfs_crosschecked=100 ok=yes
+  N=7 (r=1, V=7): fixed(P,PQ,PQR)=1,3,5 adaptive=1 minimal_nonface=yes
+  N=7 (r=2, V=10): fixed(P,PQ,PQR)=2,6,10 adaptive=2 minimal_nonface=yes
+[Negative controls]
+  Control A (corrupted 111->110, claim min=7): N5_cand=0 N6_cand=216 N6_verified=216 best_V=7 bfs_fixed(P,PQ,PQR)=1,3,5 -> REJECTED
+  Control B (shifted claim min=6 on true patterns) -> REJECTED
+  Control C (corrupted 7-world witness u_R=111): fixed(PQ,PQR)=5,5 -> REJECTED
+{"result": "HOLDS", "checked": "Exhaustive search over all 4,336 contracted rooted trees for N=5 and all 459,920 pattern-labeled contracted rooted trees for N=6 (covering all trees, edge lengths, starts, and budgets); direct walk-BFS and adaptive minimax DP on the 7-world witness (r=1,2) and 200 small trees", "not_checked": "none", "control": "REJECTED", "numbers": "trees_N5=4336, placements_N6=459920, witnesses_N5=0, witnesses_N6=0, crosschecked_trees=200, N7_r1_fixed=1/3/5, N7_r2_fixed=2/6/10, ctrl_corrupted_N6_witnesses=216, ctrl_corrupted_N6_bfs_V=7, ctrl_corrupted_N6_fixed=1/3/5"}

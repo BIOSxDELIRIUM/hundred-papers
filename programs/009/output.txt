@@ -1,0 +1,12 @@
+exit code 0 16.7 s
+[A] Enumerated nonisomorphic trees (Delta<=4) for n=1..9: [1, 1, 1, 2, 3, 5, 9, 18, 35]
+[A] Total nonisomorphic 9-vertex forests (Delta<=4): 129
+[A] NetworkX cross-check skipped: 
+[B] All 129 forests checked: 114 blocked by nested lists alone, 15 blocked by internal matchings (breakdown={'eta_1': 4, 'eta_0_forced_edge': 7, 'eta_0_deg2_bans': 4}, tie_orders_checked=27)
+[C] Materialized Cayley graph of PSL_2(F_19): ok=True, info={'n': 3420, 'edges': 6840, 'girth_ge': 10}
+[D] Explicit 9-vertex block X0 in G (N=3420): case=eta_1, obstructed=True, list_sizes=[9, 8, 8, 6, 6, 6, 6, 6, 6]
+[D] Exterior +1 rotation on exact same cover: extension_exists=True, global_balanced_ok=True (ok)
+[D] Tested 200 9-subsets directly inside G (covering 27 distinct forest isomorphism classes): all obstructed=True
+[E] Paper Section 6 Cayley group & explicit 9-vertex block: ok=True, info={'reduced_words': 39365, 'block_edges': 8, 'block_degrees': [4, 3, 3, 1, 1, 1, 1, 1, 1]}
+[F] Negative controls: {'nc1_corrupted_matching': 'REJECTED', 'nc2_rotated_exterior': 'REJECTED', 'nc3_triangle_4reg_graph': 'REJECTED', 'nc4_shifted_k10_tree': 'REJECTED'} (nc1_ext=[9, 8, 7, 1, 2, 3, 4, 5, 6], nc2_ext=[1, 2, 3, 4, 5, 6, 7, 8, 9], nc3={'reason': 'girth_too_small', 'cycle_len': 3, 'start': 0}, nc4=eta=2>1)
+{"result": "HOLDS", "checked": "Materialized 4-regular graph G of order 3420 (divisible by 9) with exact girth >= 10 verified from every vertex; exhaustive enumeration and obstruction verification of all 129 nonisomorphic 9-vertex forests (Delta <= 4) across all tie-breaking orderings; full end-to-end cover and balanced exterior coloring check on G for the explicit 9-vertex block (plus exterior +1 rotation restoring a globally balanced coloring) and 200 sampled 9-subsets; independent check of the paper's 39,365-word Cayley group and explicit block; 4 negative controls", "not_checked": "Proposition 8 for D > 4 or k > 9; infinite general claims of Theorem 1 and Corollary 2 for all graphs and all D >= 1", "control": "REJECTED", "numbers": "forests=129, lists_only=114, internal_matchings=15, tree_counts_1_to_9=[1, 1, 1, 2, 3, 5, 9, 18, 35], nx_crosscheck=False, G_order=3420, G_edges=6840, cayley_words=39365, sample_blocks=200, nc_rejected=4/4"}

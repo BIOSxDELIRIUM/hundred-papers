@@ -1,0 +1,10 @@
+exit code 0 1.1 s
+MAIN CHECK: PASS
+  Iso counts (n=1..6):          {1: 1, 2: 2, 3: 4, 4: 11, 5: 34, 6: 156}
+  Irreducible counts (n=1..6):  {1: 0, 2: 0, 3: 0, 4: 0, 5: 1, 6: 7}
+  Non-confluent counts (n=1..6): {1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 1}
+  n=6 graphs with delta >= 4:   4
+NEGATIVE CONTROL [corrupted_irreducible_list_replace_subdivK5_with_K33]: REJECTED (n=6 irreducible set mismatch: found 7 graphs, symmetric diff size 2)
+NEGATIVE CONTROL [corrupted_nonconfluent_graph_K33_instead_of_K33_plus_e]: REJECTED (n=6 non-confluent set mismatch: found 1 graphs, expected unique rep 4060; n=6 reducible-with-bad-step set mismatch: found 1 graphs)
+NEGATIVE CONTROL [shifted_degree_bound_2_instead_of_3]: REJECTED (n=4 has 1 irreducible graphs (expected 0); n=5 irreducible set mismatch: found 6, expected 1)
+{"result": "HOLDS", "checked": "Exhaustive classification of all non-isomorphic simple graphs on n <= 6 vertices under mod2-YD (deg <= 3): total isomorphism counts, exact reducibility/irreducibility, all 7 named irreducible 6-vertex graphs (4 with delta >= 4 plus K_5 u K_1, K_5 + pendant, single-edge subdivision of K_5), exact confluence via complete reachable normal-form sets across n <= 6, uniqueness of K_{3,3}+e as minimal non-confluent graph, and its explicit Proposition 2.1 witnesses", "not_checked": "General theorems (1)-(6) for arbitrary n, Petersen family invariance, asymptotics for K_n, K_{m,m}, planar families, and polyhedra/fullerenes", "control": "REJECTED", "numbers": "iso_counts_n1_to_6=[1, 2, 4, 11, 34, 156]; irred_counts_n1_to_6=[0, 0, 0, 0, 1, 7]; nonconf_counts_n1_to_6=[0, 0, 0, 0, 0, 1]; n6_delta_ge_4=4; controls_rejected=3/3"}

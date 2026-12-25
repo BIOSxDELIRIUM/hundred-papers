@@ -1,0 +1,10 @@
+exit code 0 65.9 s
+Elapsed: 64.64s
+Codimension hyperplane counts: [28, 378, 2646, 8953, 11298, 3339] (root strict: 3318)
+Root leaf obstruction (F_7): obstructed=True, choices=252, fibres=112, smt_iters=552, farkas_cuts=92736, sym_fixed=2
+Intermediate leaf obstructions: 1048575=3698 prohibs UNSAT, 1007615=892 prohibs UNSAT
+Bar-obstructed terminal masks verified: [483327, 524095, 524239, 524287, 1007487, 1015679]
+Tree closed at root 268435455: True
+Negative Control 1 (F_7/7 leaf): obstructed=False, exact_h_found=True
+Negative Control 2 (F_7 bar control n=4, 21122220): has_defect=False, c=695, b=695, betti=(0, 0, 0, 695)
+{"result": "HOLDS", "checked": "Full finite F_7 split-tree obstruction certificate: all 3339 candidate hyperplanes (codim 1..6), root P(F_7) leaf obstruction via SAT + exact integer Farkas certificates, full branching reduction at 268435455, 1048575, 1007615 (Table 1), Section 6.5 leaf UNSAT proofs for 1048575 and 1007615, universal-characteristic integral bar homology defects for all 6 terminal masks (Tables 2-3), and tree closure.", "not_checked": "Theoretical face-restriction, duality, and Lemma 6.1 reduction from an arbitrary matroid with an F_7 or F_7^* minor to P(F_7) (Section 6).", "control": "REJECTED", "numbers": "codims=[28, 378, 2646, 8953, 11298, 3339]; root_strict=3318; prohibs=(1048575:3698,1007615:892); root_smt_iters=552; root_farkas_cuts=92736; bar_defects=6/6; ctrl1_obstructed=False; ctrl2_b_eq_c=695==695; mismatches=0; elapsed_s=64.64"}

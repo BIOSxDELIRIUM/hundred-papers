@@ -1,0 +1,22 @@
+exit code 0 342.1 s
+[Upper bound] 31 blocks from Section 2 cover 455/455 triples -> VALID
+[Negative control A] 30-block truncated construction covers 444/455 triples -> REJECTED
+[Negative control B] CompletionSolver on satisfiable 31-block residuals (S=13,R=11,m=6; S=13,R=9,m=5; S=12,R=4,m=5) recovered verified 31-block coverings -> REJECTED false nonexistence (t=0.000605259s)
+[m=8] leaves=0 patterns=0 classes=0 extensions=0 raw_prop4_joins=0 (t=0.0129131s)
+[m=8 exclusion] pats=0/0 unordered_joins=0 (same=0,cross=0) failed_interval=0 failed_slack=0 skipped_stab=0 entered_pivot=0 status=EXCLUDED (t=0.0129502s)
+[m=7] leaves=50 patterns=16 classes=16 extensions=18 raw_prop4_joins=18 (t=0.145559s)
+[m=7 exclusion] pats=16/16 unordered_joins=18 (same=18,cross=0) failed_interval=0 failed_slack=13 skipped_stab=0 entered_pivot=5 status=EXCLUDED (t=0.145861s)
+[m=6] leaves=19603 patterns=1023 classes=3620 extensions=11545 raw_prop4_joins=245528 (t=8.77153s)
+[m=6 exclusion] pats=1023/1023 unordered_joins=107228 (same=11545,cross=95683) failed_interval=55134 failed_slack=29876 skipped_stab=3960 entered_pivot=18258 status=EXCLUDED (t=19.1366s)
+[m=5] leaves=369898 patterns=341 classes=92842 extensions=2378591 raw_prop4_joins=5687227122 (t=89.3589s)
+[m=5 self-check] Point-1 link from 31-block covering found in catalog: YES
+[m=5 least-pattern filter] retained classes=25873 extensions=290518 prop4_joins=41180498 (t=91.1276s)
+  [m=5 progress] patterns=50/334 joins=5838 (same=2883,cross=2955) pivots=173 t=91.1711s
+  [m=5 progress] patterns=100/334 joins=42972 (same=11658,cross=31314) pivots=1623 t=91.4232s
+  [m=5 progress] patterns=150/334 joins=191822 (same=31017,cross=160805) pivots=13903 t=93.9114s
+  [m=5 progress] patterns=200/334 joins=734457 (same=68553,cross=665904) pivots=55331 t=101.229s
+  [m=5 progress] patterns=250/334 joins=2231934 (same=124987,cross=2106947) pivots=212336 t=124.99s
+  [m=5 progress] patterns=300/334 joins=6746539 (same=210093,cross=6536446) pivots=712816 t=176.654s
+  [m=5 progress] patterns=334/334 joins=16431722 (same=290518,cross=16141204) pivots=2031937 t=294.632s
+[m=5 exclusion] pats=334/334 unordered_joins=16431722 (same=290518,cross=16141204) failed_interval=12075249 failed_slack=1297504 skipped_stab=1027032 entered_pivot=2031937 status=EXCLUDED (t=294.632s)
+{"result": "HOLDS", "checked": "Upper bound C(15,6,3)<=31 via Section 2 blocks; exhaustive lower bound C(15,6,3)>=31 via marked-link enumeration, orbit recovery, m=5 least-pattern filtering, complete same-class and cross-class joins (endpoint exchange + stabilizer symmetry), and residual pivot exclusion for all m in {5,6,7,8}", "not_checked": "None (elementary degree/excess counting Lemma 2 verified analytically; any total order on m=5 patterns is valid by Section 4)", "control": "REJECTED", "numbers": "upper_triples=455/455; ctrl_30_triples=444/455; ctrl_solver_recovered=3/3; m8(leaves=0); m7(leaves=50,pats=16,cls=16,ext=18,prop4=18); m6(leaves=19603,pats=1023,cls=3620,ext=11545,prop4=245528,same=11545,cross=95683); m5(leaves=369898,pats=341,cls=92842,ext=2378591,raw_joins=5687227122,filtered_prop4_joins=41180498,unordered_joins=16431722,same=290518,cross=16141204,pats_done=334/334); total_unordered_joins=16538968; total_cross_class=16236887; total_entered_pivot=2050200; pivots=(2050200,120952,450,0); reached_10=0; elapsed_s=294.633"}

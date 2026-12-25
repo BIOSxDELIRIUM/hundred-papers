@@ -1,0 +1,8 @@
+exit code 0 10.0 s
+Main verification: ok=True, failures=[]
+Stats: {'n': 16, 'edges': 56, 'degrees': [7], 'connected': True, 'vertex_transitive': True, 'verified_vt_pairs': 256, 'total_subsets_checked': 65536, 'total_independent_sets': 177, 'layer_counts': [1, 16, 64, 64, 32, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 'max_layer': 64, 'antichain_size': 80}
+Negative control [comparable_pair_in_antichain]: ok=False, failures=['antichain_has_comparable_pair'], rejected_as_expected=True
+Negative control [non_independent_in_antichain]: ok=False, failures=['antichain_contains_non_independent_set'], rejected_as_expected=True
+Negative control [edge_deleted_not_vt]: ok=False, failures=['not_vertex_transitive', 'layer_counts_mismatch:[1, 16, 65, 72, 44, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]', 'max_layer_mismatch:72'], rejected_as_expected=True
+Negative control [shifted_antichain_size_81]: ok=False, failures=['antichain_size_mismatch:80!=81'], rejected_as_expected=True
+{"result": "HOLDS", "checked": "Constructed G=Q_3[K_2] on 16 vertices; verified vertex-transitivity across all 256 ordered vertex pairs via automorphisms; exhaustively checked all 65,536 vertex subsets for independence and layer sizes 0..16; verified the 80-set antichain (64 independent triples + 16 antipodal pairs) is independent, pairwise incomparable, and larger than max layer size 64.", "not_checked": "None for the main finite claim; exact width s(G) and smallest counterexample order are not claimed by the paper.", "control": "REJECTED", "numbers": "n=16, edges=56, degrees=[7], connected=True, vt_pairs_verified=256, subsets_checked=65536, layers_0_to_4=[1, 16, 64, 64, 32], layers_5_to_16_sum=0, total_indep=177, max_layer=64, antichain_size=80 (triples=64, antipodal_pairs=16)"}

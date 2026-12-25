@@ -1,0 +1,7 @@
+exit code 0 16.8 s
+[Part 1 - Sections 2-4] ok=true src_cols=(68,85) src_choices=87108 src_zeros=0 T_choices_0_13=17816 T_choices_0_14=19026 B=82 D=6923 cuts=119 offdiag_triples=4 offdiag_table_match=true
+[Negative Control 1 - Corrupted S] ok=false (sum_ok=true, src_cond1=false) -> REJECTED
+[Part 2 - Prefix & Hyperplanes] sha_ok=true sha256=ffe5152c73c70939f6375489cdac9bc5c9ecfb51ba2054d850f19c8c59056a18 cut_formula_ok=true pairs=16777216 zero_vecs=0 prefix_sq_124=0 hyperplanes=123489
+[Part 2 - Prop 5.1 (D'=123)] triples=3631452 survivors=0
+[Negative Control 2 - Shifted D'=124] survivors=1 verified=true witness=(118,124,23,8,0) -> REJECTED
+{"result": "HOLDS", "checked": "Sections 2-4 finite descent/phase/row/off-diagonal-cut certificates for Theorem 1.1(1) and Section 5 8192-label prefix SHA-256, 16777216 block-pair Parikh vectors, 123489 primitive hyperplanes, and exhaustive 3631452-triple diameter<=123 obstruction for Theorem 1.1(2) / Proposition 5.1", "not_checked": "None of the paper's finite claims; the second reflection-free 9078630-triple re-enumeration in Proposition 5.1 is mathematically equivalent by translation+reflection symmetry", "control": "REJECTED", "numbers": "src_cols=68+85, src_cond2=87108 (zeros=0), T_cond2_0_13=17816, T_cond2_0_14=19026, B=82, D=6923, cuts=119, offdiag_ordered=4, sha256_match=true, pairs=16777216, hyperplanes=123489, D123_triples=3631452, D123_survivors=0, ctrl1_S_cond1=fail, ctrl2_D124_witness=(118,124,23,8,0)"}

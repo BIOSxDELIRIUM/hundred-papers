@@ -1,0 +1,6 @@
+exit code 0 1.1 s
+Witness n=27, edges=135, deg_range=[10,10], 3block_circulant=True, max_red_common=3, max_blue_common=9, is_(B4,B10)_free=True
+Single-edge criticality: additions_rejected=216/216, deletions_rejected=135/135
+Partial upper-bound checks: witness_27->28_ext=False (nodes=3, 26->27_pos_ctrl=True nodes=2); circulants_28_survivors=0/16384 (N=11_pos_ctrl=21/32)
+Negative controls (all must be False): +1_edge=False, -1_edge=False, shift_B3=False, shift_B9=False, 28v_iso=False -> REJECTED
+{"result": "PART", "checked": "Full lower bound R(B_4, B_10) >= 28 via attached 27-vertex witness (dual decoders, dual evaluators, 3-block circulant check, all 351 single-edge flips, and exact non-extendability to 28 vertices); partial upper bound via exhaustive check of all 16,384 circulant graphs on 28 vertices", "not_checked": "Full upper bound R(B_4, B_10) <= 28 across general 28-vertex graphs (Lean 4 proofs, 160,745 W17 certificates, 10,739 exact Farkas duals, and 49 dual SAT/cake_lpr refutations are not attached and exceed 1 core / 9 min from scratch)", "control": "REJECTED", "numbers": "n=27, edges=135, deg=10..10, 3block_circulant=True, max_red_common=3, max_blue_common=9, crit_add_rej=216/216, crit_del_rej=135/135, ext28_found=False (dfs_nodes=3), circ28_found=0/16384, neg_controls_rejected=5/5"}

@@ -1,0 +1,7 @@
+exit code 0 8.5 s
+[cert] loaded ./paper/anc/certificate/candidate.json: cores=35, diags=144, cells=2757, P=24, K_max=7, max_nb=15, max_nd=16
+[presburger] ok=1 (i&ii=1, iii=1) P=24 M0=4 box=(311,311,215) states_covered=292723200 time=0.47s
+[crosscheck] brute-force vs fast solver up to 20 pawns: checked=16733 mismatches=0
+[solver] T=320: positions=93537258 (T=30: 62863) P_count=230174 mismatches_vs_Q=0 remark_1A_ok=1 F3_D2j_ok=1 (78 values) solve_time=0.22s cmp_time=0.28s
+[controls] ctrlA(1-cell AB)=REJECTED (cert_reason='Prop 3(ii) fail (U\Q has no move to Q) at core='3' b=0 c=2 d=0', solver_mm=3240); ctrlB(1-cell ABC^3)=REJECTED (cert_reason='Prop 3(ii) fail (U\Q has no move to Q) at core='777' b=0 c=0 d=0'); ctrlC(shifted F3+D_{2j+1})=REJECTED; total_time=1.76s
+{"result": "HOLDS", "checked": "Unbounded Presburger verification of Proposition 3 (i)-(iii) for all b,c,d>=0 via exact finite completeness box B(M0) on candidate.json; exact game solver on all 93,537,258 positions of U with <=320 pawns compared against Q; literal brute-force cross-check up to 20 pawns; F_3+D_{2j} (2j<=154) and 1-A-column Remark", "not_checked": "none", "control": "REJECTED", "numbers": "cores=35, diags=144, cells=2757, P=24, M0=4, presburger_states_checked=292723200, prop3_ok=true, pos_T30=62863, pos_T320=93537258, P_T320=230174, solver_vs_Q_mismatches=0, bf_T20_mismatches=0, F3_D2j_ok=true, remark_1A_ok=true, ctrlA_solver_mm=3240, time_s=1.76"}

@@ -1,0 +1,7 @@
+exit code 0 28.8 s
+[Stage 1] Quadratic forms & N^{-1}: OK (minors positive: 32/32)
+[Stage 2] Symbolic exhaustion: OK (axis_candidates=1751, max_slope_bound=53, max_class_records=52, rules=290, templates=580, count_694=4496032, shortfall_694=16)
+[Stage 3] Direct recount of 580 templates (k=58,59) + n=694: OK (checked=580, n694_rules=100)
+[Stage 4] Shorter boards 12<=n<694 & n=4,8: OK (n4=9/72, n8=52/416, records=12396, max_free_s=9, max_free_d=21)
+[Controls] ctrlA(thr=694)=REJECTED, ctrlB(T+1 rules=0)=REJECTED, ctrlC(N00=8 minors=28/32)=REJECTED
+{"result": "HOLDS", "checked": "Prop 3.1 exact Sylvester minors and N^{-1}; complete symbolic exhaustion on k>=57 across all 6 even residues and 1751 candidate axis pairs yielding 290 rules (580 templates), Table 1, A_r(X)/B_r(X), sharp threshold 696 (shortfall 16 at 694); direct recount of all 580 templates at k=58,59 and 100 rules at n=694; independent direct forcing+branching enumeration of all 341 shorter even boards 12<=n<694 (12396 records, normalization, injectivity) and n=4,8", "not_checked": "Upstream far-line clipping min-cuts (Lemma 3.2 for 100<=n<3400), routing endpoint orderings, Paper I global stability (n>=19.8e9), half-row and balanced-axes theorems", "control": "REJECTED", "numbers": "axis_candidates=1751, max_slope_bound=53, rules_mod12=290, templates=580, max_E=7, interchanges=4, count_694=4496032, shortfall_694=16, short_board_records=12396, n4=9/72, n8=52/416, minors_pos=32/32, ctrl_Tplus1_rules=0, ctrl_N00_8_minors_pos=28/32"}

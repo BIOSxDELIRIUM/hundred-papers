@@ -1,0 +1,10 @@
+exit code 0 16.2 s
+Delta_1: 1 exact vertices, M(1) = 1
+Delta_2: 2 exact vertices, M(2) = 1
+Delta_3: 66 exact vertices, M(3) = 2
+Checked explicit constructions for 5 <= n <= 100: 96/96 passed (raw F_p rank cross-check passed for 11/11 orders 5..15).
+Negative control ctrl1_one_hole_nonvertex: REJECTED
+Negative control ctrl2_midpoint_6_full_lines_nonvertex: REJECTED
+Negative control ctrl3_perturbed_line_sums: REJECTED
+Negative control ctrl4_shifted_M3: REJECTED
+{"result": "PART", "checked": "Exhaustive exact vertex enumeration of Delta_1, Delta_2, Delta_3 (verifying M(1)=1, M(2)=1, M(3)=2); exact tristochasticity, 4-value membership {0,1/n,1-1/n,1}, 6 uniform full lines (2 per direction), <=2 positive entries on all other lines, and exact extremality over Q for every explicit construction 5 <= n <= 100 (with independent raw sparse F_p rank cross-check for 5 <= n <= 15 and exact Figure 3 match at n=6).", "not_checked": "Orders n > 100 (infinitely many), cited order-4 Fischer-Swart example (not printed in paper), and universal four-value lower bound of 6 full lines for all n >= 3 (Proposition 2).", "control": "REJECTED", "numbers": "|V(Delta_1)|=1 (M=1), |V(Delta_2)|=2 (M=1), |V(Delta_3)|=66 (M=2); verified 96/96 orders in [5,100], failures=0; support sizes n=5:55, n=6:72, n=10:196, n=50:4956, n=100:19906; negative controls rejected=4/4"}

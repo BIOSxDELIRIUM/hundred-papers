@@ -1,0 +1,14 @@
+exit code 0 100.9 s
+DP self-test (500 random 3x8 boards): PASS
+Enumerated dephased H_8 matrices: 151200
+Order property check: PASS
+Line sign-flip invariance (200 trials): PASS
+Order Rows: p1=3411/65536, p2=2033/2048
+Order Squares: p1=3411/65536, p2=2033/2048
+Order Triangles: p1=3411/65536, p2=2033/2048
+Main claim check: PASS (ok)
+Per-matrix invariance across 4 increasing orders: PASS (ok)
+Negative control 1 (Snake order): REJECTED (probability_mismatch) p1=57537/1048576, p2=65071/65536
+Negative control 2 (shifted target 3413/65536, 2031/2048): REJECTED (probability_mismatch)
+Negative control 3 (corrupted matrix): REJECTED (invalid_hadamard_matrix_at_0)
+{"result": "HOLDS", "checked": "Exact enumeration of all 151200 dephased (all 4954521600 labelled) order-8 Hadamard matrices; exact pair-test and triple-test success probabilities for Rows, Squares, Triangles; per-matrix forced-cell equality across Rows, Squares, row-reversed Triangles, Columns; DP self-test and sign-flip invariance", "not_checked": "Increasing-order invariance for general orders N > 8 or all ~10^22 increasing orders at N=8", "control": "REJECTED", "numbers": "dephased_H8=151200, Rows=(3411/65536,2033/2048), Squares=(3411/65536,2033/2048), Triangles=(3411/65536,2033/2048), Snake_ctrl=(57537/1048576,65071/65536), per_matrix_increasing_eq=true"}

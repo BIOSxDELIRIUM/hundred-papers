@@ -1,0 +1,16 @@
+exit code 0 21.3 s
+Band  1 [0.000200, 0.000800]: n=76 m=100 d_v=1 corners=11704 pairs=5050 margin>=262/10^9 (hp_fallback=0)
+Band  2 [0.000800, 0.002700]: n=70 m=103 d_v=1 corners=9940 pairs=5356 margin>=434/10^9 (hp_fallback=0)
+Band  3 [0.002700, 0.008000]: n=64 m=123 d_v=1 corners=8320 pairs=7626 margin>=1313/10^9 (hp_fallback=0)
+Band  4 [0.008000, 0.020000]: n=59 m=127 d_v=1 corners=7080 pairs=8128 margin>=5331/10^9 (hp_fallback=0)
+Band  5 [0.020000, 0.044000]: n=54 m=131 d_v=1 corners=5940 pairs=8646 margin>=935/10^9 (hp_fallback=0)
+Band  6 [0.044000, 0.085000]: n=51 m=119 d_v=1 corners=5304 pairs=7140 margin>=3698/10^9 (hp_fallback=0)
+Band  7 [0.085000, 0.155000]: n=48 m=104 d_v=1 corners=4704 pairs=5460 margin>=45460/10^9 (hp_fallback=0)
+Band  8 [0.155000, 0.260000]: n=45 m=109 d_v=1 corners=4140 pairs=5995 margin>=34986/10^9 (hp_fallback=0)
+Band  9 [0.260000, 0.350000]: n=42 m=85 d_v=1 corners=3612 pairs=3655 margin>=101109/10^9 (hp_fallback=0)
+Band 10 [0.350000, 0.440000]: n=50 m=80 d_v=3 corners=5100 pairs=3240 margin>=4108/10^9 (hp_fallback=0)
+Band 11 [0.440000, 0.555000]: n=50 m=81 d_v=2 corners=5100 pairs=3321 margin>=87930/10^9 (hp_fallback=0)
+Band 12 [0.555000, 0.700000]: n=50 m=59 d_v=0 corners=5100 pairs=1770 margin>=99372/10^9 (hp_fallback=0)
+Negative control (pair corruption): ok=False, stage=pair, err=band 0 pair (0,0): class inequalities failed
+Negative control (corner corruption): ok=False, stage=corner, err=band 0: corner inequality failed (min margin=-9999572/10^9)
+{"result": "HOLDS", "checked": "Full exact integer verification of Proposition 5 on ./paper/anc/tables.json: coverage of [1/5000, 7/10] (> ln 2), all structural/range constraints, all 76,044 corner inequalities (Eq. 4.1) via 128-bit Mercator log bounds, all 65,387 record pairs (326,935 Lemma 3 class inequalities) via independent trial solver and 128-bit Taylor-plus-squaring exp bounds, Table 1 match, plus Lemma 4 numerical bounds.", "not_checked": "Analytic proofs in Sections 1-4 (Theorem 1 reduction, Lemma 2 entropy inequality, Lemma 3 convexity proof, analytic derivations in Lemma 4) and re-running generate.py.", "control": "REJECTED", "numbers": "12 intervals [0.0002, 0.700000] (> ln 2), 76044 corners, 65387 pairs (326935 class inequalities), min corner margin >= 262/10^9 (> 10/10^9), high-prec fallbacks=0"}

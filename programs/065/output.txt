@@ -1,0 +1,72 @@
+exit code 0 43.7 s
+[Control 1] Chores EFX n=4, m=(3,5,5)...
+[Control 1] status=COUNTEREXAMPLE bf_checked=62720 leaves=7530 profile=(20,7,1),(20,7,1),(20,1,7),(20,1,7)
+[Control 2] Shifted strict-EF goods n=4, m=(3,1,1)...
+[Control 2] status=COUNTEREXAMPLE bf_checked=320 profile=(4,3,2),(4,2,1),(4,2,1),(4,3,2)
+[Control 3] Corrupted leaf allocation n=4, m=(4,3,3)...
+[Control 3] rejected=yes
+[<=2 types] certified 157/157 vectors, leaves=1776
+[3-type 15/186] n=4 m=(3,3,1) leaves=107 orbits=66 elapsed=0.4s
+[3-type 30/186] n=4 m=(7,1,1) leaves=210 orbits=66 elapsed=0.4s
+[3-type 45/186] n=5 m=(4,3,1) leaves=622 orbits=252 elapsed=0.5s
+[3-type 60/186] n=4 m=(9,1,1) leaves=778 orbits=66 elapsed=0.7s
+[3-type 75/186] n=4 m=(4,4,3) leaves=322 orbits=66 elapsed=1.4s
+[3-type 90/186] n=5 m=(4,4,2) leaves=696 orbits=126 elapsed=1.9s
+[3-type 105/186] n=6 m=(5,3,1) leaves=1205 orbits=462 elapsed=3.1s
+[3-type 120/186] n=5 m=(5,4,2) leaves=4439 orbits=252 elapsed=4.4s
+[3-type 132/186] n=6 m=(8,1,1) leaves=236 orbits=236 elapsed=7.5s
+[3-type 133/186] n=5 m=(10,1,1) leaves=867 orbits=126 elapsed=7.5s
+[3-type 134/186] n=6 m=(7,2,1) leaves=1998 orbits=462 elapsed=7.6s
+[3-type 135/186] n=4 m=(12,1,1) leaves=2531 orbits=66 elapsed=7.6s
+[3-type 136/186] n=6 m=(6,3,1) leaves=2274 orbits=462 elapsed=7.7s
+[3-type 137/186] n=5 m=(9,2,1) leaves=4024 orbits=252 elapsed=7.9s
+[3-type 138/186] n=6 m=(5,4,1) leaves=1765 orbits=462 elapsed=7.9s
+[3-type 139/186] n=6 m=(6,2,2) leaves=568 orbits=236 elapsed=8.0s
+[3-type 140/186] n=4 m=(11,2,1) leaves=7107 orbits=126 elapsed=8.2s
+[3-type 141/186] n=5 m=(8,3,1) leaves=5278 orbits=252 elapsed=8.4s
+[3-type 142/186] n=6 m=(5,3,2) leaves=2511 orbits=462 elapsed=8.6s
+[3-type 143/186] n=6 m=(4,4,2) leaves=999 orbits=236 elapsed=8.6s
+[3-type 144/186] n=5 m=(7,4,1) leaves=3204 orbits=252 elapsed=8.8s
+[3-type 145/186] n=6 m=(4,3,3) leaves=2237 orbits=236 elapsed=8.9s
+[3-type 146/186] n=5 m=(8,2,2) leaves=3304 orbits=126 elapsed=9.1s
+[3-type 147/186] n=5 m=(6,5,1) leaves=2575 orbits=252 elapsed=9.2s
+[3-type 148/186] n=4 m=(10,3,1) leaves=5003 orbits=126 elapsed=9.3s
+[3-type 149/186] n=5 m=(7,3,2) leaves=4620 orbits=252 elapsed=9.6s
+[3-type 150/186] n=4 m=(10,2,2) leaves=1812 orbits=66 elapsed=9.7s
+[3-type 151/186] n=4 m=(9,4,1) leaves=9001 orbits=126 elapsed=10.0s
+[3-type 152/186] n=5 m=(6,4,2) leaves=6500 orbits=252 elapsed=10.5s
+[3-type 153/186] n=4 m=(8,5,1) leaves=13973 orbits=126 elapsed=11.1s
+[3-type 154/186] n=5 m=(5,5,2) leaves=9460 orbits=126 elapsed=11.9s
+[3-type 155/186] n=4 m=(7,6,1) leaves=11707 orbits=126 elapsed=12.3s
+[3-type 156/186] n=5 m=(6,3,3) leaves=7633 orbits=126 elapsed=12.9s
+[3-type 157/186] n=4 m=(9,3,2) leaves=24858 orbits=126 elapsed=14.3s
+[3-type 158/186] n=5 m=(5,4,3) leaves=13573 orbits=252 elapsed=15.4s
+[3-type 159/186] n=5 m=(4,4,4) leaves=2190 orbits=42 elapsed=15.6s
+[3-type 160/186] n=4 m=(8,4,2) leaves=20440 orbits=126 elapsed=16.9s
+[3-type 161/186] n=4 m=(7,5,2) leaves=40648 orbits=126 elapsed=19.7s
+[3-type 162/186] n=4 m=(8,3,3) leaves=1588 orbits=66 elapsed=19.8s
+[3-type 163/186] n=4 m=(6,6,2) leaves=5794 orbits=66 elapsed=20.2s
+[3-type 164/186] n=4 m=(7,4,3) leaves=6125 orbits=126 elapsed=20.6s
+[3-type 165/186] n=4 m=(6,5,3) leaves=5307 orbits=126 elapsed=20.9s
+[3-type 166/186] n=4 m=(6,4,4) leaves=635 orbits=66 elapsed=21.0s
+[3-type 167/186] n=4 m=(5,5,4) leaves=1620 orbits=66 elapsed=21.1s
+[3-type 168/186] n=4 m=(13,1,1) leaves=4512 orbits=66 elapsed=21.2s
+[3-type 169/186] n=4 m=(12,2,1) leaves=9319 orbits=126 elapsed=21.5s
+[3-type 170/186] n=4 m=(11,3,1) leaves=3706 orbits=126 elapsed=21.6s
+[3-type 171/186] n=4 m=(11,2,2) leaves=2663 orbits=66 elapsed=21.7s
+[3-type 172/186] n=4 m=(10,4,1) leaves=9589 orbits=126 elapsed=22.1s
+[3-type 173/186] n=4 m=(9,5,1) leaves=23901 orbits=126 elapsed=23.1s
+[3-type 174/186] n=4 m=(8,6,1) leaves=18045 orbits=126 elapsed=23.9s
+[3-type 175/186] n=4 m=(7,7,1) leaves=9920 orbits=66 elapsed=24.4s
+[3-type 176/186] n=4 m=(10,3,2) leaves=37608 orbits=126 elapsed=26.7s
+[3-type 177/186] n=4 m=(9,4,2) leaves=30593 orbits=126 elapsed=28.9s
+[3-type 178/186] n=4 m=(9,3,3) leaves=6685 orbits=66 elapsed=29.4s
+[3-type 179/186] n=4 m=(8,5,2) leaves=48084 orbits=126 elapsed=33.3s
+[3-type 180/186] n=4 m=(7,6,2) leaves=36272 orbits=126 elapsed=36.4s
+[3-type 181/186] n=4 m=(8,4,3) leaves=5617 orbits=126 elapsed=36.8s
+[3-type 182/186] n=4 m=(7,5,3) leaves=8989 orbits=126 elapsed=37.5s
+[3-type 183/186] n=4 m=(6,6,3) leaves=5229 orbits=66 elapsed=37.9s
+[3-type 184/186] n=4 m=(7,4,4) leaves=1313 orbits=66 elapsed=38.0s
+[3-type 185/186] n=4 m=(6,5,4) leaves=5707 orbits=126 elapsed=38.5s
+[3-type 186/186] n=4 m=(5,5,5) leaves=2310 orbits=24 elapsed=38.6s
+{"result": "HOLDS", "checked": "Verified 186/186 three-type vectors (n=4: 102/102, n=5: 53/53, n=6: 31/31) and 157/157 <=2-type vectors with exact integer cone branch-and-bound and independent per-leaf verification", "not_checked": "none (all 186 three-type vectors and all <=2-type vectors in Theorem 1 ranges certified)", "control": "REJECTED", "numbers": "3-type_leaves_total=683597 (n4=558906, n5=104562, n6=20129), le2_leaves=1776, chores_4_(3,5,5)_ce_bf=62720, chores_ce=(20,7,1),(20,7,1),(20,1,7),(20,1,7), ef_shift_4_(3,1,1)_ce_bf=320, corrupted_leaf_rejected=1, elapsed_s=38.65"}

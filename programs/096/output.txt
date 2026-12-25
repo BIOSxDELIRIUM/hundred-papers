@@ -1,0 +1,13 @@
+exit code 0 367.5 s
+Self-checks: guard=1 remark4=1 remark5_2=1
+Negative control (B_ctrl in (3,3,3)): witness_valid=1 det=1.0(nodes=1,open=0) det=2.05(nodes=4000,open=1418)
+Regime 2A base boxes verified: 28 / 112 in 360.22 s
+  Triple (3,3,3): 10/16 masks verified
+  Triple (3,3,2): 10/16 masks verified
+  Triple (3,3,1): 8/16 masks verified
+  Triple (3,3,0): 0/16 masks verified
+  Triple (3,2,2): 0/16 masks verified
+  Triple (3,2,1): 0/16 masks verified
+  Triple (2,2,2): 0/16 masks verified
+Verified-box stats: nodes=22196 tighten=1714 square=29 axis=0 fast=3976 poly=4480 L0=904 L1=9
+{"result": "PART", "checked": "Exact rational checks of Remark 4 and Remark 5.2; 28/112 Regime 2A base boxes independently proved empty (0 open leaves) using outward-rounded interval contraction, neighborhood lemmas, 5G/4A/5E, exact int64/int128 polygon projections, and verified 55-row dual LPs (L0/L1)", "not_checked": "84/112 remaining Regime 2A base boxes exceeding the 360s 1-core budget; analytic proofs of Regimes 1 and 2B and Section 10 examples whose generators are omitted from the paper", "control": "REJECTED", "numbers": "verified_boxes=28/112; triples=[(333):10/16,(332):10/16,(331):8/16,(330):0/16,(322):0/16,(321):0/16,(222):0/16]; verified_nodes=22196; total_nodes=212196; ctrl_true_open=0; ctrl_corrupt_open=1418; elapsed_s=360.22"}

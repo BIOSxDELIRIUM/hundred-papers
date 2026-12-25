@@ -1,0 +1,16 @@
+exit code 0 10.2 s
+Using PySAT solver: cadical195
+[k=5, nu=66..295] ok=True, LB(65,5)=19, R(65,5)=20, R(66,5)=LB(66,5)=19, checked_above=230
+[k=5, 0<=c<=65] exception_count=48 (paper: 48), last_exception=65, c=64_is_exception=False
+[k=3] c*=12, nu=13, LB=8, R=9, exceptions=10 (paper: 10), valid_pairs=33
+[k=4] c*=28, nu=30, LB=11, R=12, exceptions=9 (paper: 9), valid_pairs=25
+[k=5] c*=65, nu=66, LB=19, R=20, exceptions=48 (paper: 48), valid_pairs=86
+[k=6] c*=102, nu=104, LB=23, R=24, exceptions=33 (paper: 33), valid_pairs=62
+[k=7] c*=182, nu=183, LB=34, R=35, exceptions=147 (paper: 147), valid_pairs=203
+[k=8] c*=248, nu=250, LB=39, R=40, exceptions=94 (paper: 94), valid_pairs=135
+[k=9] c*=387, nu=388, LB=53, R=54, exceptions=317 (paper: 317), valid_pairs=408
+[Explicit colourings 3<=k<=30] total_triples=32956 (paper: 32956), k=3 c=13 triples=10 (paper: 10)
+[Bridge Lemma 6, 3<=k<=40] checked=49191 (paper: 49191), failures=0
+[Negative Controls] nu(5)=65 rejected=True (['c_prev=64 is NOT an exception: [1, 19] is forced', 'c=65: [1, LB=19] is NOT forced (exception found >= claimed_nu)']); nu(5)=67 rejected=True (['c_prev=66 is NOT an exception: [1, 19] is forced']); corrupted k=5 colouring rejected=True (triple=(3, 17, 17))
+Elapsed: 0.36s
+{"result": "PART", "checked": "From definitions via PySAT + independent brute-force colouring verification: nu(5)=66 across 0<=c<=295 (R(65,5)=20=LB(65,5)+1, R(c,5)=LB(c,5) for all 66<=c<=295 closing the finite gap to the Kim-Song-Hwang 2023 bound 295, and all 48 exceptions in 0<=c<=65); full grid 0<=c<=c*(k)+20 for 3<=k<=9 (952 valid pairs, boundary R=LB+1, exception counts); explicit boundary colourings for 3<=k<=30 (32,956 triples); Lemma 6 bridge inequalities for 3<=k<=40 (49,191 valid cases).", "not_checked": "Infinite tail c > 295 for k = 5 (covered analytically by Theorem 1 and Kim-Song-Hwang 2023), c > c*(k)+20 for k in {3,4,6,7,8,9}, and general k > 9.", "control": "REJECTED", "numbers": "R(65,5)=20, LB(65,5)=19, R(66,5)=LB(66,5)=19, k=5_checked_above=230(66..295), grid_valid_pairs=952, boundaryLB=[8, 11, 19, 23, 34, 39, 53], boundaryR=[9, 12, 20, 24, 35, 40, 54], exceptionCounts=[10, 9, 48, 33, 147, 94, 317], boundaryTriples=32956, bridgeChecks=49191, corrupted_ctrl_triple=(3, 17, 17)"}

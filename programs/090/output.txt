@@ -1,0 +1,6 @@
+exit code 0 26.9 s
+[Census] 16 leave orbits (41120 valid leaves), 26848 raw completions -> 267 classes (C6=191, 2C3=32, bowtie=44), mass_ok=True, table1_ok=True (6.2s)
+[Section 3 Models] Layout A (F_7): ok=True, aut=3; Layout B (F_11): ok=True, aut=6
+[Algebraic Elimination] 267 classes solved in 19.1s: forced_collin=64, alg=203, char0=0, realizable_primes=[7, 11]
+[Negative Controls] coord_corrupt=True, char13_LayoutA=True, dropped_class_mass=True, shifted_claim=True
+{"result": "HOLDS", "checked": "Complete enumeration of all 16 leave orbits and 267 PTS(13,24) isomorphism classes with orbit-counting completeness; exact realizability and uniqueness over Z[s,t] and all bad primes F_p[s,t] for all 267 classes; direct verification of Section 3 F_7 and F_11 constructions (286 determinants, 78 pairs, tau_3=24, tau_2=6, tau_>=4=0); 4 negative controls.", "not_checked": "Pen-and-paper projective duality and double-counting reduction (Lemmas 2.2-2.3), KST's external upper bound T_3(13)<=24, and the authors' external Lean 4 / repository files.", "control": "REJECTED", "numbers": "orbits=16, valid_leaves=41120, classes=267 (C6=191, 2C3=32, bowtie=44), forced_collin=64, alg_solved=203, bad_prime_checks=11, char0_classes=0, realizable_chars=[7, 11], unique_F7=True, unique_F11=True, elapsed_s=25.3"}

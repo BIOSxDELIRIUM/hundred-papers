@@ -1,0 +1,16 @@
+exit code 0 32.6 s
+=== Main Verification: Periodic 12-fold Tiling by the Spectre ===
+Main verification passed: True
+  Placements: 54 distinct; basis det = 1
+  Spectre corners = 13, symmetries = [(0, 0)]
+  Exact 8*|S| in Z[sqrt(3)] = (24, 24) (|S| = 3 + 3*sqrt(3))
+  Exact 4*det(v,w) in Z[sqrt(3)] = (54, 54) (det = 27/2*(1+sqrt(3)))
+  Edge pairs: 378 matched / 756 total (unmatched=0, max |m|,|n|=9)
+  Straight-edged exact grid check: {'interior_tested': 400, 'boundary_skipped': 0, 'counts_seen': [12]}
+  Curved 42-gon exact grid check:  {'interior_tested': 144, 'boundary_skipped': 0, 'counts_seen': [12]}
+
+=== Negative Controls ===
+Control 1 (shifted placement): accepted=False, unmatched_edges=28, geo={'interior_tested': 36, 'boundary_skipped': 0, 'counts_seen': [11, 12, 13]}
+Control 2 (shifted target n=11): accepted=False, reasons=['area ratio != 11: (1296, 1296) != (1188, 1188)', "straight geometric check failed: {'interior_tested': 36, 'boundary_skipped': 0, 'counts_seen': [12]}"]
+Control 3 (corrupted matrix K): accepted=False, reasons=['K*b = (-2, 1) != (0, 1)', 'K*v = (3, 0) != (0, 0)']
+{"result": "HOLDS", "checked": "Exact Z[zeta] basis det(a,b,v,w)=1 and ker(K)=Lambda; exact Z[sqrt(3)] Spectre closure, simplicity, area 3+3*sqrt(3), and asymmetry; distinctness of 54 Table 1 placements; exact cancellation of all 756 edges into 378 oppositely oriented pairs modulo Lambda with explicit lattice shifts; exact area ratio 54*|S|/det(v,w)=12; direct exact point-in-polygon coverage on 20x20 grid (straight Spectre) and 12x12 grid (asymmetric 42-gon curved Spectre)", "not_checked": "Lean 4 proof files not compiled; analytical Green's theorem step for general smooth curves not formally proved (only checked via exact algebraic edge cancellation and direct exact geometry on one piecewise-linear curved Spectre)", "control": "REJECTED", "numbers": "placements=54, matched_edge_pairs=378/378, unmatched_edges=0, basis_det=1, straight_grid_interior=400/400 counts=[12], curved_grid_interior=144/144 counts=[12], ctrl1_unmatched=28 ctrl1_counts=[11, 12, 13]"}

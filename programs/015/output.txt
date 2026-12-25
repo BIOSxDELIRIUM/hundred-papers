@@ -1,0 +1,5 @@
+exit code 0 19.7 s
+original inequality holds: True
+control inequality holds: False
+control REJECTED
+{"result": "HOLDS", "checked": "exact integer inequality 50^50*7^7*43^43*82^82 < 32^32*100^100*25^50", "not_checked": "certificates through order 13456; analytic tail; full Lieb inequality", "control": "REJECTED", "numbers": "original left < right: True; corrupted left_bad < right: False"}

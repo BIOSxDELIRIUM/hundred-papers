@@ -1,0 +1,13 @@
+exit code 0 6.0 s
+n=1 shapes=1/1 states=1 all_graceful=true reached=1/1 ok=true
+n=2 shapes=1/1 states=1 all_graceful=true reached=1/1 ok=true
+n=3 shapes=1/1 states=2 all_graceful=true reached=1/1 ok=true
+n=4 shapes=2/2 states=4 all_graceful=true reached=2/2 ok=true
+n=5 shapes=3/3 states=12 all_graceful=true reached=3/3 ok=true
+n=6 shapes=6/6 states=40 all_graceful=true reached=6/6 ok=true
+n=7 shapes=11/11 states=164 all_graceful=true reached=11/11 ok=true
+n=8 shapes=23/23 states=752 all_graceful=true reached=23/23 ok=true
+n=9 shapes=47/47 states=4020 all_graceful=true reached=47/47 ok=true
+n=10 shapes=106/106 states=23576 all_graceful=true reached=106/106 ok=true
+negative_control(n=5,max_bridge_len=3): shapes=3 states=12 reached=2/3 passed=false
+{"result": "HOLDS", "checked": "Exhaustive component length-set reachability from P_n over all unrooted tree shapes and all graceful labelings for orders n=1..10, plus shape-count and nonvacuous-gracefulness checks", "not_checked": "Section 3 V_6 simultaneous-exchange example, Section 3 V_8 26286-move constructive route count, Section 4 seven-vertex spider individual-length obstruction, and general Theorem 1 / ordered color criterion proofs", "control": "REJECTED", "numbers": "shapes=[1,1,1,2,3,6,11,23,47,106]; reached=[1,1,1,2,3,6,11,23,47,106]; graceful_states=[1,1,2,4,12,40,164,752,4020,23576]; control_n5_max_bridge_3_reached=2/3"}

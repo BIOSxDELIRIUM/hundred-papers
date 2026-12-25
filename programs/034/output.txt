@@ -1,0 +1,12 @@
+exit code 0 7.8 s
+4-cube brute-force control (65536 subsets): OK
+8-cube slice DP max profiles at j=7: 465
+8-cube witness subsets verified (m=0..47): OK
+Order-ideal enumeration: active_masks=80 ideals_visited=30915 agrees_with_slices=YES
+Paper table matches computed F(0..47): YES (mismatches=0)
+8-cube orthogonality (sum x x^T = 256 I): OK
+One-row Z[sqrt(3)] bound (m=0..128): OK; contacts at m=16,32
+Upper-bound formula assembly (k=4..8): OK
+Attainment exact Q(sqrt(3)) check: 25/25 pairs; named squares 6,7,8: OK
+Negative controls: shift_B=REJECTED (fail_m=16), corrupt_F=REJECTED (fail_m=32), shift_target=REJECTED, corrupt_matrix=REJECTED
+{"result": "HOLDS", "checked": "F(0..47) on {-1,1}^8 via coordinate-slice DP (with 65536-subset 4-cube control and 48 explicit 8-cube witnesses) and independent order-ideal enumeration; exact match with paper table; 8-cube orthogonality and exact Z[sqrt(3)] proof of ||v(S)||_2 <= L(m) for all 0<=m<=128; exact Q(sqrt(3)) attainment for all 25 pairs (k,d) in {4..8}^2", "not_checked": "Lean 4 proof BadScience.lean and external cone-subdivision script (not attached/no network)", "control": "REJECTED", "numbers": "F(16)=1024, F(32)=3072, F(47)=4936, contacts=[16,32], ideals_visited=30915, max_j7_profiles=465, attainment=25/25, neg_shift_B_fail_m=16, neg_corrupt_F_fail_m=32"}

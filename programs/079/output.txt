@@ -1,0 +1,27 @@
+exit code 0 9.5 s
+[0] G-orbit bipartition structure (21 types, |(0,0)|=1): ok=True
+[1] Code C_5 & beta_rep(q_5)=16: ok=True info={'formula_ok': True, 'primal_diff_ok': True, 'primal_cost': 16, 'F_q5': 31, 'dual_gens_ok': True, 'dual_checked': 2036}
+[2] Partition orbit enumeration: ok=True stats={'num_orbits': 1147, 'stirling_per_k_ok': True, 'total_partitions': 678570, 'total_sign_checks': 66298808, 'k6_orbits': 241, 'k6_multisets': 12594}
+[3] Upper certificate (K=6,r=2 & K=4,r=4 <= 13): ok=True info={'load': '13', 'x0': '13', 'xe': '262/21', 'load_ok': True, 'signs_ok': True, 'max_sign_21x': 0, 'max_sign_21y': 0, 'sign_violations_partitions': 0, 'hc_ok': True, 'hc_checked_k6': 241, 'hc_checked_all_le6': 977, 'hc_failures': 0, 'even_ok': True, 'worst_even_21': {2: (0, 0), 4: (0, 0)}}
+[4] Lower certificate A (>= 13): ok=True c00=1 const=-13 implied_lb=13
+    A[x] 0.....BB123: R44=[eq5_even_diff(order=4<=r=4,blocks=6)] | R62=[eq2_quotient_cone(blocks=6<=K=6,gens=57,min=0)]
+    A[y] 0...BB1B2B3: R44=[eq5_even_diff(order=4<=r=4,blocks=6)] | R62=[eq2_quotient_cone(blocks=6<=K=6,gens=57,min=0)]
+    A[y] 0..B1B1B2B3: R44=[eq5_even_diff(order=4<=r=4,blocks=6)] | R62=[eq2_quotient_cone(blocks=6<=K=6,gens=57,min=0)]
+    A[x] 0.B.B.B1123: R44=[eq5_even_diff(order=4<=r=4,blocks=6)] | R62=[eq2_quotient_cone(blocks=6<=K=6,gens=57,min=0)]
+    A[y] 0.B.1.1.2.3: R44=[eq5_even_diff(order=4<=r=4,blocks=6)] | R62=[eq2_quotient_cone(blocks=6<=K=6,gens=57,min=0)]
+    A[y] 0.B.B.B.B11: R44=[eq5_even_diff(order=2<=r=4,blocks=4); eq2_quotient_cone(blocks=4<=K=4,gens=11,min=0)] | R62=[eq5_even_diff(order=2<=r=2,blocks=4); eq2_quotient_cone(blocks=4<=K=6,gens=11,min=0)]
+    A[x] 0.111232425: R44=[eq3_empty_sign(order=6,blocks=7)] | R62=[eq3_empty_sign(order=6,blocks=7)]
+    A[x] 01122343545: R44=[eq3_empty_sign(order=6,blocks=6)] | R62=[eq3_empty_sign(order=6,blocks=6); eq2_quotient_cone(blocks=6<=K=6,gens=57,min=0)]
+[5] Lower certificate K=7 (>= 16): ok=True c00=48 const=-768 implied_lb=16 wy_gens=120 wx_gens=120
+    B'[x] 0.B.B.B1123: R72=[eq2_quotient_cone(blocks=6<=K=7,gens=57,min=0)]
+    B'[y] 01122334567: R72=[eq3_empty_sign(order=8,blocks=8)]
+    B'[y] 0.1.2334455: R72=[eq3_empty_sign(order=6,blocks=7); eq2_quotient_cone(blocks=7<=K=7,gens=120,min=0)]
+    B'[y] 0.1.2.34567: R72=[eq3_empty_sign(order=8,blocks=9)]
+    B'[y] 0....B1B2B3: R72=[eq2_quotient_cone(blocks=6<=K=7,gens=57,min=0)]
+[NC1] Corrupted upper table (273->272): accepted=False info={'load': '272/21', 'x0': '272/21', 'xe': '262/21', 'load_ok': True, 'signs_ok': False, 'max_sign_21x': 2, 'max_sign_21y': 1, 'sign_violations_partitions': 4640, 'hc_ok': False, 'hc_checked_k6': 241, 'hc_checked_all_le6': 977, 'hc_failures': 1, 'even_ok': True, 'worst_even_21': {2: (0, 0), 4: (0, 0)}}
+[NC2] Corrupted lower A (7/2->3): accepted=False info={'c00': '1', 'other_zero': False, 'const': '-13'}
+[NC3] Corrupted w^x[9] (+240->-240): accepted=False info={'wy_ok': True, 'wy_min': 0, 'wx_ok': False, 'wx_min': -480}
+[NC4a] 4th-order 6-block B-word in R_{5,2}: accepted=False msg=not certified by any axiom of R_{5,2}: has_B=True, order=4, blocks=6
+[NC4b] Odd-order 5-block B-word in R_{6,2}: accepted=False msg=wrong length
+[Done] elapsed=8.34s
+{"result": "HOLDS", "checked": "m=5 (11 sites): G-orbit bipartition structure (21 types, |(0,0)|=1); q_5 from F_2 code C_5 on all 2048 subsets; exact beta_rep(q_5)=16 (primal eq.(7) + dual F expanded from M_X definition and verified on all 2036 generators); all 678570 partitions via exact G-orbits verified per k=1..11 against Stirling S(11,k) (66298808 empty-base sign checks in exact integer SOS DP); exact rational HC(pi) realizations for all 241 K=6 and all coarser K<=5 orbits (both x and y) verified on all 2^k shores; discrete r=2,4 even differences in exact integer arithmetic; lower certificate A (>=13 for R_{4,4} via axioms (3),(5) and for R_{6,2} via axioms (3),(2) with all 57 HC(pi_u) generators checked for each 6-block 4th-order word); lower certificate B'+Q (>=16 for R_{7,2} via axioms (3),(2) with 57 HC generators for 6-block words and 120 HC generators each for w^y,w^x).", "not_checked": "General analytic theorems for arbitrary m (Theorems 2, 3 for m!=5, Theorem 7, Corollaries 10-11).", "control": "REJECTED", "numbers": "partitions=678570, sign_checks=66298808, k6_multisets=12594, k6_reps=241, upper_load=13, lower_A=13, lower_K7=16, beta_rep=16, nc1_sign_violations=4640, nc1_hc_failures=1, nc3_wx_min=-480, elapsed_s=8.34"}

@@ -1,0 +1,8 @@
+exit code 0 4.5 s
+[Thm 1] |P| = 35, templates in window = 54 (idle u=v: 12, active: 42)
+[Thm 1] Full-array 4-way merges (L=4,8,12): cases=35747, reachability_exact=1, construction_exact=1, all_sorted=1
+[Thm 1] BFS frontiers (d=0..6): [1,18,195,1684,12108,71279,331243] (matches paper=1), no_len_le_7=1, witness8_valid=1, zero_prefix_invariant=1
+[Thm 2] table_matches=1, formula_matches=1, connected=1, gap_tuples=455, min_carry=3, minimizers=2, binary_minimizers=1, direct_checks_agree=1
+[Thm 2] vf4_4_reg: cols_match=1, disjoint=1, offsets_match=1, sim_matches_seq=1
+[Controls] 1a_corrupt_w8_rejected=1, 1b_len7_rejected=1, 1c_subdom_bfs_found_d=3_rejected=1, 2a_carry_le2_rejected=1, 2b_illegal_lag_rejected=1, 2c_nonbinary_rejected=1
+{"result": "HOLDS", "checked": "Thm 1: exact reachability of all 35 profiles, exhaustive BFS over all 42 active period-four templates proving no length <= 7 cleanup exists and matching frontier sizes d=0..6, 8-template witness validity on P and on 35747 full-array 4-way merges (L=4,8,12); Thm 2: wire-use table, closed-form carry identity, exhaustive 455-tuple gap enumeration over all integer retimings proving C>=3, both minimizers (0,1,-1,1,0,1,0,1) and (0,1,0,1,0,1,0,1), unique binary minimizer, and vf4_4_reg simulation", "not_checked": "Lean 4 kernel proofs, angr/Z3 binary translation validation, and empirical CPU timing benchmarks", "control": "REJECTED", "numbers": "|P|=35; active_templates=42; bfs_frontiers=[1,18,195,1684,12108,71279,331243]; total_states_d0_6=416528; full_array_cases=35747; gap_tuples=455; min_carry=3; minimizers=2; binary_minimizers=1; ctrl1c_shorter_depth=3"}

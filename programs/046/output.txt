@@ -1,0 +1,13 @@
+exit code 0 35.7 s
+Minimal shuffle squares (len <= 12): 469 (paper: 469)
+Nonsink states: 1394 (paper: 1394), pattern_detection_ok=true
+Main certificate ok: true
+Outer instances: 1394, min_outer_slack: 49343297 (paper: 49343297)
+Inner instances: 11542320, min_inner_slack: 506542 (paper: 506542)
+State '0': v=727928286 (paper: 727928286), f('0')=40919844 (paper: 40919844), 5*(v-f/2)*2=7074683640 (paper: 7074683640)
+Max table entry: 1000000000
+Section 5 beta^3000 >= (747/707)^30 > 5: true
+Section 6 ceil(3.537^12) == 3833723: true
+Negative control 1 (lambda=3.538): REJECTED [outer inequality (2) failed at state 0]
+Negative control 2 (corrupted entry): REJECTED [inner inequality (3) failed at s=48 h=11 idx=499]
+{"result": "HOLDS", "checked": "All minimal shuffle squares of length <= 12 over 5 letters, renaming suffix automaton, 50-norm + 220-sweep integer table, direct verification of all 1394+1 outer inequalities (2) and all 11542320+8280 inner inequalities (3) over all 8280 nonempty descriptors, budget/nonnegativity bounds, Section 4 example values, exact BigUInt verification of (3537/3535)^3000 >= (747/707)^30 > 5, and ceil(3.537^12) == 3833723", "not_checked": "Analytical counting proofs (Lemmas 2 and 4, Proposition 3, Corollary 5), Lean 4 kernel formalization, and polynomial-time rank/unrank implementation examples", "control": "REJECTED", "numbers": "patterns=469, nonsink_states=1394, descriptors=8280, outer_instances=1394, inner_instances=11542320, v_s0=1000000000, min_outer_slack=49343297, min_inner_slack=506542, v_state0=727928286, f_state0_0=40919844, max_entry=1000000000, sec5_beta3000_gt_5=true, sec6_ceil12_ok=true, ctrl1_min_outer_slack=-658180000, ctrl2_min_inner_slack=-377"}

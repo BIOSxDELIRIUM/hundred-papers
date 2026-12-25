@@ -1,0 +1,14 @@
+exit code 0 29.4 s
+[k=1 check] dim(Lambda^3 C^6)=20 nu_3(1)=10 n=10 decomps=1 n=10 eq2_sign=-1 => e_3(10)=20 (shifted n=10 REJECTED for e_3(n)=4n; e_3(n)>=4n for n>=11)
+[prefix n=11] matchings=32 decomps=1 (paper 1) |signed|=1 (paper 1) ok=YES
+[prefix n=15] matchings=85 decomps=1 (paper 1) |signed|=1 (paper 1) ok=YES
+[prefix n=18] matchings=157 decomps=149 (paper 149) |signed|=13 (paper 13) ok=YES
+[crosscheck n=18 exhaustive] checked=149 sgn_eq2=-13 sgn_eq3=13 eq3_inc_match=1 eq2_eq3_consistent=1 ok=YES
+[prefix n=20] matchings=243 decomps=78366 (paper 78366) |signed|=104 (paper 104) ok=YES
+[crosscheck n=20 sample] checked=500 eq3_inc_match=1 eq2_eq3_consistent=1 ok=YES
+[prefix n=21] matchings=278 decomps=383273 (paper 383273) |signed|=599 (paper 599) ok=YES
+[main n=22] distinct=1 partitions=1 22-regular=1 matchings=336 (paper 336) decomps=8564818 (paper 8564818) |signed|=2690 (paper 2690) ok=YES
+[crosscheck n=22 sample] checked=500 eq3_inc_match=1 eq2_eq3_consistent=1 ok=YES
+[negative control: corrupted n=15 duplicate group] matchings=104 decomps=8 signed=0 brute_eq2=0 rejected_as_witness=YES
+[elapsed] 24.6097 s
+{"result": "HOLDS", "checked": "k=1 lower bound nu_3(1)=10<11; n=22 88-triple hypergraph structure, 336 matchings, 8564818 decompositions, +-2690 signed sum; Section 4 table n=11,15,18,20,21; direct Eq.(2)/Eq.(3) sign cross-checks", "not_checked": "Theoretical algebraic proof of Theorem 1 (P_J(w_n)=+-q_k^n) and general asymptotic bounds in Theorem 2", "control": "REJECTED", "numbers": "k1_dim=20,nu3_1=10,n22_matchings=336,n22_decomps=8564818,n22_abs_signed=2690,table=n11:1/1;n15:1/1;n18:149/13;n20:78366/104;n21:383273/599;ctrl_dup_n15_decomps=8,ctrl_dup_n15_signed=0"}

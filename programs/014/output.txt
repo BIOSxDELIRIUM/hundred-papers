@@ -1,0 +1,11 @@
+exit code 0 6.5 s
+r=2 actual_count=52 expected=52 condition_count=52 equal=1
+r=4 actual_count=988 expected=988 condition_count=988 equal=1
+r=8 actual_count=24968 expected=24968 condition_count=24968 equal=1
+L(16,16)=27873 expected=27873
+R(16,16)=24968 expected=24968
+diag_violations=49 expected=49
+quad_violations=2856 expected=2856
+both_violations=0 expected=0
+control r=4 no-quad: actual=988 condNoQuad=1096 rejected=1
+{"result": "PART", "checked": "exact characterization R(2r,2r) for r=2,4,8 by DP enumeration of all binary Young diagrams and comparison to linear+diagonal+quadratic conditions; L(16,16) breakdown: 27873 linear, 2856 quadratic violations, 49 diagonal violations, 24968 reachable", "not_checked": "explicit 835-comparator merger, 556 pure quadratic failures, f(16,16)<=1719, S(256)<=3639, S(65536)<=3864267", "control": "REJECTED", "numbers": "r=2:52, r=4:988, r=8:24968; L(16,16)=27873, R(16,16)=24968, diag=49, quad=2856"}

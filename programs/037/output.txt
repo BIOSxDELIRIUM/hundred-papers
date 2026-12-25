@@ -1,0 +1,9 @@
+exit code 0 11.3 s
+Phi_3 pairing check (k=0..8): 1, -6, 18, -36, 51, -54, 36, 12, -99
+Z_2 = 24, D_4(Latin squares) = 576, A_2(4,1) = -72
+A_2(8,1): comb=-1088640 pairing=-1088640
+A_2(10,1): comb=-80123904 pairing=-80123904
+A_2(14,1): pairing=-1635820572672
+Paper check: PASS (all checks passed)
+Negative controls: bad_phi=REJECTED (Phi_3 coefficient mismatch at z^3); bad_res=REJECTED (scalar criterion residue mismatch for p=5); bad_C3=REJECTED (canonical-layer source C_3 mismatch)
+{"result": "PART", "checked": "Phi_3=(1-2z)(1+4z^3)/(1+z)^4 from 4-index superalgebra pairing (k=0..16) and all-orders canonical-layer source C_3 and radial reduction R_2 (Z_2=24); A_2(N,1) from pairing (N=0..14) and directly from arc-disjoint derangements and determinants (N=0..10, including N=8,10); D_4=576 from Latin squares; Section 7 table and agreement of Theorems 2.6, 6.3 and Proposition 2.1 for (p,n)=(5,8),(7,10),(11,14)", "not_checked": "direct computation of D_8, D_10, D_14 from [prod x_ij] det(X)^n or Latin squares of orders 8, 10, 14 (cited from external preprint [AT1116]) and direct derangement enumeration for A_2(14,1)", "control": "REJECTED", "numbers": "Z_2=24; phi_3[0..8]=[1,-6,18,-36,51,-54,36,12,-99]; D_4=576; A_2(8,1)=-1088640; A_2(10,1)=-80123904; A_2(14,1)=-1635820572672; (p=5,n=8: T_5=4, res=3); (p=7,n=10: T_7=0, res=6); (p=11,n=14: T_11=5, res=7)"}

@@ -1,0 +1,11 @@
+exit code 0 52.4 s
+Using PySAT solver: cadical195
+Contraction tables: init=True, step2=True, step3=True, cap=True (unsymmetrized), boundary_comp=True
+Coincidence(6,7,8)=True, Distinctness+Separation(>=9)=True
+Base N=6: rank=62/62, bells=21/21, Q(K_126O)=4, Q(W_H)=-4, W_H_indep=True
+All-N elimination Q2=True: {'pairs': 40, 'four_sets': 323, 'four_rounds': 4, 'four_values': [0, 2, 4], 'le2_ladder_configs': 31, 'large_even_supports': 1650, 'large_base6': 7, 'large_direct': 1640, 'large_via5': 3}
+All-N elimination Q3=True: {'pairs': 54, 'four_sets': 891, 'four_rounds': 5, 'four_values': [0, 2, 4], 'le2_ladder_configs': 903, 'large_even_supports': 56912, 'large_base6': 7, 'large_direct': 56894, 'large_via5': 11}
+Concrete full-space exact ranks: {'N6_Q2': '62/62', 'N7_Q2': '126/126', 'N8_Q2': '254/254', 'N9_Q2': '510/510', 'N9_Q3': '510/510'}
+Table 1 (N=6..12)=True, Tripartite Q2 (N=6..12)=True
+Negative controls rejected: nonfacet_rank(61<62,bells=21)=True, corrupted_contraction=True, shifted_sep_N8=True, shifted_coinc_N9=True
+{"result": "HOLDS", "checked": "All discrete components of Theorems 1 & 2 for ALL N >= 6: exhaustive pairwise verification of synthesized K_{2,4} contraction tables (init, step2, step3, cap) and boundary composition; support size 22+2k, primitivity, superbalancedness; complete bounded-size parity-elimination proof of Proposition 3 (N=6 exact rank 62, all canonical 4-sets & {0,2,4} values, chain monotonicity, all canonical even sets >=6 with <=2/chain); coincidence for N=6..8 and separation for all N>=9; direct full-space exact rank 2^N-2 for N=6..9; Table 1 and Section 5 tripartite identity for N=6..12.", "not_checked": "Continuous extension from rational to real edge weights (follows by continuity of min-cut on finitely many cuts) and equality of Q-rank and R-rank (follows from nonzero minors), which are analytic/algebraic arguments in the text.", "control": "REJECTED", "numbers": "{\"N6_base_rank\": 62, \"Q2_all_N_4sets_large\": \"323/1650\", \"Q3_all_N_4sets_large\": \"891/56912\", \"concrete_ranks\": {\"N6_Q2\": \"62/62\", \"N7_Q2\": \"126/126\", \"N8_Q2\": \"254/254\", \"N9_Q2\": \"510/510\", \"N9_Q3\": \"510/510\"}, \"contraction_tables_verified\": \"init(16)=True,step2(24)=True,step3(48)=True,cap(384,unsymmetrized)=True,comp=True\", \"ctrl1_nonfacet_rank\": 61, \"elapsed_sec\": 22.41}"}

@@ -1,0 +1,16 @@
+exit code 0 11.4 s
+=== Independent Verification of Four-Integer Additive-Square-Free Word ===
+[0] Table parsing & basic invariants: PASS (ord=3263, rep=80)
+[1] Table 1.1 ternary obstruction: PASS (len7=3, len8=0)
+[2] Appendix A Path Lemma (Lemma 3.2): PASS (triples=704880, left=10014992, sign=1760576)
+[3] Section 3 Raw Word (Prop 3.1): PASS (dB=[-429,421], dC=[-338,327], zero_diffs=279 in [-173,173], third_triples=411445, inputs=2021)
+[4] Section 4 Rebasing J (Table 4.1): PASS (eq_pairs=180, cuts=756, keys=207, ktriples=2003, ctriples=92184, fail=0)
+[4] Section 4 Rebasing K (Table 4.1): PASS (eq_pairs=0, cuts=1368, keys=596, ktriples=3150, ctriples=32484, fail=0)
+[5] Section 5 Lattice & 8 candidates: PASS (candidates=8)
+[6-7] Inverse R & Forward F exclusion (Table 7.1): PASS
+    R: K_lifts=14432, mid=2936, J_prod=52285, keys=633 (137,330,166), bits=334312
+    F: S=300, grids=1338, off_triples=43652, obs=136648, keys=983, bits=42131
+    Intersection: shared_keys=186, shared_bits=0, ex(-1,359,46,6): R_bits=63, bit2387=1, F_exact_two=1
+[8] Section 2.5 / App C & D word queries & 4000-term direct check: PASS
+[NC] Negative controls: NC1(bad_target_bits=4218)=REJECTED, NC2(bit_flip_path)=REJECTED, NC3(bad_alphabet_1234)=REJECTED
+{"result": "HOLDS", "checked": "Table 1.1 ternary obstruction; Appendix A path lemma (704880 triples); Section 3 raw word bounds, 279 zero-diff offsets, 411445 third-count triples, no xxx; Section 4 rebasing for J and K (Table 4.1); Section 5 observation bounds, lattice basis, Cramer bounds, 8 nonzero candidates; Section 6-7 inverse catalogue R and forward scan F intersection (Table 7.1); Section 2.5 / App C & D word queries and 4000-term prefix check", "not_checked": "none (all finite computational steps of Theorem 1.1 verified)", "control": "REJECTED", "numbers": "ternary_len8=0, path_triples=704880, path_left=10014992, path_sign=1760576, raw_dB=[-429,421], raw_dC=[-338,327], raw_third_triples=411445, rebaseJ_fail=0, rebaseK_fail=0, R_keys=633, R_bits=334312, F_keys=983, F_bits=42131, shared_keys=186, intersection_bits=0, nc1_bits=4218"}

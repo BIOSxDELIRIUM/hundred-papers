@@ -1,0 +1,17 @@
+exit code 0 21.1 s
+=== Independent Verification: Four-Period Pinwheel Scheduling (13/15) ===
+[Base <=5 tasks] word=[0,1,2,3,4], all bounds == 1/5 closed: OK
+[Sharpness obstruction (5,6,6,6,6,30), density=13/15+1/30] infinite_schedule=false (expected false, states=381)
+[Tight boundary (5,6,6,6,6), density=13/15] infinite_schedule=true (expected true, states=41)
+[Section 1 counterexample] grouped (2,3,65/2) infinite_schedule=false (expected false, states=93); ungrouped (6,6,6,9,9,9,65/2) certified=true
+[Four 10-task families] Verified 75/75 order regions (63 empty by reverse inequalities, 12 nonempty covered).
+  Family 2,6: 5 regions (2 empty, 3 nonempty, 100 covered leaves)
+  Family 3,5: 60 regions (52 empty, 8 nonempty, 176 covered leaves)
+  Family 4,4: 6 regions (6 empty, 0 nonempty, 0 covered leaves)
+  Family   7: 4 regions (3 empty, 1 nonempty, 4 covered leaves)
+  Distinct cyclic words used: 81 (pool=81, max_len=450), total tree nodes=611, covered_leaves=280, empty_leaves=63
+[Negative Control A - corrupted word #0 in region 7:u1>=a>=u2>=u3] replay_ok=false, fresh_leaf_covered=false, rejected=true
+[Negative Control C - corrupted Motzkin certificate] accepted=false, rejected=true
+[Negative Control D - non-bijective symbol reuse] accepted=false, rejected=true
+[Negative Control B - shifted density 13/15 + 1/30] rejected=true
+{"result": "PART", "checked": "75/75 order regions of the 4 ten-task families (Table 1 + Section 3 reverse inequalities) with independent cyclic-word cover, explicit task-to-symbol bijections with per-variable minimum over all tasks, and exact arbitrary-precision rational Motzkin/Farkas certificates re-verified standalone; <=5-task base case; exact finite-state proof of sharpness obstruction (5,6,6,6,6,30) vs tight (5,6,6,6,6) and Section 1 counterexample (2,3,65/2) vs ungrouped (6,6,6,9,9,9,65/2)", "not_checked": "the <=9-task finite cover (9,494 cyclic words of length up to 3,348 and LRAT refutation archived on Zenodo, not attached) and the Lean 4.19.0 formalization of the analytic reductions", "control": "REJECTED", "numbers": "regions_verified=75/75 (empty=63, nonempty=12), words_used=81, max_word_len=450, tree_nodes=611, covered_leaves=280, empty_leaves=63, obstruction_states=381, elapsed_sec=6.63"}

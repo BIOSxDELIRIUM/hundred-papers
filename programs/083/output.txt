@@ -1,0 +1,8 @@
+exit code 0 2.3 s
+(6,32): rounds=15, min=0, max=14, def1=True
+(6,32): phi(0)+phi(191)=0+14=14, phi(38)+phi(153)=3+10=13, bad=[38, 76, 115, 153], tables_match=True
+(6,32) highest-cell: inc_bad=[38, 76, 115, 153] (def1=False), dec_ok=True, ref_ok=True
+Scan kn<=400: k=1 count=400, k>=2 count=2068, asymmetric=[(6, 32), (6, 64)], def1_failures=0
+Observation 3 map f: cycles=42, fixed=[0, 38, 76, 115, 153, 191], sym_violations=0
+Negative controls: ctrl1_def1=False, ctrl1_ce=False, ctrl2_ce=False, ctrl2_asym=False, ctrl3_(6,31)_asym=False (bad=[])
+{"result": "HOLDS", "checked": "(6,32) algorithm output, Definition 1, symmetry violation set {38,76,115,153}, printed Tables 1-2, highest-cell variants (increasing/decreasing/reflected) and phi_up+phi_down, full scan of all 2468 pairs (k>=1,n>=1,kn<=400) with Definition 1 and (6,64) details, 3 Butler-Graham anchor tables, and Observation 3 bijection f; two independent cycle finders cross-checked every round", "not_checked": "Lean 4 formalization artifact (Proofs/BGShuffle.lean not attached and Lean 4 not in runtime environment)", "control": "REJECTED", "numbers": "(6,32): phi(0)+phi(191)=0+14=14, phi(38)+phi(153)=3+10=13, bad=[38, 76, 115, 153], rounds=15; highest_bad=[38, 76, 115, 153]; scan_pairs=2468 (k>=2:2068, k=1:400), asymmetric=[(6, 32), (6, 64)]; (6,64): rounds=18, f_cycles=42, cycle_finder_disagreements=0"}

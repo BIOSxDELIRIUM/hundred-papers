@@ -1,0 +1,8 @@
+exit code 0 453.7 s
+Lower bound (14 signed basis vectors): ok=1 pairs=91 d=[2.000000000,2.000000000]
+Neg control 1 (15 pts with origin): ok=0 d=[1.000000000,2.000000000]
+Neg control 2 (perturbed 14 pts): ok=0 d=[2.000000000,2.010000000]
+Neg control 3 (Case 1 shifted threshold 13.50): status=REJECTED nodes=146 witness_bound=13.742591351 sec=0.031258368
+Case 2 (Exhibit 17, m=10 on 5 axes, threshold 14.0): status=LIMIT leaves=680052 max_leaf=13.999999975 depth=41 sec=120.008348866
+Case 1 (Exhibit 16, m<=10 general, threshold 14.0): status=LIMIT leaves=1450229 max_leaf=14.000000000 depth=48 sec=330.009616684
+{"result": "PART", "checked": "Lower bound e(l_1^7) >= 14 (14 signed basis vectors, 91 pairs at l_1-distance 2); attempted m <= 10 upper bound (Case 1 status=2, Case 2 status=2)", "not_checked": "Unclosed portion of m <= 10 (if any) and all m in {11, 12, 13, 14} owners", "control": "REJECTED", "numbers": "lb_pts=14, lb_dist=2.000000000, case1_leaves=1450229, case1_max=14.000000000, case1_sec=330.01, case2_leaves=680052, case2_max=13.999999975, case2_sec=120.01, neg_thresh_witness=13.742591"}

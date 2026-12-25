@@ -1,0 +1,15 @@
+exit code 0 38.9 s
+Using PySAT solver: cadical195
+Built unordered (1..16) and ordered (1..12, streaming 13) trees in 1.74s
+m= 6 unordered              shapes=    6 red=    2 B=   45 R=     6 counts=True down=True up=True (0.00s)
+m= 7 unordered              shapes=   11 red=    6 B=   45 R=    39 counts=True down=True up=True (0.01s)
+m= 8 ordered[full:365v]     shapes=  429 red=  154 B= 1302 R=  3774 counts=True down=True up=True (0.12s)
+m= 9 unordered              shapes=   46 red=   20 B=   97 R=   198 counts=True down=True up=True (0.01s)
+m=10 unordered              shapes=   98 red=   45 B=  206 R=   441 counts=True down=True up=True (0.02s)
+m=11 ordered[d1:405v]       shapes=16796 red= 6834 B=57762 R=196236 counts=True down=True up=True (1.80s)
+m=12 unordered              shapes=  451 red=  223 B=  982 R=  2167 counts=True down=True up=True (0.07s)
+m=13 unordered              shapes=  983 red=  449 B= 2178 R=  4837 counts=True down=True up=True (0.19s)
+m=14 unordered              shapes= 2179 red=  971 B= 4849 R= 10891 counts=True down=True up=True (0.46s)
+Infinite m>=15 rule: passed=True profiles=4238 proj_ok=True B_fails=0/2454 R_fails=0/1937 (2.42s)
+Negative controls (2.37s): {'m8_all_blue_rejected': True, 'm8_all_red_rejected': True, 'm14_all_blue_rejected': True, 'm8_shifted_b0_rejected': True, 'inf_no_r4_mark_rejected': True}, inf_no_r4_mark R_fails=10/1828
+{"result": "HOLDS", "checked": "m=6..14 (k=5..13) tree counts vs Section 6 table, SAT colourings verified by both downward leaf-deletion and upward leaf-insertion, and m>=15 (k>=14) Section 3 rule verified for all m>=15 by exact tree-join profile closure", "not_checked": "Section 1-3 reduction from hypergraph stepping-up to tree tests (B)/(R), and external Ramsey bounds cited in Corollaries 4-6", "control": "REJECTED", "numbers": "solver=cadical195; finite=m=6(2R),m=7(6R),m=8(154R),m=9(20R),m=10(45R),m=11(6834R),m=12(223R),m=13(449R),m=14(971R); table_counts_match=True; inf_profiles=4238; inf_no_r4_r_fails=10; elapsed=9.19s"}

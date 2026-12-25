@@ -1,0 +1,10 @@
+exit code 0 10.5 s
+Generated certified undirected graphs for n=1..9 (e<=14) in 0.185s
+n=4 m=4: all_pack=true labelled=495/495 undir_graphs=7 undir_pass=3 cube_calls=24 splits=9 upper_2n-3_nonpack=true time=0.000s
+n=5 m=6: all_pack=true labelled=38760/38760 undir_graphs=22 undir_pass=9 cube_calls=95 splits=36 upper_2n-3_nonpack=true time=0.000s
+n=6 m=8: all_pack=true labelled=5852925/5852925 undir_graphs=93 undir_pass=42 cube_calls=465 splits=181 upper_2n-3_nonpack=true time=0.003s
+n=7 m=10: all_pack=true labelled=1471442973/1471442973 undir_graphs=503 undir_pass=240 cube_calls=2017 splits=772 upper_2n-3_nonpack=true time=0.029s
+n=8 m=12: all_pack=true labelled=558383307300/558383307300 undir_graphs=3749 undir_pass=2038 cube_calls=8755 splits=3150 upper_2n-3_nonpack=true time=0.243s
+n=9 m=14: all_pack=true labelled=298824321028320/298824321028320 undir_graphs=37883 undir_pass=20938 cube_calls=60827 splits=20632 upper_2n-3_nonpack=true time=6.312s
+Negative control (shifted m=2n-3): n=4,m=5 rejected=true bf_verified=true; n=5,m=7 rejected=true bf_verified=true
+{"result": "HOLDS", "checked": "f_D(n) = 2n-4 for all 4 <= n <= 9: exhaustive certified enumeration and packing verification of all C(n(n-1), 2n-4) labelled digraphs with 2n-4 arcs, plus non-packability of the Lemma 3 (2n-3)-arc digraph verified by solver and n! brute force", "not_checked": "Asymptotic Theorem 1 for n >= 2^(20*10^2100) and its auxiliary finite lemmas; Table 1 digraph isomorphism-class counts and fixed-point-free packing counts (beyond f_D(n)=2n-4)", "control": "REJECTED", "numbers": "n=4:labelled=495,graphs=7,undir_pass=3,splits=9; n=5:labelled=38760,graphs=22,undir_pass=9,splits=36; n=6:labelled=5852925,graphs=93,undir_pass=42,splits=181; n=7:labelled=1471442973,graphs=503,undir_pass=240,splits=772; n=8:labelled=558383307300,graphs=3749,undir_pass=2038,splits=3150; n=9:labelled=298824321028320,graphs=37883,undir_pass=20938,splits=20632; total_time_s=6.783"}

@@ -1,0 +1,17 @@
+exit code 0 1.6 s
+=== MAIN CLAIM CHECK (Example 2.2: C_9, K={0,3,6}, v=1, r=6) ===
+subgroup_ok=True, normalizer_ok=True
+quotient_parity_ok=True ({'r_parity': 'even', 'qr_eq_K': True})
+aligned_chain_grading_ok=True, convolutions_checked=144, alignment_pairs_checked=36, max_nonempty=2
+paper_table_coeffs_ok=True (s=3, N-2s=3)
+lift_exists=False, v2K=[2, 5, 8], 6*h mod 9={2: 3, 5: 3, 8: 3}, paper_lift_values_ok=True
+homomorphisms C_6->C_9: 3 (rho(1) in [0, 3, 6]), no_core_system_possible=True, all_labels_blocked=True
+  obstruction for rho(1)=0: {'rho_1': 0, 'witness_x': 1, 'partner_x_inv_h1': 8, 'f_x': 0, 'f_partner': 1, 'symmetric_subsets_of_G': 32}
+  obstruction for rho(1)=3: {'rho_1': 3, 'witness_x': 1, 'partner_x_inv_h1': 2, 'f_x': 0, 'f_partner': 1, 'symmetric_subsets_of_G': 32}
+  obstruction for rho(1)=6: {'rho_1': 6, 'witness_x': 1, 'partner_x_inv_h1': 5, 'f_x': 0, 'f_partner': 1, 'symmetric_subsets_of_G': 32}
+
+=== NEGATIVE CONTROLS ===
+Control 1 (corrupted T_2=K_0): passed=False, grading_ok=False (closure failed for (a=1, b=1, idx=(0,0)): not constant on a chain stratum)
+Control 2 (shifted r=18): passed=False, parity_ok=True, grading_ok=True, lift_exists=True (lifts=[2, 5, 8]), explicit_core_system_found=True (rho(1) in [2, 5, 8])
+Control 3 (shifted r=3): passed=False, parity_ok=False ({'r_parity': 'odd', 'q2r_eq_K': True, 'qr_ne_K': False}), grading_ok=False
+{"result": "HOLDS", "checked": "Example 2.2 on G=C_9, K={0,3,6}, v=1, r=6 directly from Definition 1.1: proper subgroup and normalizer, quotient parity q^6=K, chain structure and <=3 nonempty generators, 1_{G\\K_1} in C_1, all 144 generator convolutions with exact integer cone coefficients (confirming s=3, N-2s=3), all 36 alignment pairs, lift failure 6h=3 mod 9 for all h in {2,5,8}, and exhaustive non-existence of any reflection homomorphism rho: C_6 -> C_9 across all 3 homomorphisms and all 2^9=512 subsets of C_9; plus 3 negative controls (corrupted T_2, shifted r=18 with verified core system, shifted r=3 failing parity).", "not_checked": "General universal statements of Theorem A and Corollary 3.1 across arbitrary finite groups beyond the named finite C_9 separation claim.", "control": "REJECTED", "numbers": "N=9, s=3, N-2s=3, r=6, convolutions_checked=144, alignment_pairs_checked=36, max_nonempty_generators=2, v2K_6h_mod_9={2: 3, 5: 3, 8: 3}, homomorphisms_C6_to_C9=3, symmetric_subsets_per_hom=32/512, r18_verified_core_system_lifts=[2, 5, 8]"}

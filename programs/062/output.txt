@@ -1,0 +1,9 @@
+exit code 0 1.9 s
+Standard plane W valid: True (ok)
+Group H order=24, G order=600, ok=True
+Main check: all_ok=True, partition_ok=True, stab_ok=True, table2_ok=True
+Main orbit sizes: [1, 150, 100, 120, 200, 200, 200, 200, 200, 200, 200] (sum=1771)
+Main planes=1771 (valid=1771), covered_5subsets=53130/53130, missing=0, overlaps=0
+Main Table 2: keys=93, mult_hist={1: 86, 2: 4, 4: 2, 20: 1}, orbit_sum=53130, mismatches=[]
+Negative control (pi_10 A<->B): partition_ok=False, all_ok=False, planes=2171, covered=53130/53130, missing=0, overlaps=12000
+{"result": "HOLDS", "checked": "Group H (order 24, det 1, regular on V\\{0}) and G=V rtimes H (order 600); standard plane W=AG(2,5); Table 1 permutations and stabilizer equations; full expansion of all 11 G-orbits to 1,771 distinct planes; affine-plane axioms (S(2,5,25) + 6 parallel classes) and explicit AG(2,5) isomorphism for all planes; exact partition of all C(25,5)=53,130 5-subsets; recomputation of all 93 block keys, multiplicities, and exact G-stabilizers in Table 2.", "not_checked": "", "control": "REJECTED", "numbers": "|H|=24, |G|=600, orbits=[1, 150, 100, 120, 200, 200, 200, 200, 200, 200, 200], planes=1771, valid_planes=1771, covered_5subsets=53130/53130, missing=0, overlaps=0, table2_keys=93, mult_hist={1: 86, 2: 4, 4: 2, 20: 1}, table2_orbit_sum=53130; control(pi_10 A<->B): planes=2171, covered=53130/53130, missing=0, overlaps=12000"}

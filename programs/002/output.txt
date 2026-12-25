@@ -1,0 +1,10 @@
+exit code 0 21.5 s
+[Envelope N=95001] ok=true c1..c7=1111111 sub_err<=0.000102102 sup_err<=0.000431439
+[Constants] pi in [3.141592653589793, 3.141592653589793]
+[Constants] alpha in [0.839923675692372, 0.839923675692372]
+[Constants] zeta(-1/2) in [-0.207886224977354, -0.207886224977354]
+[Constants] c1 in [0.214981299571348, 0.214981299571349]
+[Atlas N=95001] settled=131840/131840 undecided=0 mono=1 V(0,0) in [0.792953175169, 0.792953971760] C(5,3) in [0.6236193650854, 0.6236198761465]
+[Mismatches] elton(5)=[8,28,220,296,384] lya(12)=[3,17,79,102,127,156,187,257,298,339,433,484]
+[Negative Controls] nc1_corrupt_env=REJECTED nc2_shifted_claim=REJECTED nc3_corrupt_dp=REJECTED
+{"result": "HOLDS", "checked": "Prop 30 Hermite-Shepp terminal envelope (m>=95001), rigorous pi/alpha/zeta(-1/2)/c1 enclosures, zero-float 2^96 banded backward DP settling all 131840 states (1<=n<=512), V(0,0) and C(5,3) brackets, h*(1..32), 5 Elton and 12 LYA mismatches", "not_checked": "Lean 4 kernel replay of formal proofs, asymptotic crossing-pigeonhole theorems, and 96-bit SWAR bit-packing implementation", "control": "REJECTED", "numbers": "N=95001; env_ok=1; sub_err<=0.000102102; sup_err<=0.000431439; alpha=[0.839923675692,0.839923675692]; c1=[0.214981299571,0.214981299571]; settled=131840/131840; V(0,0)=[0.7929531751,0.7929539717]; C(5,3)=[0.623619365085,0.623619876146]; elton_mismatches=[8,28,220,296,384]; lya_mismatches=[3,17,79,102,127,156,187,257,298,339,433,484]; h*(8)=5"}

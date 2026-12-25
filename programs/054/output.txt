@@ -1,0 +1,29 @@
+exit code 0 15.8 s
+=== PART 0: Engine Self-Check vs Brute-Force Lemma 7.1 ===
+  Toric & Affine engines vs brute-force: PASS
+=== PART 1: Table 1 (K_{2,N} with hubs 2 and d) ===
+  (2,2): PASS | sum_w=0 | d=2,3,4: 13,37,85
+  (2,3): PASS | sum_w=0 | d=2,3,4: 37,253,1117
+  (2,2,2): PASS | sum_w=0 | d=2,3,4: 85,1261,12061
+  (2,2,3): PASS | sum_w=0 | d=2,3,4: 229,8317,169069
+  (2,2,2,2): PASS | sum_w=0 | d=2,3,4: 409,25129,893833
+  NegCtrl1 (Table 1 shifted claim & corrupted arrangement): REJECTED
+=== PART 2: Table 2 & Theorem 8.1 (K_{2,3}(3, d; 2, 2, 2)) ===
+  (D,D,D), GHZ (orbit 1): PASS
+  (D,D,D), W (orbit 1): PASS
+  (D,D,P_12) (orbit 9): PASS
+  (D,P_12,P_12) (orbit 9): PASS
+  (P_12,P_12,P_13) (orbit 18): PASS
+  (D,P_12,P_13) (orbit 18): PASS
+  (P_12,P_13,P_23) (orbit 6): PASS
+  (P_12,P_12,P_12) (orbit 3): PASS
+  type A (61) (orbit 1): PASS
+  Theorem 8.1 Total: PASS | sum=0 | d=1,2,3: 1,1261,74629
+  NegCtrl2 (Theorem 8.1 shifted claim & shifted s0): REJECTED
+=== PART 3: Section 9 (K_4(X; 2,2,2) and K_4(X; 3,2,2)) ===
+  Lemma 9.6 exact Z[u] elimination & F_p 12-stratum Lagrange checks: PASS (chart0_Res_mults(u,u-1,u+1,u-2,2u-1)=(24,6,2,2,2); F_p 12-strata+Lagrange ok for p in {7..23} & CM-curve ok for 17<=p<=73)
+  Theorem 9.3 K_4(X;2,2,2): PASS | X=1..4: 3,43,411,3259
+  Lemma 9.5 12 strata (Lagrange + exact TTT_0): PASS
+  Theorem 9.4 K_4(X;3,2,2): PASS | sum=0 | X=1..5: 7,411,13747,326403,6366547
+  NegCtrl3 (Lemma 9.6 perturbed F_u & Theorem 9.4 shifted claim): REJECTED
+{"result": "HOLDS", "checked": "Table 1 all 5 K_{2,N}(2,d) rows via Prop 5.1 & 7.3; Table 2 all 9 orbits and Theorem 8.1 K_{2,3}(3,d;2,2,2) via Props 7.2, 7.4, 8.3-8.6; Theorems 9.3 & 9.4 and Lemmas 9.5 & 9.6 K_4(X;2,2,2) and K_4(X;3,2,2) via exact Z[u] 4-chart singular-fiber elimination, exact removed-point/factorization/involution algebra, brute-force F_p 12-stratum counts (p=7..23) with exact Lagrange interpolation at p=1, and CM-curve F_p check (17<=p<=73); engine self-check vs brute-force Lemma 7.1", "not_checked": "general abstract proofs of Theorem 3.2 and Lemma 4.1; numerical monodromy lower bounds", "control": "REJECTED", "numbers": "K23(2,3;2,2,2)=1261; K24(2,4;2,2,2,2)=893833; K23(3,d) d=1,2,3: 1,1261,74629; K4(X;2,2,2) X=1..4: 3,43,411,3259; K4(X;3,2,2) X=1..5: 7,411,13747,326403,6366547; chi(TTT_0)=28, chi(TTG_0)=-192, chi(TGG_0)=396, chi(GGG_0)=-260"}

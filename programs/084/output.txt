@@ -1,0 +1,14 @@
+exit code 0 13.9 s
+[1/4] Checking Proposition 1 (seam witnesses & masks)...
+  witnesses(xy,xr,yr)=(3,4,4) masks_match=yes neg_control=REJECTED
+[2/4] Checking Theorem 1 (complete on-anchor length-16 exclusion)...
+  chords(1..4)=(26,82,134,0)
+  lemma1: single_pairs=40 two_vtx_survivors=4 ext_survivors=0 2+10_survivors=0
+  detached: singletons=0 two_ord2=0 domains(3..6)=(2,3,8,19) survivors(3..6)=(0,0,0,0)
+  trees12=551 clique_hist(3..7)=(1,135,327,86,2) ok=yes neg_control=REJECTED
+[3/4] Checking Section 4 geodesics (M=14 no-xy, M=15 no-xy, M=17 with-xy)...
+  M=14(no xy): cells=6 configs=510 nodes=225 survivors=0; M=15_ok=yes
+  M=17(with xy): on_anchor_r_legal=0 configs=28996 nodes=4108 survivors=0 ok=yes neg_control=REJECTED
+[4/4] Checking Section 5 (end-block local bound, all 50 (s,p) pairs)...
+  pairs=50 nodes=565582 leaves=13 survivors=0 ok=yes neg_control=REJECTED elapsed=1.05s
+{"result": "PART", "checked": "Proposition 1 seam witnesses and exact masks; Theorem 1 complete on-anchor length-16 exclusion (chords 26/82/134/0, Lemma 1, 2+10, singletons, pairs of order-2, detached orders 3..6, all 551 12-vertex trees and exact max-clique histogram); Section 4 geodesic exclusions for M=14 without xy (all 6 cells, conditional on length-16 exclusion), M=15 without xy, and longer alternate anchor M=17 with xy (unconditional); Section 5 complete end-block local bound across all 50 (s,p) pairs for p in {0,1,2,3} and 3<=s<=16-p", "not_checked": "Theorem 2 exterior-r length-16 anchors, Proposition 2 M=13 and alternate M=13/14 cells, Proposition 3 length-8 exclusion, short geodesics M=5,6,7 (original replay inputs unavailable in release), and Devine's external D(33)", "control": "REJECTED", "numbers": "prop1_witnesses=11; chords=26/82/134/0; lemma1=40->4 ext=0 two_plus_ten=0; detached_domains=2/3/8/19 detached_surv=0; trees12=551 hist3..7=1/135/327/86/2; sec4_m14=6cells/510cfg/225nodes/surv=0 m17=28996cfg/4108nodes/surv=0; endblock_pairs=50 nodes=565582 leaves=13 survivors=0; elapsed_s=1.05"}

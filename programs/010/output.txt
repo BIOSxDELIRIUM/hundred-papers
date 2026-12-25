@@ -1,0 +1,34 @@
+exit code 0 3.0 s
+=== 0. Raw Definitions Check ===
+Krawtchouk brute-force identity on all 2^9=512 masks: True
+Theorem 7 hyperplane construction for (n=9,d=5,s=8):  True
+
+=== 1. Single-Read Protocol at (n,d)=(9,5) ===
+Exact certified beta(9,5,7) = 1/639 (primal=dual exact over Q)
+Exact certified beta(9,5,8) = 0 (exact imitation possible: True)
+Exact certified beta(9,9,8) = 1/511 (shared-mask order-9 breaks imitation: True)
+Certified T_min for (9,5,7) [p0=1/2, p1=320/639]: 4,418,917
+  Power(4,418,916) = 0.9499999548531504 +/- 1.00e-45
+  Power(4,418,917) = 0.9500000072982371 +/- 1.00e-45
+
+=== 2. Repeated-Set Protocol at (9,5,8), eps=30% ===
+theta_fix(30%)  = 2/5  -> p1_fix  = 7/10
+theta_rand(30%) = 55/79 -> p1_rand = 67/79 (exact primal=dual over Q)
+eta=0,   fixed set:  T_min=64  (power(63)=94.735280%, power(64)=95.203881%)
+eta=0,   random set: T_min=18  (power(17)=93.440643%, power(18)=95.661292%)
+eta=0.5, fixed set:  T_min=429 (power(428)=94.958639%, power(429)=95.034500%)
+eta=0.5, random set: T_min=41  (power(40)=94.719178%, power(41)=95.406140%)
+
+=== 3. Arbitrary Finite Joint Hint Channels K_1, K_2, K_3 ===
+K1: acc=3/4 (75.000%), rho_*=1/2, eps_crit=79/160 (49.375%), TreeLP T=1: 5.6540% (gap=2.8e-17), T=2: 6.3936% (gap=8.3e-16, facets=3)
+K2: acc=3/4 (75.000%), rho_*=0, eps_crit=79/80 (98.750%), TreeLP T=1: 8.4810% (gap=1.4e-17), T=2: 14.3855% (gap=1.9e-16, facets=3)
+K3: acc=3/4 (75.000%), rho_*=0, eps_crit=79/80 (98.750%), TreeLP T=1: 6.7405% (gap=4.2e-17), T=2: 9.0869% (gap=4.3e-16, facets=4)
+
+=== 4. Negative Controls (all must be REJECTED) ===
+  NC1_shifted_T_4418916: REJECTED
+  NC2_shifted_radius_s7_exact_imitation: REJECTED
+  NC3_shifted_blocks_63_17_428_40: REJECTED
+  NC4_corrupted_K3_threshold: REJECTED
+  NC5_false_equal_power_K2_K3: REJECTED
+  (Corrupted K3_bad details: acc=5/6, rho_*=2/3, eps_crit=79/240)
+{"result": "HOLDS", "checked": "Brute-force Krawtchouk identity on all 2^9 masks and Theorem 7 hyperplane construction; exact rational primal-dual simplex LPs over Q for beta(9,5,7), beta(9,5,8), beta(9,9,8), theta(0.30), rho_*(K1..K3), and eps_crit(K1..K3); 80-digit self-certified binomial power for T=4418916/4418917; exact rational binomial block counts at (9,5,8) eps=0.30 for eta=0 and eta=0.5; Theorem 10 observation-tree LPs at T=1 and T=2 (full-tree backward DP over all 40/1600 leaves + dual-certified upper bounds) for K1, K2, K3; 5 negative controls.", "not_checked": "General asymptotic scaling theorems (Theorem 4 for fixed d as n->infinity), critical radii for general 1<=d<=n, and non-finite-alphabet hint channels.", "control": "REJECTED", "numbers": "beta(9,5,7)=1/639, beta(9,5,8)=0, beta(9,9,8)=1/511, T_min(9,5,7)=4418917 [P(T-1)=0.94999995485315, P(T)=0.95000000729824]; theta_rand(0.30)=55/79, blocks(eta=0: fix=64, rand=18; eta=0.5: fix=429, rand=41); acc(K1,K2,K3)=(3/4,3/4,3/4), eps_crit(K1,K2,K3)=(49.375%,98.750%,98.750%), TreeLP_T1(K1,K2,K3)=(5.65%,8.48%,6.74%), TreeLP_T2(K1,K2,K3)=(6.39%,14.39%,9.09%)"}
