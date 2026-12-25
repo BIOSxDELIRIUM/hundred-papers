@@ -26,7 +26,7 @@ c = collections.Counter(z['verdict'] for z in Z); before = collections.Counter(z
 if [z['no'] for z in Z] != list(range(1, 101)) or len({z['paper'] for z in Z}) != 100: bad.append('not a hundred different papers')
 for name, verdict in (('confirmed in full by a new program', 'confirmed'), ('confirmed in part', 'in part'), ('could not be checked', 'could not be checked')): on_the_page(f'| {name} | {c[verdict]} | {share(c[verdict], 100)} |')
 on_the_page(f"| **does not hold** | **{c['does not hold']}** | {share(c['does not hold'], 100)} |"); on_the_page(f'It caught {caught} of {len(X)}.')
-on_the_page(f'most likely below {math.ceil(100 * (1 - .05 ** (1 / full)) / (caught / len(X)))} %'); on_the_page(f"the number of confirmed papers from {before['confirmed']} to {full}")
+on_the_page(f"the number of confirmed papers from {before['confirmed']} to {full}")
 flag = [z for z in Z if any('fails' in a[2] for a in z['answers'])]; on_the_page(f"The same happened with {len(flag)} of the 100 real papers (no. {', '.join(str(z['no']) for z in flag)})")
 if any(not z['decided_by_claude'] for z in flag): bad.append('a paper with "fails" and no decision')
 A, B = [sum(z['verdict'] == 'confirmed' for z in Z if lo <= z['no'] <= hi) for lo, hi in ((1, 20), (21, 100))]; on_the_page(f'{A} of these 20 are\nconfirmed here, and {B} of the other 80')

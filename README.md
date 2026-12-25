@@ -16,8 +16,8 @@ One of the confirmed papers has a wrong cell in a table: in [2612.01105](https:/
 
 We made spoiled copies of 16 of the papers: the main number or object was changed everywhere in the text, and nobody in the pipeline was told. It caught 13 of 16. One copy was called confirmed, because the program tested another
 claim than the changed one, and for two copies only an untouched part was checked. "Caught" means that a program said "fails" and the referee agreed. The same happened with 2 of the 100 real papers (no. 25, 38). Claude read both:
-in no. 25 it was the wrong cell, in no. 38 the program itself was wrong. So a zero does not mean that there are no errors. It means that wrong main claims are rare among papers of this kind, most likely below 6 %: none among the 68 papers checked in full,
-a one-sided 95 % bound, corrected for the 13 in 16 that we catch.
+in no. 25 it was the wrong cell, in no. 38 the program itself was wrong. So a zero does not mean that there are no errors. It means only that none of the 68 papers checked in full was found to have a wrong main claim;
+about the other 32 it says nothing.
 
 ## How it was done
 
