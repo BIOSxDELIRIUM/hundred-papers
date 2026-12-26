@@ -18,7 +18,7 @@ One spoiled copy is also mixed into every day. So far: 0 caught, 0 not confirmed
 
 ### 2026-12-25
 
-509 papers that day, 5 drawn ([sample](daily/2026-12-25/sample.json)). Sample recorded; the check is running.
+509 papers that day, 5 drawn ([sample](daily/2026-12-25/sample.json)). Not checked: the pipeline caught only 12 of 16 spoiled copies in its exam, below the 13 required.
 
 ### 2026-12-24
 

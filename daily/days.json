@@ -8,7 +8,7 @@
  "2026-12-25": {
   "published_that_day": 509,
   "sampled": 5,
-  "status": "Sample recorded; the check is running.",
+  "status": "Not checked: the pipeline caught only 12 of 16 spoiled copies in its exam, below the 13 required.",
   "complete": false
  }
 }
