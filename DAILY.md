@@ -23,7 +23,7 @@ One spoiled copy is also mixed into every day. So far: 0 caught, 0 not confirmed
 
 ### 2026-12-24
 
-514 papers that day, 5 drawn ([sample](daily/2026-12-24/sample.json)). Sample recorded. The exam on spoiled copies is being repeated after a fix; verdicts wait for it.
+514 papers that day, 5 drawn ([sample](daily/2026-12-24/sample.json)). Sample recorded; the check is running.
 
 The first hundred papers, checked once by a longer procedure: [README.md](README.md).
 
