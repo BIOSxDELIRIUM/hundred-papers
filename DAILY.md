@@ -11,7 +11,7 @@ Each day a few papers in combinatorics are drawn at random from those published 
 
 ## Would a wrong result be noticed?
 
-Verdicts are published only after the pipeline has caught at least 13 of 16 spoiled copies of papers. That exam has not finished.
+Before the first verdicts this pipeline was given 16 spoiled copies of papers (main number or object changed), 16 of them run. A program said "fails" and the referee agreed for 12; 2 were wrongly called confirmed. Verdicts are published only if at least 13 are caught.
 One spoiled copy is also mixed into every day. So far: 0 caught, 0 not confirmed but not caught, 0 wrongly confirmed (a day with a wrongly confirmed copy is withheld).
 
 ## Days
