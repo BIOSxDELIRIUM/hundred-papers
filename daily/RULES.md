@@ -43,3 +43,7 @@ Each day one spoiled copy of a paper (main number or object changed) goes throug
 
 - The first exam caught 12 of 16, below the 13 required, so nothing was published. It showed a defect of the pipeline: the lab's filter took fractions and identifiers for telephone numbers and then blanked hundreds of numbers of a paper before sending it to Codex, without putting them back.
 - The defect was fixed and the exam is run again on all 16 copies, not only on the missed ones. The threshold stays 13. The first result stays on record (`daily/exam-run1.json`).
+
+## Added on 26 December 2026, evening, before any verdict
+
+- Programs now run on a shared Linux machine of the lab instead of a temporary one: unprivileged user, network closed by a system-call filter, one core, ten minutes, 6 GB. The run starts only after a probe has shown that the network is closed. Other folders of that user are not sealed off; it holds nothing secret, and a program that names a path outside its own folder is refused.
