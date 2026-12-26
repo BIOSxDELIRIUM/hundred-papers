@@ -38,3 +38,8 @@ Each day one spoiled copy of a paper (main number or object changed) goes throug
 - If only one model family answers, nothing is checked and no verdict is published.
 - No verdicts are published until this pipeline has caught at least 13 of 16 spoiled copies of papers (the earlier, longer procedure caught 13).
 - A third family for "does not hold" is one that neither wrote a program nor refereed for that paper.
+
+## Added on 26 December 2026, after the first exam and still before any verdict
+
+- The first exam caught 12 of 16, below the 13 required, so nothing was published. It showed a defect of the pipeline: the lab's filter took fractions and identifiers for telephone numbers and then blanked hundreds of numbers of a paper before sending it to Codex, without putting them back.
+- The defect was fixed and the exam is run again on all 16 copies, not only on the missed ones. The threshold stays 13. The first result stays on record (`daily/exam-run1.json`).

@@ -2,13 +2,13 @@
  "2026-12-24": {
   "published_that_day": 514,
   "sampled": 5,
-  "status": "Not checked: the pipeline caught only 12 of 16 spoiled copies in its exam, below the 13 required.",
+  "status": "Sample recorded. The exam on spoiled copies is being repeated after a fix; verdicts wait for it.",
   "complete": false
  },
  "2026-12-25": {
   "published_that_day": 509,
   "sampled": 5,
-  "status": "Not checked: the pipeline caught only 12 of 16 spoiled copies in its exam, below the 13 required.",
+  "status": "Sample recorded. The exam on spoiled copies is being repeated after a fix; verdicts wait for it.",
   "complete": false
  }
 }

@@ -11,18 +11,19 @@ Each day a few papers in combinatorics are drawn at random from those published 
 
 ## Would a wrong result be noticed?
 
-Before the first verdicts this pipeline was given 16 spoiled copies of papers (main number or object changed), 16 of them run. A program said "fails" and the referee agreed for 12; 2 were wrongly called confirmed. Verdicts are published only if at least 13 are caught.
+A first run of this exam caught 12 of 16. It showed a defect: on the way to one of the models, numbers of the papers were blanked out. That was fixed and the exam was run again on all 16 copies.
+Verdicts are published only after the pipeline has caught at least 13 of 16 spoiled copies of papers. That exam has not finished.
 One spoiled copy is also mixed into every day. So far: 0 caught, 0 not confirmed but not caught, 0 wrongly confirmed (a day with a wrongly confirmed copy is withheld).
 
 ## Days
 
 ### 2026-12-25
 
-509 papers that day, 5 drawn ([sample](daily/2026-12-25/sample.json)). Not checked: the pipeline caught only 12 of 16 spoiled copies in its exam, below the 13 required.
+509 papers that day, 5 drawn ([sample](daily/2026-12-25/sample.json)). Sample recorded. The exam on spoiled copies is being repeated after a fix; verdicts wait for it.
 
 ### 2026-12-24
 
-514 papers that day, 5 drawn ([sample](daily/2026-12-24/sample.json)). Not checked: the pipeline caught only 12 of 16 spoiled copies in its exam, below the 13 required.
+514 papers that day, 5 drawn ([sample](daily/2026-12-24/sample.json)). Sample recorded. The exam on spoiled copies is being repeated after a fix; verdicts wait for it.
 
 The first hundred papers, checked once by a longer procedure: [README.md](README.md).
 
