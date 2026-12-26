@@ -16,6 +16,10 @@ One spoiled copy is also mixed into every day. So far: 0 caught, 0 not confirmed
 
 ## Days
 
+### 2026-12-25
+
+509 papers that day, 5 drawn ([sample](daily/2026-12-25/sample.json)). Sample recorded; the check is running.
+
 ### 2026-12-24
 
 514 papers that day, 5 drawn ([sample](daily/2026-12-24/sample.json)). Sample recorded. Verdicts wait until the pipeline has passed its exam on 16 spoiled copies; it needs a second model family, which was not available on the night of 26 December.
