@@ -11,7 +11,7 @@ Each day a few papers in combinatorics are drawn at random from those published 
 
 ## Would a wrong result be noticed?
 
-A first run of this exam caught 12 of 16. It showed a defect: on the way to one of the models, numbers of the papers were blanked out. That was fixed and the exam was run again on all 16 copies.
+A first run of this exam caught 12 of 16. It showed a defect: on the way to one of the models, numbers of the papers were blanked out. That was fixed, and the exam is taken again on all 16 copies.
 Verdicts are published only after the pipeline has caught at least 13 of 16 spoiled copies of papers. That exam has not finished.
 One spoiled copy is also mixed into every day. So far: 0 caught, 0 not confirmed but not caught, 0 wrongly confirmed (a day with a wrongly confirmed copy is withheld).
 
