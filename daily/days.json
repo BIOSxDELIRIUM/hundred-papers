@@ -8,6 +8,7 @@
  "2026-12-25": {
   "published_that_day": 509,
   "sampled": 5,
-  "status": "Sample recorded; the check is running."
+  "status": "Sample recorded. Verdicts wait until the pipeline has passed its exam on 16 spoiled copies (a second model family is needed).",
+  "complete": false
  }
 }
