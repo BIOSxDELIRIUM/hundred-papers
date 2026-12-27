@@ -1,0 +1,6 @@
+exit code 0 18.2 s
+Main S_3..S_10 check ok=true recursion_checked=4037910 recursion_mismatches=0
+Base cases & witnesses ok=true S9(5..9)=[120,720,141,48,43] S5(5..10)=[120,96,35,28,26,25]
+Exhaustive S_11 (213) ok=true largest_missing=251 max_fert=512 250_absent=true
+Negative controls: corrupt_pat_123=REJECTED (pattern_symmetry_mismatch_at_n=4), shifted_threshold_9=REJECTED (missing_in_interval_at_n=9_val=55), shifted_vals_54_and_4=REJECTED (expected_missing_present_at_n=9_val=54)
+{"result": "HOLDS", "checked": "Exhaustive raw stack-sorting for SC_213 and SC_231 on S_3..S_10 (and SC_213 on S_11), full interval 1..2^(n-3) for 3<=n<=8, absence of 55 at n=9, upper bound <=2^(n-3) or =2^(n-2), greatest missing 2^(n-3)-5 at n=10,11, Proposition 2 recursion on all S_3..S_10, Proposition 5(a)-(b) pruned sets S_9(9) and S_5(10), and Section 4 witnesses", "not_checked": "Analytical inductive step for all n >= 12 (and SC_231 at n=11, equal to SC_213 by complement symmetry)", "control": "REJECTED", "numbers": "max_fert_3_to_10=[2,4,8,16,32,64,128,256]; missing_in_1_to_64_at_n9=[55]; largest_missing_le_128_at_n10=123; largest_missing_le_256_at_n11=251; n11_250_absent=true; S9_sizes_5_to_9=[120,720,141,48,43]; S5_sizes_5_to_10=[120,96,35,28,26,25]; witness_ferts_n10=[128,127,126,125,124]; rec_mismatches=0/4037910"}

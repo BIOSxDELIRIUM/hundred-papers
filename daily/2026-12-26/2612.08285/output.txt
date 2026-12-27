@@ -1,0 +1,11 @@
+exit code 0 8.8 s
+n=1 iso_posets=1 iso_rev_posets=1 iso_pairs=1 iso_rev_pairs=1 nonreal=0 crosscheck=OK
+n=2 iso_posets=2 iso_rev_posets=2 iso_pairs=4 iso_rev_pairs=4 nonreal=0 crosscheck=OK
+n=3 iso_posets=5 iso_rev_posets=4 iso_pairs=40 iso_rev_pairs=32 nonreal=0 crosscheck=OK
+n=4 iso_posets=16 iso_rev_posets=12 iso_pairs=1024 iso_rev_pairs=768 nonreal=0 crosscheck=OK
+n=5 iso_posets=63 iso_rev_posets=39 iso_pairs=64512 iso_rev_pairs=39936 nonreal=0 crosscheck=OK
+n=6 iso_posets=318 iso_rev_posets=184 iso_pairs=10420224 iso_rev_pairs=6029312 nonreal=0 crosscheck=OK
+n=7 witness: valid_poset=1 all_rel_edges=1 ext=38 reduced=(19,304,260,64) disc=-9448534016 real_rooted=NO
+control_A (corrupted n=7 poset 1<3<4): ext=840 disc=29265270901063680 rejected_as_counterexample=YES
+control_B (shifted n=6 K6 polynomial): base_ok=YES rejected_as_real_rooted=YES
+{"result": "HOLDS", "checked": "Exhaustive check of all partial orders (up to isomorphism) and all labelled simple graphs for n=1..6 (exact discriminants cross-checked against direct Leibniz determinants), plus direct Leibniz determinant check over all linear extensions of the explicit n=7 counterexample from Section 2", "not_checked": "Exhaustive census of all 2.27e9 pairs at n=7 (not required to verify that the smallest counterexample size is 7) and general infinite theorems", "control": "REJECTED", "numbers": "n=1..6 iso_posets=[1,2,5,16,63,318] iso_rev_posets=[1,2,4,12,39,184] iso_rev_pairs_4_5_6=[768,39936,6029312] total_iso_pairs_le_6=10485805 nonreal_le_6=0 n7_ext=38 n7_reduced_poly=19y^3-304y^2+260y-64 n7_disc=-9448534016 n7_matches_prop_small_b=true ctrl_n7_ext=840"}

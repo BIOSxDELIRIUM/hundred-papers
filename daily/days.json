@@ -14,6 +14,8 @@
  "2026-12-26": {
   "published_that_day": 689,
   "sampled": 5,
-  "status": "Sample recorded; the check is running."
+  "status": "",
+  "control": "caught",
+  "complete": true
  }
 }

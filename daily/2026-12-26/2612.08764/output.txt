@@ -1,0 +1,12 @@
+exit code 0 9.0 s
+Section 3 Rank Enumeration Table:
+  blocks=2 bits=cut  partitions=52 principal=7 nonprincipal=149 exceptions=0
+  blocks=3 bits=cut  partitions=191 principal=21 nonprincipal=2616 exceptions=0
+  blocks=4 bits=cut  partitions=205 principal=35 nonprincipal=24065 exceptions=0
+  blocks=5 bits=cut  partitions=55 principal=0 nonprincipal=78875 exceptions=0
+  blocks=5 bits=zero partitions=30 principal=0 nonprincipal=345 exceptions=0
+  blocks=6 bits=zero partitions=15 principal=0 nonprincipal=670 exceptions=4
+  bad_exceptions=0 max_non_exception_gap=-2 oct_edges=4
+Negative Control (edge 04 undoubled): REJECTED (bad_exceptions=263, max_overall_gap=2)
+Section 5/8 Endomorphisms: total=986876 maximizers=2 refinement_ok=true auto_face_ok=true no2_maximizers=1024 no2_beats_id=true
+{"result": "HOLDS", "checked": "Section 1 structure of T, T', and H; full Section 3 finite rank enumeration (all 6 rows, principal/nonprincipal counts, 2d-w <= -1 outside 4 octahedral exceptions); Section 5/8 color refinement classes, score maximizers across all 986,876 endomorphisms, and negative control", "not_checked": "finite-field Gauss sums and insertion-cost lemmas, algebraic octahedron improvement 19->18, 7-block t(H;U)=O(1) bound, parity cancellation lemma, L^(3/2)->L^3 contraction, random regular completion, and finite host sampling", "control": "REJECTED", "numbers": "girth=6, min_cut=6, min_nontrivial_cut=8, alpha_T=2, rows_parts=[52,191,205,55,30,15], rows_princ=[7,21,35,0,0,0], rows_nonprinc=[149,2616,24065,78875,345,670], rows_exc=[0,0,0,0,0,4], max_non_exc_gap=-2, oct_edges=4, endos=986876, score_maximizers=2, no2_maximizers=1024, ctrl_bad_exc=263, ctrl_max_gap=2"}
