@@ -4,16 +4,16 @@ Each day a few papers in combinatorics are drawn at random from those published 
 
 | so far | papers |
 |---|---|
-| confirmed | 5 |
-| in part | 0 |
-| could not be checked | 0 |
+| confirmed | 8 |
+| in part | 1 |
+| could not be checked | 1 |
 | does not hold | 0 |
 
 ## Would a wrong result be noticed?
 
 A first run of this exam caught 12 of 16. It showed a defect: on the way to one of the models, numbers of the papers were blanked out. That was fixed, and the exam was taken again on all 16 copies.
 Before the first verdicts this pipeline was given 16 spoiled copies of papers (main number or object changed), 16 of them run. A program said "fails" and the referee agreed for 13; 2 were wrongly called confirmed. Verdicts are published only if at least 13 are caught.
-One spoiled copy is also mixed into every day. So far: 1 caught, 0 not confirmed but not caught, 0 wrongly confirmed (a day with a wrongly confirmed copy is withheld).
+One spoiled copy is also mixed into every day. So far: 2 caught, 0 not confirmed but not caught, 0 wrongly confirmed (a day with a wrongly confirmed copy is withheld).
 
 ## Days
 
@@ -31,7 +31,15 @@ One spoiled copy is also mixed into every day. So far: 1 caught, 0 not confirmed
 
 ### 2026-12-25
 
-509 papers that day, 5 drawn ([sample](daily/2026-12-25/sample.json)). Sample recorded; the check is running.
+509 papers that day, 5 drawn ([sample](daily/2026-12-25/sample.json)). 
+
+| paper | the finite statement that was computed again | verdict | what to repeat |
+|---|---|---|---|
+| [2612.07560](https://hexagonmath.org/2612.07560) Formalized Network Flows: Weak Duality, Residual Networks, Augmenting Paths, and the Ford-Fulkerson Max-Flow Min-Cut Theorem in Lean 4 | a concrete 4-vertex diamond example with source-cut capacity 8 and optimal flow/minimum-cut value 5 | confirmed | [program](daily/2026-12-25/2612.07560/main.py), [output](daily/2026-12-25/2612.07560/output.txt) |
+| [2612.07626](https://hexagonmath.org/2612.07626) A conjecture of Erickson on sign patterns that require eventual exponential nonnegativity | Conjecture~\ref{conj:erickson} is true for all sign patterns of order at most $2$. A sign pattern of order $3$ requires eventual exponential nonnegativity if and only if it satisfies \textup{(i)}, \textup{(ii)} and \textup{(iii)} or arises by a permutation of … | confirmed | [program](daily/2026-12-25/2612.07626/main.py), [output](daily/2026-12-25/2612.07626/output.txt) |
+| [2612.07953](https://hexagonmath.org/2612.07953) The Tree-Elliptope Dirichlet Theorem: Why Goemans-Williamson Equals OpenAI's CAT(0) Tripod at n = 3 and Splits the Metric Cone Hierarchy for n >= 4 | On the $5$-cycle $C_5$, this produces an exact seven-level strict separation across canonical metric and semidefinite cones, $$ \frac{25}{12} &lt; \frac{25}{8} &lt; 4 &lt; \frac{22 - \sqrt{34}}{4} &lt; \frac{49}{12} &lt; \frac{25}{6} &lt; \frac{25 + 5\sqrt{5}}{8}, $$ paired … | could not be checked (the checks did not agree with each other; no verdict) |  |
+| [2612.07599](https://hexagonmath.org/2612.07599) Every graph on 22 vertices has at least six nonpositive eigenvalues | Charles, Farber, Johnson and Kennedy-Shaffer showed in 2013 that $\mathrm{NPO}(k)=1,3,6,10,16$ for $k=1,\dots,5$ and that $\mathrm{NPO}(6)\ge22$, and they suspected that $\mathrm{NPO}(6)=22$. We prove this with the help of a computer. | in part | [program](daily/2026-12-25/2612.07599/main.cpp), [output](daily/2026-12-25/2612.07599/output.txt) |
+| [2612.07459](https://hexagonmath.org/2612.07459) Regular K_3-irregular graphs with fewer triangles than edges, and a 9-regular example of order 22 | a computer search yields connected counterexamples of every regularity from $9$ to $25$ ... Toward the second question, we construct a $9$-regular example of order $22$, so the smallest order is either $20$ or $22$. | confirmed | [program](daily/2026-12-25/2612.07459/main.py), [output](daily/2026-12-25/2612.07459/output.txt) |
 
 ### 2026-12-24
 

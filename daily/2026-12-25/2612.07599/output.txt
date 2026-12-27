@@ -1,0 +1,9 @@
+exit code 0 498.5 s
+[Phase 1] Table 1 built in 1.63219s: total(7..15)=45750, count(16)=0, counts_match=1, double_count_ok=1, inertia_exact_ok=1
+[Phase 2] degree_bounds_ok=1, W(6)_ok=1 (k=5, det=-20, |Aut|=720), ctrl_corrupt_k=6, ctrl_n21_h15_classes=8, control_rejected=1
+[Phase 3 n=22] h=15 (2 graphs): done, nodes=242, found=0, elapsed=1.97458s
+[Phase 3 n=22] h=14 (110 graphs): done, nodes=129537, found=0, elapsed=38.955s
+[Phase 3 n=22] h=13 (993 graphs): done, nodes=349008, found=0, elapsed=158.56s
+[Phase 3 n=22] h=12 (4473 graphs): done, nodes=640404, found=0, elapsed=357.52s
+[Phase 3 n=22] h=11 (10810 graphs): stopped, nodes=715817, found=0, elapsed=481.024s
+{"result": "PART", "checked": "Generated all graphs with k<=4 up to order 16 (Table 1 counts and Section 4.1 double-counting completeness check), verified Proposition 3.1 degree-bound inequalities, built W(6) (21 vertices, k=5, det=-20, |Aut|=720), and ran exact exhaustive search for n=22 over 14137/45750 graphs H plus partial n=21 search over 2/45750 graphs H", "not_checked": "Remaining 31613 graphs H for n=22 (time guard reached at 470s)", "control": "REJECTED", "numbers": "graphs_H_7_to_15=45750, count_order16_k4=0, W6_k=5, W6_det=-20, n22_graphs_done=14137, n22_nodes=1835008, n22_found=0, ctrl_n21_h15_classes=8, ctrl_corrupt_W6_k=6, n21_classes_found=8, n21_complete=false, wall_sec=481.024"}
