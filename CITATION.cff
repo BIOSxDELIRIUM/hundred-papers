@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use these verification datasets, programs, or reproducibility checks, please cite this repository."
+title: "The main finite claims of 100 machine-made papers in combinatorics, computed again"
+type: dataset
+version: "1.0.0"
+date-released: "2026-12-29"
+license: MIT
+authors:
+  - name: "BIOS × Delirium Research Lab"
+    alias: "BIOSxDELIRIUM"
+repository-code: "https://github.com/BIOSxDELIRIUM/hundred-papers"
+abstract: "Independent recomputation of the main finite claims of 100 randomly sampled combinatorics papers from hexagonmath.org plus ongoing daily verification runs, planted-error controls, and deterministic summary checker."
+keywords:
+  - combinatorics
+  - reproducibility
+  - verification
+  - benchmark
