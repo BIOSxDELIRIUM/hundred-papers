@@ -1,0 +1,12 @@
+exit code 0 37.4 s
+Generated nonisomorphic tournaments n=3..9: n=3:2, n=4:4, n=5:12, n=6:56, n=7:456, n=8:6880, n=9:191536
+Orders 3..9 check: OK (nontrans 3..8=7404, nontrans 9=191535)
+Order 10 check: d=3 OK (triples=843338, max_best_delta=-89), d=4 OK (groups=21942, max_delta=-257)
+Order 11 check: d=4 OK (groups=2483157, max_delta=-675), d=5 regular OK (bases=10252, max_delta=-1317)
+Order 13 regular a=0: OK (enc=67709, max_delta=-47109, before=1232341, after=1185232)
+Order 13 regular a=1: OK (enc=100243, max_delta=-39345, before=1231518, after=1192173)
+Labelled counts: OK (bases11=28386234618445824, marked13=993381079962800559360)
+Order 14 Proposition 7.1: OK (prime=1, min_cut=4, strong3=1, C=2086869, bad=2094180, good=1724347, dec=38)
+Order 13 Type 2 (Table 2 row 2): OK (C=405098, bad=405335, best=318233, tri_mods=1)
+Negative controls: trans=REJECTED, corrupt14=REJECTED, corrupt13=REJECTED, shifted_reg13=REJECTED
+{"result": "PART", "checked": "All nontransitive tournaments n<=10; n=11 d in {4,5}; n=13 regular a in {0,1} (Table 3); n=13 Type 2 exception (Table 2 row 2); exact labelled counts for 11-vertex bases and 13-vertex marked eligible tournaments; n=14 Proposition 7.1 prime 4-strong example", "not_checked": "n=11 d=3; full n=12; full n=13 nonregular d in {4,5} (578M bases) and remaining 8 of 9 Table 2 exceptions; n=13 regular a in {2,3,4,5} (11.82M bases)", "control": "REJECTED", "numbers": "tours_n9=191536; nontrans_3_9=198939; n10_d3_triples=843338; n10_d4_max=-257; n11_d4_max=-675; n11_reg_max=-1317; reg13_a0_enc=67709; reg13_a0_max=-47109; reg13_a0_pair=1232341->1185232; reg13_a1_enc=100243; reg13_a1_max=-39345; reg13_a1_pair=1231518->1192173; bases11=28386234618445824; marked13=993381079962800559360; type2=405098->405335/318233; ord14=2086869->2094180/1724347; ord14_dec=38"}

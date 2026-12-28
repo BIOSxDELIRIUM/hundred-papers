@@ -1,0 +1,6 @@
+exit code 0 8.5 s
+Point-level check (g=5, q=8): total_7sets=2050048 uncovered_by_D=1146880 D_mismatches=0 distinct_uncovered_normal_tuples=1012 word_equiv_mismatches=0
+Exhaustive search (g=5, q=8): size7_families=0 size8_caseA=48720 size8_caseB=5040 total_size8=53760 distinct_shift_families=53760 exact_set_match=true
+Direct 7-subset check on sample shift families: caseA_missed=0 caseB_missed=0
+Negative controls: corrupt_8word=(norm_missed=40, pts_missed=38912) drop_to_7word=(norm_missed=117, pts_missed=155648) shifted_g3_q4=(found=9, formula=12)
+{"result": "HOLDS", "checked": "g=5 q=8: all 2,050,048 7-subsets vs D, equivalence of 1,012 normal-space targets on all 1,372 words, nonexistence of <=7-word completing families, exhaustive enumeration of all 8-word completing families, exact set equality with all shift families, and direct 7-subset check on concrete shift families", "not_checked": "general infinite parameters g>=4, g-1<=q<=3(g-1) beyond the named finite instance g=5 q=8", "control": "REJECTED", "numbers": "total_7sets=2050048, uncovered_by_D=1146880, normal_targets=1012, size7_families=0, size8_families=53760 (caseA=48720, caseB=5040), shift_families=53760, exact_set_match=true, ctrl_corrupt_missed_pts=38912, ctrl_drop_missed_pts=155648, ctrl_g3_q4_families=9 vs formula=12"}

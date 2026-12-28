@@ -1,0 +1,8 @@
+exit code 0 173.2 s
+[Cert Moron 33x32] ok=1 cover=1 distinct=1 corner9=1 simple_area=1 simple_boundary=1 boundary=10/27
+[Cert Order44 629x407] decoded=1 ok=1 corners=(9,176,219,188) area_boxes=63000 area_hits=45 boundary=45/645
+[Patch24] count=24 geometry_ok=1
+[Controls] compound_rej=1 corrupt44_rej=1 stage1_N8_rej=1 moron_wall_sanity=1 moron_corrupt_rej=1 stage2_N36_rej=1 (N36_visits=565424)
+[Stage1 N=44] visits=77443210 target_stops=597 off_target_closures=1 only_moron=1 max_coord=580 abort=0 elapsed_s=8.83522
+[Stage2 N=44] visits=1997153597 closures=1 unique_order44_629x407=1 max_coord=2495 abort=0 elapsed_s=154.378
+{"result": "HOLDS", "checked": "Moron 33x32 and order-44 629x407 certificates (exact cover, distinct sides, corner 9, whole-tile area and boundary simplicity), 24-tile patch lower-set geometry, complete Stage 1 search (N=44, c=1..8) reducing non-Moron completions to the 24-tile patch, and complete Stage 2 Level-3 search (N=44) proving no completion of order <=43 and unique order-44 629x407 completion", "not_checked": "Theorem 2 infinite family 91+70k (not part of the main finite classification claim)", "control": "REJECTED", "numbers": "moron_boundary=10/27; order44_area_boxes=63000; order44_area_hits=45; order44_boundary=45/645; stage1_visits=77443210; stage1_target_stops=597; stage1_off_target_closures=1; stage1_max_coord=580; stage2_visits=1997153597; stage2_closures=1; stage2_max_coord=2495; ctrl_N36_visits=565424; total_sec=163.261"}

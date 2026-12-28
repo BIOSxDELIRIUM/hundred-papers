@@ -1,0 +1,11 @@
+exit code 0 7.1 s
+Field axioms (GF(8) and GF(9)): OK
+Upper bound B_{2,6} q=9: profiles=30, best split=(3,3), min E[F]=15 vs 2m=14, lemma_margin=3/5, refuted=YES, table_match=YES
+Upper bound B_{2,7} q=10: profiles=45, best split=(3,4), min E[F]=19 vs 2m=16, lemma_margin=5/7, refuted=YES, table_match=YES
+Upper bound B_{2,8} q=11: profiles=67, best split=(4,4), min E[F]=24 vs 2m=18, lemma_margin=8/7, refuted=YES, table_match=YES
+Upper bound B_{2,9} q=11: profiles=97, best split=(4,5), min E[F]=20 vs 2m=18, lemma_margin=7/9, refuted=YES, table_match=YES
+Lower bound B_{2,6} q=8 (GF(8)): vectors=262144, proper_colorings=2612736, max_surviving=9, failing_vectors=0, methods_agree=YES, wins_all=YES
+Control A (upper bound on B_{2,6} q=8): min E[F]=9 vs 2m=12, refuted=NO -> REJECTED
+Control B (lower bound on B_{2,6} q=9 GF(9)): vectors=531441, failing_vectors=22464, max_surviving=15, methods_agree=YES -> REJECTED
+Control C (corrupted B_{2,6} q=8 strategy): vectors=262144, failing_vectors=952, max_surviving=14, methods_agree=YES -> REJECTED
+{"result": "HOLDS", "checked": "Exhaustive profile-and-split upper bounds HGP(B_{2,6})<=8, HGP(B_{2,7})<=9, HGP(B_{2,8})<=10, HGP(B_{2,9})<=10 with Lemma 7.1 table cross-check, plus complete lower-bound verification of HGP(B_{2,6})>=8 over all 8^6 page vectors and 2612736 proper colorings via augmenting paths and bipartite component checks", "not_checked": "Exact values of HGP(B_{2,n}) for n=7,8,9 (paper only claims upper bounds) and general k>=3 theorems", "control": "REJECTED", "numbers": "n=6,q=9:minE=15>14; n=7,q=10:minE=19>16; n=8,q=11:minE=24>18; n=9,q=11:minE=20>18; B26_q8:vectors=262144,proper=2612736,max_surv=9,fails=0; ctrl_upper_q8:minE=9<=12; ctrl_q9_fails=22464(max_surv=15); ctrl_corrupt_q8_fails=952(max_surv=14)"}
