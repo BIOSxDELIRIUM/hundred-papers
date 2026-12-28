@@ -55,7 +55,7 @@ One spoiled copy is also mixed into every day. So far: 3 caught, 0 not confirmed
 
 ### 2026-12-24
 
-514 papers that day, 5 drawn ([sample](daily/2026-12-24/sample.json)). Sample recorded; the check is queued.
+514 papers that day, 5 drawn ([sample](daily/2026-12-24/sample.json)). Sample recorded; the check is running.
 
 The first hundred papers, checked once by a longer procedure: [README.md](README.md).
 
