@@ -17,6 +17,10 @@ One spoiled copy is also mixed into every day. So far: 2 caught, 0 not confirmed
 
 ## Days
 
+### 2026-12-27
+
+855 papers that day, 5 drawn ([sample](daily/2026-12-27/sample.json)). Sample recorded; the check is running.
+
 ### 2026-12-26
 
 689 papers that day, 5 drawn ([sample](daily/2026-12-26/sample.json)). 
