@@ -4,8 +4,8 @@ Each day a few papers in combinatorics are drawn at random from those published 
 
 | so far | papers |
 |---|---|
-| confirmed | 11 |
-| in part | 3 |
+| confirmed | 10 |
+| in part | 4 |
 | could not be checked | 1 |
 | does not hold | 0 |
 
@@ -23,7 +23,7 @@ One spoiled copy is also mixed into every day. So far: 3 caught, 0 not confirmed
 
 | paper | the finite statement that was computed again | verdict | what to repeat |
 |---|---|---|---|
-| [2612.09545](https://hexagonmath.org/2612.09545) Completing the hyperplane covering on several groups of points | For $g-1\le q\le3(g-1)$ no fewer words of the same kind suffice, and for $g\ge4$ every minimum solution comes from the rule. This explains a list of $53{,}760$ solutions that Castro Puertas found by computer for $g=5$, $q=8$. | confirmed | [program](daily/2026-12-27/2612.09545/main.cpp), [output](daily/2026-12-27/2612.09545/output.txt) |
+| [2612.09545](https://hexagonmath.org/2612.09545) Completing the hyperplane covering on several groups of points | For $g-1\le q\le3(g-1)$ no fewer words of the same kind suffice, and for $g\ge4$ every minimum solution comes from the rule. This explains a list of $53{,}760$ solutions that Castro Puertas found by computer for $g=5$, $q=8$. | in part (finite instance g=5, q=8 corroborated (53,760 shift families, earlier finite count credited to Adrián Castro Puertas); general infinite parameters g>=4, g-1<=q<=3(g-1) not checked) | [program](daily/2026-12-27/2612.09545/main.cpp), [output](daily/2026-12-27/2612.09545/output.txt) |
 | [2612.08856](https://hexagonmath.org/2612.08856) Cycle-decreasing arc reversals in tournaments through order thirteen | Every nontransitive tournament on at most thirteen vertices admits a single arc reversal decreasing the total number of simple directed cycles, counted once up to rotation. | in part | [program](daily/2026-12-27/2612.08856/main.cpp), [output](daily/2026-12-27/2612.08856/output.txt) |
 | [2612.09499](https://hexagonmath.org/2612.09499) Proper hat guessing on book graphs | In addition, we disprove Zhai's finite two-spine conjecture for six through nine pages; for six pages, the exact answer is eight. | confirmed | [program](daily/2026-12-27/2612.09499/main.cpp), [output](daily/2026-12-27/2612.09499/output.txt) |
 | [2612.08800](https://hexagonmath.org/2612.08800) A corner of side nine in simple perfect squared rectangles | Excluding Zbigniew Moroń’s classical $33 \times 32$ dissection, the least order of a simple perfect integer squared rectangle with a corner square of side 9 is 44. The minimizer is unique up to isometry and measures $629 \times 407$. | confirmed | [program](daily/2026-12-27/2612.08800/main.cpp), [output](daily/2026-12-27/2612.08800/output.txt) |
