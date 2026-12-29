@@ -1,0 +1,5 @@
+exit code 0 19.4 s
+Main claim check: PASS
+Controls rejected: dom=1 (rank-3 shifted dominance basis not strictly positive), coeff=1 (rank-4 Stirling coefficients mismatch), w5=1 (W_5(7) value or distribution mismatch), ground=1 (non-integral Stirling coefficient sum)
+Direct ambient totals: W2(3)=9, W3(4)=45, W3(5)=845, W4(5)=625, W5(6)=28875
+{"result": "HOLDS", "checked": "All Stirling coefficients for m=2,3,4 (7+127+32767 supports), initial m=5 coefficients for k=5,6,7 (36390 Sym_5 orbits covering 3535767 supports) giving W_5(6) and W_5(7), universal 8-step Stirling shift proof of W_{3,2}(n)>W_{3,1}(n) for all n>=8, rank-4 leading asymptotics and K_5-star/30 minimum edge covers, plus direct raw-definition ambient enumerations for (m,n) in {(2,3),(3,4),(3,5),(4,5),(5,6)}", "not_checked": "General all-rank m>=5 theorems (Theorems 3.3, 3.4(2)) and companion Theorems 4.1, 5.1, 5.3", "control": "REJECTED", "numbers": "a4_lead=(1814400,598752000,54486432000); W3_7=(67641,63000), W3_8=(663369,680736); W5(6)=28875 (direct=28875), W5(7)=4735983; det3_quads=5, size12_h2_covers=30"}

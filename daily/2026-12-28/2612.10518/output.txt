@@ -1,0 +1,11 @@
+exit code 0 26.1 s
+Perfectness of G_2 (1023 nonempty induced subgraphs): True, omega=3
+Main claim check (alpha_2 <= 7, exact witness > 7.071): True
+alpha_2(G_2)=7, with bipartite complement=7, shaded_ok=True
+Exact Theorem 3 witness total=2902103578059/410420645875 (~7.071046759531), matches 7+Delta: True
+Small integer witness total=1373/195 (~7.041025641026), exact match: True
+Fractional clique bound theta_2(G_2)=7.500000 over 6 maximal cliques (match 7.5: True)
+Exact algebraic optimum=7.0710472051, bracket_ok=True, gap_to_witness=4.456e-07
+Independent R^4 numerical optimization=7.0710472051, valid=True, matches_exact=True
+Negative controls rejected=True (corrupted_graph=alpha_two_exceeded, corrupted_vec=orthogonality_failed, shifted_threshold=capture_below_threshold)
+{"result": "HOLDS", "checked": "Exhaustive check over all 1024 vertex subsets of G_2 for perfectness and alpha_2 <= 7 (also with 2-colorable complement); exact rational verification of Theorem 3 witness (> 7.071) and small integer witness (7 + 8/195); LP check of theta_2(G_2)=7.5; exact rational sign-change check for the Section 6 optimum root; independent numerical optimization in R^4; three negative controls.", "not_checked": "Higher-rank extensions G_k for k>=3, infinite family H_L for L>=5, and general theorems outside the 10-vertex Berge graph.", "control": "REJECTED", "numbers": "alpha_2=7, witness=7.0710467595 (7+29159056934/410420645875), small_int=7.0410256410 (7+8/195), exact_opt=7.0710472051, indep_opt=7.0710472051, theta_2=7.5000, corrupted_alpha_2=8"}
