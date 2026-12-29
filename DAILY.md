@@ -19,7 +19,7 @@ One spoiled copy is also mixed into every day. So far: 4 caught, 0 not confirmed
 
 ### 2026-12-28
 
-857 papers that day, 5 drawn ([sample](daily/2026-12-28/sample.json)). 1 of 5 not checked yet (a model or connection failure); they are not counted and will be retried.
+857 papers that day, 5 drawn ([sample](daily/2026-12-28/sample.json)). Sample recorded; the check is running.
 
 | paper | the finite statement that was computed again | verdict | what to repeat |
 |---|---|---|---|

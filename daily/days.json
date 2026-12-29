@@ -30,7 +30,7 @@
  "2026-12-28": {
   "published_that_day": 857,
   "sampled": 5,
-  "status": "1 of 5 not checked yet (a model or connection failure); they are not counted and will be retried.",
+  "status": "Sample recorded; the check is running.",
   "control": "caught",
   "complete": false
  }
