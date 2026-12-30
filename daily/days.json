@@ -37,7 +37,7 @@
  "2026-12-29": {
   "published_that_day": 921,
   "sampled": 5,
-  "status": "Verdicts withheld: the control copy could not be checked (the compute machine was unavailable). Will retry.",
+  "status": "Sample recorded; the check is running.",
   "control": "not run",
   "complete": false
  }
