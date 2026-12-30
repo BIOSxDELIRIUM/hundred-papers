@@ -4,7 +4,7 @@ Each day a few papers in combinatorics are drawn at random from those published 
 
 | so far | papers |
 |---|---|
-| confirmed | 14 |
+| confirmed | 10 |
 | in part | 4 |
 | could not be checked | 1 |
 | does not hold | 0 |
@@ -13,7 +13,7 @@ Each day a few papers in combinatorics are drawn at random from those published 
 
 A first run of this exam caught 12 of 16. It showed a defect: on the way to one of the models, numbers of the papers were blanked out. That was fixed, and the exam was taken again on all 16 copies.
 Before the first verdicts this pipeline was given 16 spoiled copies of papers (main number or object changed), 16 of them run. A program said "fails" and the referee agreed for 13; 2 were wrongly called confirmed. Verdicts are published only if at least 13 are caught.
-One spoiled copy is also mixed into every day. So far: 4 caught, 0 not confirmed but not caught, 0 wrongly confirmed (a day with a wrongly confirmed copy is withheld).
+One spoiled copy is also mixed into every day. So far: 3 caught, 0 not confirmed but not caught, 0 wrongly confirmed (a day with a wrongly confirmed copy is withheld).
 
 ## Days
 
@@ -23,14 +23,7 @@ One spoiled copy is also mixed into every day. So far: 4 caught, 0 not confirmed
 
 ### 2026-12-28
 
-857 papers that day, 5 drawn ([sample](daily/2026-12-28/sample.json)). Sample recorded; the check is running.
-
-| paper | the finite statement that was computed again | verdict | what to repeat |
-|---|---|---|---|
-| [2612.10187](https://hexagonmath.org/2612.10187) Interval Graphs, Chordal Graphs, Perfect Elimination Orderings, and Perfection in Lean 4 | concrete witnesses showing that C_4 is non-chordal and non-interval, C_5 is imperfect (omega = 2 &lt; 3 = chi) and dually imperfect (alpha = 2 &lt; 3 = theta), and an unsorted five-interval graph has exact invariants omega = chi = 3 and alpha = theta = 2 with … | confirmed | [program](daily/2026-12-28/2612.10187/main.py), [output](daily/2026-12-28/2612.10187/output.txt) |
-| [2612.09834](https://hexagonmath.org/2612.09834) Arithmetic Whitney Numbers of the Resonance Arrangement via Primitive Plucker Heights and Root-Lattice Bounds | We derive exact all-dimension expansions for m = 2, 3, 4 (and initial terms for m = 5, yielding W_5(6) = 28,875 and W_5(7) = 4,735,983), proving permanent rank-3 height-2 dominance W_{3,2}(n) > W_{3,1}(n) for all n >= 8 and the distinct rank-4 exponential … | confirmed | [program](daily/2026-12-28/2612.09834/main.cpp), [output](daily/2026-12-28/2612.09834/output.txt) |
-| [2612.09883](https://hexagonmath.org/2612.09883) Formalizing Disjoint-Set Union (Union-Find) in Lean 4: Strict Rank Invariants, Exponential Subtree Bounds, and Path Compression | sharpness via a concrete Fin 4 witness where path compression preserves RootSizeInv while breaking SubtreeSizeInv at a non-root node | confirmed | [program](daily/2026-12-28/2612.09883/main.py), [output](daily/2026-12-28/2612.09883/output.txt) |
-| [2612.10518](https://hexagonmath.org/2612.10518) Orthogonal representations and colorable subgraphs of perfect graphs | On a ten-vertex graph of Berge the rank-two optimum exceeds $7.071$ although every induced bipartite subgraph has at most seven vertices. | confirmed | [program](daily/2026-12-28/2612.10518/main.py), [output](daily/2026-12-28/2612.10518/output.txt) |
+857 papers that day, 5 drawn ([sample](daily/2026-12-28/sample.json)). Verdicts withheld: the control copy could not be checked (the compute machine was unavailable). Will retry.
 
 ### 2026-12-27
 
