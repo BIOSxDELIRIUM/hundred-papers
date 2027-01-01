@@ -49,7 +49,8 @@
   "complete": true
  },
  "2026-12-31": {
-  "status": "Not run yet: the sample could not be drawn (a model or connection failure).",
-  "sampled": 0
+  "status": "Sample recorded; the check is running.",
+  "sampled": 5,
+  "published_that_day": 823
  }
 }

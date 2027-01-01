@@ -19,7 +19,7 @@ One spoiled copy is also mixed into every day. So far: 4 caught, 0 not confirmed
 
 ### 2026-12-31
 
-Not run yet: the sample could not be drawn (a model or connection failure).
+823 papers that day, 5 drawn ([sample](daily/2026-12-31/sample.json)). Sample recorded; the check is running.
 
 ### 2026-12-30
 
