@@ -23,7 +23,7 @@ Not run yet: the sample could not be drawn (a model or connection failure).
 
 ### 2026-12-30
 
-911 papers that day, 5 drawn ([sample](daily/2026-12-30/sample.json)). Verdicts withheld: the control copy could not be checked (the compute machine was unavailable). Will retry.
+911 papers that day, 5 drawn ([sample](daily/2026-12-30/sample.json)). Sample recorded; the check is running.
 
 ### 2026-12-29
 
