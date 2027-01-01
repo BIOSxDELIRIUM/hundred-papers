@@ -35,7 +35,7 @@ One spoiled copy is also mixed into every day. So far: 4 caught, 0 not confirmed
 
 ### 2026-12-29
 
-921 papers that day, 5 drawn ([sample](daily/2026-12-29/sample.json)). Sample recorded; the check is running.
+921 papers that day, 5 drawn ([sample](daily/2026-12-29/sample.json)). Verdicts withheld: the control copy could not be checked (the compute machine was unavailable). Will retry.
 
 ### 2026-12-28
 
