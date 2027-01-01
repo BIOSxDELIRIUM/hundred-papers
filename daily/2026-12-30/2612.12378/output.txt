@@ -1,0 +1,9 @@
+exit code 0 5.4 s
+Seed drawings checked: 30 (19 Appendix A + 11 Appendix B)
+  All 30 seed drawings passed simple-drawing, table-count, and Lemma 5 clean-edge checks.
+C_12 vee C_12 independent pairs: 248 (verified unique-miss spherical drawings: 230 = 140 mixed + 45 cycle-A + 45 cycle-B; uncovered: 18)
+Negative control [corrupted_X1_touching_rotation]: REJECTED (non-spherical Euler characteristic 0)
+Negative control [corrupted_C12_touching_rotation]: REJECTED (non-spherical Euler characteristic 0)
+Negative control [corrupted_C12_flipped_sign]: REJECTED (same-sign crossing (0,21))
+Shifted threshold check (>= 231 constructed): REJECTED (got 230)
+{"result": "HOLDS", "checked": "All 30 seed drawings in Appendices A and B against Tables 1-2, Lemma 5 clean-edge conditions, and T222F leaf deletion; explicit construction (via Lemma 4(i) clean-edge subdivision and cycle symmetries) and independent spherical simple-drawing verification of 230 distinct unique-miss drawings of C_12 vee C_12 out of 248 independent pairs.", "not_checked": "Whether any of the remaining 18 independent pairs of C_12 vee C_12 can be the unique missed pair, whether C_12 vee C_12 admits a 248-crossing thrackle, and the infinite family induction of Theorem 1 beyond the 19 verified base drawings.", "control": "REJECTED", "numbers": "seed_drawings_ok=30/30, C12_vee_C12_independent_pairs=248, verified_unique_miss_drawings=230 (mixed=140, cycleA=45, cycleB=45), crossings_per_drawing=247, controls_rejected=3/3"}

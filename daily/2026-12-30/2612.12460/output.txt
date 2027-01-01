@@ -1,0 +1,13 @@
+exit code 0 10.6 s
+E_8 relations on Q[S_8]: OK (350 relations x 40320 perms)
+Dunkl commutativity on Q[S_8]: OK
+Lemma 5.2 degree-1 base identity on Q[S_8]: OK
+Table 1 consistency: OK
+DP vs brute-force (degree 3, 21952 words): OK
+S_{16723458} terms=15, matches JT h_4^2-h_3h_5: OK, matches SSYT s_{(4,4)}: OK
+Main claim: degree-8 monomials with u_0.m = u_0 g: 259968, violating phi_0 <= phi_1+...+phi_4: 0
+Main claim: phi(S_w(theta)) = (1,0,0,0,0), psi = -1
+Prop 4.2 Dunkl vs Pieri cross-check: OK
+Negative Control A (corrupted u_4=12374865): accepted=false, violating_monomials=5600, witness=[78][37][36][24][17][15][12][13], witness_verified=true
+Negative Control B (shifted w'=15823467, s_{(5,3)}): poly_ok=true, accepted=false, psi=1
+{"result": "HOLDS", "checked": "All 350 E_8 defining relations and 28 Dunkl commutativity relations on all 40320 perms of Q[S_8]; S_{16723458} via divided differences equals s_{(4,4)}(x_1,x_2,x_3) (JT and SSYT); direct Dunkl and Pieri evaluations of phi_0..phi_4 and psi; exhaustive DP over all 28^8 degree-8 monomials confirming phi_0(m)<=phi_1(m)+...+phi_4(m); Lemma 5.2 degree-1 base identity on Q[S_8]", "not_checked": "None for the quoted E_8 claim (the secondary Nichols-Woronowicz B_8 quotient extension relies on inductive Proposition 5.3 rather than enumerating ker Sigma_8 of dim 28^8)", "control": "REJECTED", "numbers": "relations=350; S_w_terms=15; deg8_monomials_to_u0g=259968; deg8_violating=0; phi=(1,0,0,0,0); psi=-1; ctrlA_violating=5600; ctrlA_witness=[78][37][36][24][17][15][12][13]; ctrlB_psi=1"}

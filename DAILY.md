@@ -4,7 +4,7 @@ Each day a few papers in combinatorics are drawn at random from those published 
 
 | so far | papers |
 |---|---|
-| confirmed | 10 |
+| confirmed | 15 |
 | in part | 4 |
 | could not be checked | 1 |
 | does not hold | 0 |
@@ -13,7 +13,7 @@ Each day a few papers in combinatorics are drawn at random from those published 
 
 A first run of this exam caught 12 of 16. It showed a defect: on the way to one of the models, numbers of the papers were blanked out. That was fixed, and the exam was taken again on all 16 copies.
 Before the first verdicts this pipeline was given 16 spoiled copies of papers (main number or object changed), 16 of them run. A program said "fails" and the referee agreed for 13; 2 were wrongly called confirmed. Verdicts are published only if at least 13 are caught.
-One spoiled copy is also mixed into every day. So far: 3 caught, 0 not confirmed but not caught, 0 wrongly confirmed (a day with a wrongly confirmed copy is withheld).
+One spoiled copy is also mixed into every day. So far: 4 caught, 0 not confirmed but not caught, 0 wrongly confirmed (a day with a wrongly confirmed copy is withheld).
 
 ## Days
 
@@ -23,7 +23,15 @@ Not run yet: the sample could not be drawn (a model or connection failure).
 
 ### 2026-12-30
 
-911 papers that day, 5 drawn ([sample](daily/2026-12-30/sample.json)). Sample recorded; the check is running.
+911 papers that day, 5 drawn ([sample](daily/2026-12-30/sample.json)). 
+
+| paper | the finite statement that was computed again | verdict | what to repeat |
+|---|---|---|---|
+| [2612.12089](https://hexagonmath.org/2612.12089) Counterexamples to Aldous's group-elimination conjecture | Among exchangeable, sampling-consistent families, testing only pairs characterizes the classical laws under Markov branching. If instead the root children, given their label sets, are independent draws from a common sampling-consistent family, the … | confirmed | [program](daily/2026-12-30/2612.12089/main.py), [output](daily/2026-12-30/2612.12089/output.txt) |
+| [2612.11909](https://hexagonmath.org/2612.11909) Packing 15432 against deletions — Sharp finite counts and a worst attack at every block size | How many subsequences of type 15432 can a permutation keep when an opponent removes two entries? At length eleven the answer is 45. Without deletions the maximum is 252, and against one deletion it is 126. | confirmed | [program](daily/2026-12-30/2612.11909/main.cpp), [output](daily/2026-12-30/2612.11909/output.txt) |
+| [2612.12460](https://hexagonmath.org/2612.12460) A counterexample to the Fomin--Kirillov nonnegativity conjecture | We show that this fails, even with nonnegative rational coefficients, for $n=8$ and $w=16723458$, whose Schubert polynomial is $s_{(4,4)}(x_1,x_2,x_3)$. We find a linear inequality that every monomial of degree eight satisfies and that … | confirmed | [program](daily/2026-12-30/2612.12460/main.cpp), [output](daily/2026-12-30/2612.12460/output.txt) |
+| [2612.12456](https://hexagonmath.org/2612.12456) Counting open triples | On seven vertices the original and extended profiles together distinguish all candidates. We retain a histogram of the induced three-vertex path count at each sample order. On the 853 connected isomorphism types of order seven this gives 787 distinct records … | confirmed | [program](daily/2026-12-30/2612.12456/main.cpp), [output](daily/2026-12-30/2612.12456/output.txt) |
+| [2612.12378](https://hexagonmath.org/2612.12378) Maximum crossings in bicyclic graphs | In $C_{12}\vee C_{12}$, at least 230 of the 248 independent pairs can each be the unique missed pair. | confirmed | [program](daily/2026-12-30/2612.12378/main.py), [output](daily/2026-12-30/2612.12378/output.txt) |
 
 ### 2026-12-29
 

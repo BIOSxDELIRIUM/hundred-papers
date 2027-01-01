@@ -1,0 +1,8 @@
+exit code 0 10.4 s
+Connected graphs on 7 vertices: 853 (all unlabeled on 7: 1044)
+Base profile: C=787 U=758 W=7 P=135
+Extension one alone: C=814 P=60; Base + Extension one: C=853 P=0
+Fixed 2-size min loss: 138 (plan 56); Adaptive 2-step min loss: 135 (first order 4)
+Trees orders 2..13: total=2287 order_13_N=1301 order_13_C=1301 max_unresolved=0
+Negative controls: corrupt_stat_accepted=false (C=507, P=595), corrupt_trees_accepted=false (order_7_C=7/11), dup_graph_accepted=false (joint_C=852)
+{"result": "HOLDS", "checked": "Generated all 853 connected unlabeled graphs on 7 vertices from scratch; computed exact induced three-vertex path histograms, base plus K_1-join profiles, all 64 fixed plans and 2-size optimum, 2-step adaptive optimum; generated all 2287 unlabeled trees for orders 2..13 and checked full induced three-vertex path profile separation", "not_checked": "Analytic arbitrary-order complete bipartite graph recovery proposition; auxiliary 19-statistic comparison menu and moment-depth table", "control": "REJECTED", "numbers": "connected_seven=853, base_C=787, base_U=758, base_W=7, base_P=135, ext_one_C=814, ext_one_P=60, joint_ext_one_C=853, joint_ext_one_P=0, fixed_two_min=138 (plan=56), adapt_two_min=135 (first_order=4), trees_orders_2_to_13_total=2287, trees_order_13_N=1301, trees_order_13_C=1301, trees_max_unresolved=0, ctrl_corrupt_stat_C=507, ctrl_corrupt_trees_order_7_C=7, ctrl_dup_joint_C=852"}
