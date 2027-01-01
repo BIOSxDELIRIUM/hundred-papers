@@ -47,5 +47,9 @@
   "status": "Verdicts withheld: the control copy could not be checked (the compute machine was unavailable). Will retry.",
   "control": "not run",
   "complete": false
+ },
+ "2026-12-31": {
+  "status": "Not run yet: the sample could not be drawn (a model or connection failure).",
+  "sampled": 0
  }
 }
