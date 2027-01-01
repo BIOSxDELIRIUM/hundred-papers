@@ -49,8 +49,10 @@
   "complete": true
  },
  "2026-12-31": {
-  "status": "Sample recorded; the check is running.",
+  "status": "Verdicts withheld: the control copy could not be checked (the compute machine was unavailable). Will retry.",
   "sampled": 5,
-  "published_that_day": 823
+  "published_that_day": 823,
+  "control": "not run",
+  "complete": false
  }
 }
